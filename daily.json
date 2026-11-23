@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-20",
-  "edition": 15,
+  "date": "2026-11-23",
+  "edition": 18,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,267 +9,292 @@
   },
   "questions": [
     {
-      "id": "ben-edited-to-literal-typo-announcements",
+      "id": "jimmy-big-mac-pbj-ingenious-snack",
       "kind": "single",
-      "category": "Software archaeology",
-      "title": "The Correction Ceremony",
-      "prompt": "Before realizing his phone needed an update, what did Ben think Charlie was doing every time he fixed a typo?",
+      "category": "Food engineering",
+      "title": "Patent Already Pending",
+      "prompt": "Nathan remembered Jimmy announcing an ‘ingenious snack idea’ involving jelly on both sides of a slice of bread. What did everyone else point out he'd invented?",
       "options": [
-        "Deleting the chat and making a new one",
-        "Personally typing out ‘edited to’ before the correction",
-        "Asking Siri to announce the corrected message"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Ben thought Charlie had invented an unusually formal way to correct himself. Jacky admitted he'd initially thought the same thing.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2022-12-06",
-          "text": "Was the Charlie edited to just me not having my phone updated that whole time???"
-        },
-        {
-          "sender": "Ben",
-          "date": "2022-12-06",
-          "text": "He was the only one doing it so I thought he was unironically saying “edited to’…’” every time he had a typo 😂😂😂😂😂😂"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2022-12-06",
-          "text": "I thought the same thing when the update first came out"
-        }
-      ]
-    },
-    {
-      "id": "jacky-aidan-dream-shotgun-flamethrower-rabbits",
-      "kind": "single",
-      "category": "Dream equipment",
-      "title": "Two Tools, One Job",
-      "prompt": "Jacky dreamed he and Aidan were shooting rabbits. What unnecessary extra feature did their sawed-off shotgun have?",
-      "options": [
-        "It was also a flamethrower",
-        "It launched a fishing net after every shot",
-        "It played a victory song through built-in speakers"
+        "A double-decker sandwich",
+        "A peanut-butter calzone",
+        "French toast without the cooking"
       ],
       "answer": [
         0
       ],
-      "explanation": "Aidan's response was ‘Nsx,’ immediately corrected to ‘Hax.’ The dream loadout had his approval.",
+      "explanation": "Jimmy stood by the product. He said he made them daily and called it the Big Mac PB&J.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2022-10-24",
-          "text": "I had a dream last night that me and Aidan were shooting rabbits with a sawed off shotgun that was also a flamethrower"
+          "sender": "Nathan",
+          "date": "2024-09-27",
+          "text": "Jimmy lol do u remember when you were like “I have an ingenious snack idea you put jelly on both sides of a piece of bread and then PB on 1 side to surround it”"
         },
         {
-          "sender": "Aidan",
-          "date": "2022-10-24",
-          "text": "Nsx"
+          "sender": "Nathan",
+          "date": "2024-09-27",
+          "text": "And we were just like “you mean a double decker sandwich?”"
         },
         {
-          "sender": "Aidan",
-          "date": "2022-10-24",
-          "text": "Hax*"
+          "sender": "Jimmy",
+          "date": "2024-09-27",
+          "text": "I make those daily lol I like to call it the Big Mac PB&J"
         }
       ]
     },
     {
-      "id": "charlie-highschool-calendar-destiny-raids",
+      "id": "nathan-can-farts-release-outside-atmosphere",
       "kind": "single",
-      "category": "Time management",
-      "title": "A Fully Booked Guardian",
-      "prompt": "Charlie looked back through his high-school Google Calendar. What had apparently filled his busy schedule?",
+      "category": "Emissions policy",
+      "title": "Take It Outside",
+      "prompt": "After describing a cong where the couch area smelled like farts for most of the evening, what containment plan did Nathan propose for next time?",
       "options": [
-        "Clash of Clans donation shifts and war briefings",
-        "Gym sessions and carefully timed protein shakes",
-        "Destiny updates and raid schedules"
+        "Assign everyone a different window",
+        "Can the farts and release them outside",
+        "Run a leaf blower behind the couch"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The problem had become the entire house's atmosphere. Nathan's solution was portable emissions storage.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2024-04-08",
+          "text": "Dude it was actually so bad sometimes like sitting with Quincy’s nico zach and Jimmy I was smelling a fart for 70% of the 90 mins we were all on the couch"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-04-08",
+          "text": "If our farts r coming at the detriment of the entire houses atmosphere we should can them to release outside next time 💯"
+        }
+      ]
+    },
+    {
+      "id": "nico-dream-foot-long-slug-world-takeover",
+      "kind": "single",
+      "category": "Dream invasion",
+      "title": "A Slow-Moving Threat",
+      "prompt": "Nico described a dream about the world being taken over and called it ‘soooooo op.’ What was doing the conquering?",
+      "options": [
+        "House cats wearing little suits",
+        "Shopping carts moving by themselves",
+        "Massive one-foot slugs"
       ],
       "answer": [
         2
       ],
-      "explanation": "The old calendar turned out to be a record of Destiny commitments. The Guardian had appointments to keep.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2024-09-16",
-          "text": "I’m looking back at what I had in my google calendar back in hs and it was just destiny updates or raid schedules 😂"
-        }
-      ]
-    },
-    {
-      "id": "ronan-train-blueberry-inspection-nod-shake",
-      "kind": "single",
-      "category": "Quality control",
-      "title": "The Berry Inspector",
-      "prompt": "Ronan spotted a kid on the train performing a serious blueberry inspection. What was the kid doing to each berry?",
-      "options": [
-        "Weighing it on a tiny pocket scale",
-        "Rotating it, examining it, then nodding or shaking his head",
-        "Holding it to his ear before sorting it into cups"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Jimmy suggested the inspection decided which berries went into jam or pie. Ronan concluded the kid had aura.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2024-07-19",
-          "text": "This kid on the train has a basket of blueberries and he keeps rotating it and looking at individual berries and either nodding or shaking his head lmao"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-07-19",
-          "text": "Gotta see if they go in jam or pie"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-07-19",
-          "text": "Bro lowkey got aura 😂"
-        }
-      ]
-    },
-    {
-      "id": "dimitri-election-bar-upstairs-hockey-downstairs",
-      "kind": "single",
-      "category": "Split-screen viewing",
-      "title": "Democracy Upstairs",
-      "prompt": "Dimitri described a bar where the top floor was locked into the US election. What had the downstairs crowd's attention instead?",
-      "options": [
-        "A Montreal Canadiens game",
-        "A karaoke final that had gone into overtime",
-        "A replay of the last Canadian election"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Upstairs was Democrats Abroad. Downstairs had hockey and, in D's account, no interest in the election.",
-      "receipts": [
-        {
-          "sender": "Dimitri",
-          "date": "2024-11-06",
-          "text": "Bruh i was at a bar yesterday for the election, the top floor was democrats abroad at mcgill and everyone was locked in on the election. On the bottom floor the Montreal Canadians were playing and no one could give af about the election"
-        }
-      ]
-    },
-    {
-      "id": "nathan-april-fools-rainforest-empire-state",
-      "kind": "single",
-      "category": "Wishful fact-checking",
-      "title": "The Canopy Level",
-      "prompt": "Nathan remembered believing an April Fools article because he wanted it to be true so badly. What was supposedly opening at the top of the Empire State Building?",
-      "options": [
-        "An indoor water park",
-        "A Bass Pro Shops",
-        "A Rainforest Cafe"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The fake restaurant had Nathan sold before the fact-check. Even while remembering the prank, he still wanted it to exist.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2025-04-01",
-          "text": "Remember that time on April fools where I deadass believed an article saying they were putting a rainforest cafe at the top of the Empire State Building"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2025-04-01",
-          "text": "I more so believed it because I wanted it to be true so bad"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-whole-foods-bread-dairy-cheese-plan",
-      "kind": "single",
-      "category": "Retail concepts",
-      "title": "A New Cheese Has Arrived",
-      "prompt": "Jimmy proposed feeding Zach a whole loaf of bread before a deeply cursed Whole Foods visit. Where was Zach supposed to poop so the smell could pass for exotic cheese?",
-      "options": [
-        "Inside the wine-tasting room",
-        "In the dairy aisle",
-        "At the bakery's free-sample counter"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Jimmy's proposed cheese counter had a supply chain that began with an entire loaf of bread and ended terribly.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2024-09-24",
-          "text": "We should force feed Zach a whole loaf of bread and have him poo in the dairy isle at Whole Foods"
-        }
-      ]
-    },
-    {
-      "id": "nico-gas-station-clog-cashier-confession",
-      "kind": "single",
-      "category": "Customer service",
-      "title": "A Brief Statement",
-      "prompt": "After clogging a gas-station toilet and finding a family waiting outside, what did Nico do before leaving?",
-      "options": [
-        "Told the cashier he'd clogged it, then left without another word",
-        "Bought a plunger and handed it to the family",
-        "Put an out-of-order sign on a different bathroom"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nico described the confession as unconscious. He delivered the information and immediately left the vicinity.",
+      "explanation": "The planet had fallen to foot-long slugs. Nico's review of the experience was overwhelmingly positive.",
       "receipts": [
         {
           "sender": "Nico",
-          "date": "2024-08-18",
-          "text": "I clogged one of the toilets in a gas station and as I walked out a family of 4 was waiting to use it. Then unconsciously I went to the cashier and told him I clogged the toilet and left the vicinity without another word"
+          "date": "2022-03-30",
+          "text": "I had a dream where massive 1 foot slugs were taking over the world it was soooooo op"
         }
       ]
     },
     {
-      "id": "nathan-grandpa-lunch-scrambled-eggs-beer",
+      "id": "dimitri-aliens-vaping-age-evidence",
       "kind": "single",
-      "category": "Lunch committee",
-      "title": "The Motion Carries",
-      "prompt": "Nathan was discussing lunch options with his grandma when his grandpa looked up with a complete order. What was it?",
+      "category": "Extraterrestrial policy",
+      "title": "The Nicotine Test",
+      "prompt": "Dimitri found an unusual reason to doubt that the government was in contact with aliens. Which rule did he think made no sense in a world where aliens were real?",
       "options": [
-        "A steak and a milkshake",
-        "Pancakes and a martini",
-        "Scrambled eggs and a beer"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Everyone else was still discussing where to go. Grandpa had already settled the menu.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2022-12-19",
-          "text": "Bro I was talking about where we should go to lunch with my grandma and my grandpa just looked up at me and said “scrambled eggs and a beer” 😂😂😂😂😂😂😂😂"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-dream-slenderman-app-uncanny-incredible",
-      "kind": "single",
-      "category": "App troubleshooting",
-      "title": "Wrong Entity Loaded",
-      "prompt": "In Jimmy's cabin dream, Charlie had an app that could summon Slenderman based on the weather and time. What appeared when he used it?",
-      "options": [
-        "The Mr. Incredible image that gets darker and darker",
-        "A giant version of the weather app's sun icon",
-        "Herobrine holding an umbrella"
+        "Raising the vaping age from 18 to 21",
+        "Keeping the speed limit at 65",
+        "Banning outside food at the movies"
       ],
       "answer": [
         0
       ],
-      "explanation": "The summoning app worked, technically. It just loaded a completely different uncanny figure.",
+      "explanation": "D's alien-contact test hinged on whether young people would still be denied vapes. The connection was entirely his.",
+      "receipts": [
+        {
+          "sender": "Dimitri",
+          "date": "2025-04-01",
+          "text": "If aliens are real I feel like trump wouldn’t have raised the age of vaping from 18-21 like why would he take away that from young people in a world where aliens are real and in contact with the government prob"
+        }
+      ]
+    },
+    {
+      "id": "jacky-galaxys-edge-bathroom-alien-audio",
+      "kind": "single",
+      "category": "Immersive sound",
+      "title": "Surround Sound, Unfortunately",
+      "prompt": "What did Jacky report hearing in the Galaxy's Edge bathroom while he was trying to pee?",
+      "options": [
+        "A droid rating everyone's handwashing",
+        "Aliens shitting and flushing toilets",
+        "An Imperial officer announcing a bathroom inspection"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Even the bathroom had alien ambience. Nathan's verdict was that this was based.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2024-05-25",
+          "text": "Bruh the galaxy’s edge bathroom play audio of aliens shitting and flushing toilets as you’re taking a piss 😂😂😂"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-05-25",
+          "text": "That is so based"
+        }
+      ]
+    },
+    {
+      "id": "ronan-smelled-poop-before-it-came-out",
+      "kind": "single",
+      "category": "Early detection",
+      "title": "The Smell Arrived First",
+      "prompt": "Ronan woke up to a mystery smell, searched everywhere, then went to the bathroom and recognized a version ten times stronger. What conclusion did he reach?",
+      "options": [
+        "The plumbing was sending smells backward through time",
+        "Someone had hidden food under his bed",
+        "He'd smelled his own shit before it came out"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Charlie offered a competing explanation: had Ronan farted himself awake? The investigation remained very local.",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2024-07-04",
+          "text": "Bruh i woke up and i was like wtf is that smell couldn’t figure it out looked everywhere then i took a shit and it smelled the same but like x10 and it smelled so bad"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-07-04",
+          "text": "I think i smelled my own shit before it came out"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2024-07-04",
+          "text": "Did you fart yourself awake"
+        }
+      ]
+    },
+    {
+      "id": "charlie-numerical-dad-joke-cringe-metric",
+      "kind": "single",
+      "category": "Standards committee",
+      "title": "Ten Million DJ",
+      "prompt": "After watching hot-dog clips, Charlie proposed borrowing their numerical system for rating cringe. What was the unit?",
+      "options": [
+        "Dad jokes",
+        "Awkward silences",
+        "Secondhand embarrassments per minute"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Jimmy immediately supplied a reading of ten million DJ. The unit was ready for field use.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2024-10-31",
+          "text": "Im still watching hot dog clips and they put cringe level at a numerical dad joke metric, we ought to do that"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2024-10-31",
+          "text": "10 million DJ😂"
+        }
+      ]
+    },
+    {
+      "id": "nico-noodle-company-no-credit-lawsuit",
+      "kind": "single",
+      "category": "Corporate governance",
+      "title": "Clear the Trademark First",
+      "prompt": "Nico asked whether the group would sue over his hypothetical multimillion-dollar company. What was he planning to do that made Nathan immediately say yes?",
+      "options": [
+        "Charge the group for using their own nicknames",
+        "Use Noodle in the company name without crediting them",
+        "Replace every employee with a group-chat bot"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Nico hadn't even started the company and was already checking how much group credit he could leave out. Nathan offered no legal reassurance.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2025-01-15",
+          "text": "If I were to make a multi million dollar company that involved the word Noodle in the name and I didn’t credit any of you guys for it would yall sue me?"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-01-15",
+          "text": "Yeah"
+        }
+      ]
+    },
+    {
+      "id": "nathan-ben-two-ohio-cars-crashed-credit",
+      "kind": "single",
+      "category": "Lore ownership",
+      "title": "An Extremely Small Traffic Jam",
+      "prompt": "Nathan recalled telling Ben and Aidan an internet story about Ohio supposedly having only two cars. What was the story's punchline?",
+      "options": [
+        "Both cars belonged to the same driving instructor",
+        "They spent the whole day waiting at opposite red lights",
+        "The two cars crashed into each other"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Ben said he'd heard the story at summer camp and probably told Nathan first, then claimed credit. Jimmy was still asking whether it was true.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2023-06-07",
+          "text": "Ben remember when I told u and Aidan that in like 1895 or sumn there were only two cars in all of Ohio and they crashed into each other and we were laughing for like 20 mins"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-06-07",
+          "text": "Cuz I saw it on the internet"
+        },
+        {
+          "sender": "Ben",
+          "date": "2023-06-07",
+          "text": "Bro i heard that story in summer camp p sure i told you lmao"
+        },
+        {
+          "sender": "Ben",
+          "date": "2023-06-07",
+          "text": "Thus i take credit for a very hilarious trivia 😎"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2023-06-07",
+          "text": "Wait is that true😂"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-white-claw-terrible-soda-recollection",
+      "kind": "single",
+      "category": "Taste testing",
+      "title": "Zero Stars for This Soda",
+      "prompt": "Jimmy recalled trying White Claw without knowing what it was. What did he think he was drinking when he complained about the taste?",
+      "options": [
+        "Soda",
+        "An energy drink",
+        "An unusually weak lemonade"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Jimmy's review was simple: this soda was terrible. The product had been entered in the wrong category.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2024-04-19",
-          "text": "I had this weirdly elaborate dream me and Charlie were just jittin around in a lakeside cabin and he had an app where you can make slenderman appear based on weather and time and he made him appear but instead of slenderman it was that image of Mr incredible where he gets darker and darker"
+          "date": "2024-08-21",
+          "text": "I didn’t know what it was I was like eew this soda is terrible😂"
         }
       ]
     }
