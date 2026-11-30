@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-23",
-  "edition": 18,
+  "date": "2026-11-30",
+  "edition": 25,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,292 +9,292 @@
   },
   "questions": [
     {
-      "id": "jimmy-big-mac-pbj-ingenious-snack",
+      "id": "nathan-fantasy-roster-combine-fullback",
       "kind": "single",
-      "category": "Food engineering",
-      "title": "Patent Already Pending",
-      "prompt": "Nathan remembered Jimmy announcing an ‘ingenious snack idea’ involving jelly on both sides of a slice of bread. What did everyone else point out he'd invented?",
+      "category": "Fantasy Stim League",
+      "title": "Built for the Run Game",
+      "prompt": "Nathan's offensive roster already had chocolate milk at running back and a scooter at receiver. Who did he remember to add at fullback?",
       "options": [
-        "A double-decker sandwich",
-        "A peanut-butter calzone",
-        "French toast without the cooking"
+        "A John Deere combine harvester",
+        "A Roomba with a stiff-arm",
+        "A forklift carrying Hodor"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jimmy stood by the product. He said he made them daily and called it the Big Mac PB&J.",
+      "explanation": "Ronan called it Fantasy Stim League. Nathan realized he'd left the combine harvester off the team sheet.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2024-09-27",
-          "text": "Jimmy lol do u remember when you were like “I have an ingenious snack idea you put jelly on both sides of a piece of bread and then PB on 1 side to surround it”"
+          "date": "2024-09-03",
+          "text": "QB: Simo Häyhä\nRB: chocolate milk\nRT: sudowudo\nRG: A&W root beer float\nC: hodor\nLG: charlie murlin\nLT: cool stick I found outside\nTE: keetongu from bionicle\nWR1: Five guys two patty cheeseburger\nWR2: ninebot electric scooter\nWR3: Ben 10"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-09-03",
+          "text": "Fantasy Stim League"
         },
         {
           "sender": "Nathan",
-          "date": "2024-09-27",
-          "text": "And we were just like “you mean a double decker sandwich?”"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-09-27",
-          "text": "I make those daily lol I like to call it the Big Mac PB&J"
+          "date": "2024-09-03",
+          "text": "I have John Deere combine harvester as my fullback forgot to add"
         }
       ]
     },
     {
-      "id": "nathan-can-farts-release-outside-atmosphere",
+      "id": "ronan-dream-invincible-curious-george-super-punch",
       "kind": "single",
-      "category": "Emissions policy",
-      "title": "Take It Outside",
-      "prompt": "After describing a cong where the couch area smelled like farts for most of the evening, what containment plan did Nathan propose for next time?",
+      "category": "Dream boss fight",
+      "title": "Curiosity Has Hands",
+      "prompt": "Ronan described a dream enemy that kept finding him and punching a little harder each time. What was preparing to deliver the final super-punch when he woke up?",
       "options": [
-        "Assign everyone a different window",
-        "Can the farts and release them outside",
-        "Run a leaf blower behind the couch"
+        "A campus mascot with boxing gloves",
+        "A fat, invincible Curious George",
+        "A life-size Rock 'Em Sock 'Em robot"
       ],
       "answer": [
         1
       ],
-      "explanation": "The problem had become the entire house's atmosphere. Nathan's solution was portable emissions storage.",
+      "explanation": "The setting was his frat house. Campus safety was also there, dressed like Zoolander in zebra pants, which apparently offered little reassurance.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2024-04-08",
-          "text": "Dude it was actually so bad sometimes like sitting with Quincy’s nico zach and Jimmy I was smelling a fart for 70% of the 90 mins we were all on the couch"
+          "sender": "Ronan",
+          "date": "2023-05-04",
+          "text": "It was like this fat invincible version of curious george and it would just punch you slightly harder every time it got to you and it was mad realistic bcs i was in our frat house and all the boys were there i woke up right before it was about to super punch my shit"
         },
         {
-          "sender": "Nathan",
-          "date": "2024-04-08",
-          "text": "If our farts r coming at the detriment of the entire houses atmosphere we should can them to release outside next time 💯"
+          "sender": "Ronan",
+          "date": "2023-05-04",
+          "text": "And the campus safety officer was there but he was like zoolander version with zebra pants"
         }
       ]
     },
     {
-      "id": "nico-dream-foot-long-slug-world-takeover",
+      "id": "jimmy-elf-adult-size-childhood-theory",
       "kind": "single",
-      "category": "Dream invasion",
-      "title": "A Slow-Moving Threat",
-      "prompt": "Nico described a dream about the world being taken over and called it ‘soooooo op.’ What was doing the conquering?",
+      "category": "Christmas cinema",
+      "title": "Elf Biology",
+      "prompt": "As a kid, Jimmy had an explanation for why Will Ferrell towered over everyone in Elf. What did he think was happening?",
       "options": [
-        "House cats wearing little suits",
-        "Shopping carts moving by themselves",
-        "Massive one-foot slugs"
+        "Buddy had been enlarged by Christmas magic",
+        "The other elves hadn't eaten enough candy",
+        "Buddy was an adult and the other elves were children"
       ],
       "answer": [
         2
       ],
-      "explanation": "The planet had fallen to foot-long slugs. Nico's review of the experience was overwhelmingly positive.",
+      "explanation": "Jimmy hadn't clocked that Buddy was a regular human. He thought elves just grew into Will Ferrell.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2022-03-30",
-          "text": "I had a dream where massive 1 foot slugs were taking over the world it was soooooo op"
+          "sender": "Jimmy",
+          "date": "2022-11-06",
+          "text": "When I was a kid I didn’t realize Will Ferrell clearly isn’t an Elf and thought the reason he was bigger than the elves was because he was an adult and not because they’re elves"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-11-06",
+          "text": "Like I didn’t realize they’re naturally tiny and that he’s a regular ass dude"
         }
       ]
     },
     {
-      "id": "dimitri-aliens-vaping-age-evidence",
+      "id": "nico-art-essay-request-chat-debate",
       "kind": "single",
-      "category": "Extraterrestrial policy",
-      "title": "The Nicotine Test",
-      "prompt": "Dimitri found an unusual reason to doubt that the government was in contact with aliens. Which rule did he think made no sense in a world where aliens were real?",
+      "category": "Research department",
+      "title": "Please Argue for Academic Credit",
+      "prompt": "Nico needed points for an essay on medieval versus ancient art. How did he try to put the chat to work?",
       "options": [
-        "Raising the vaping age from 18 to 21",
-        "Keeping the speed limit at 65",
-        "Banning outside food at the movies"
+        "Ask Dimitri and Jonathan to have the debate for him",
+        "Ask Jacky to draw both periods from memory",
+        "Ask everyone to vote on which civilization had better drip"
       ],
       "answer": [
         0
       ],
-      "explanation": "D's alien-contact test hinged on whether young people would still be denied vapes. The connection was entirely his.",
+      "explanation": "He requested a conversation he could mine for essay arguments. Dimitri promptly asked how ancient they were talking, and the department got to work.",
       "receipts": [
         {
+          "sender": "Nico",
+          "date": "2023-12-09",
+          "text": "Yo Dimitri and Jonathan can yall cook up a conversation about whether medieval art is either a rejection or continuation of ancient art so I can get some good points to argue for for this essay💯💯"
+        },
+        {
           "sender": "Dimitri",
-          "date": "2025-04-01",
-          "text": "If aliens are real I feel like trump wouldn’t have raised the age of vaping from 18-21 like why would he take away that from young people in a world where aliens are real and in contact with the government prob"
+          "date": "2023-12-09",
+          "text": "how ancient?"
+        },
+        {
+          "sender": "Nico",
+          "date": "2023-12-09",
+          "text": "Egypt and Rome"
+        },
+        {
+          "sender": "Dimitri",
+          "date": "2023-12-09",
+          "text": "from what I know I dont see how medieval art would be connected to Egypt but I think theres probably a connection with Rome just with a much stronger influence of Christianity"
         }
       ]
     },
     {
-      "id": "jacky-galaxys-edge-bathroom-alien-audio",
+      "id": "charlie-toots-escalating-stink-desensitization",
       "kind": "single",
-      "category": "Immersive sound",
-      "title": "Surround Sound, Unfortunately",
-      "prompt": "What did Jacky report hearing in the Galaxy's Edge bathroom while he was trying to pee?",
+      "category": "Noodle science",
+      "title": "The Stink Arms Race",
+      "prompt": "Charlie reasoned that years of exposure should have made the group immune to its own fart smells. Since they still smelled bad, what did he conclude?",
       "options": [
-        "A droid rating everyone's handwashing",
-        "Aliens shitting and flushing toilets",
-        "An Imperial officer announcing a bathroom inspection"
+        "The couch was storing every previous fart",
+        "Each new toot must be stinkier than the last",
+        "Everyone's sense of smell was improving together"
       ],
       "answer": [
         1
       ],
-      "explanation": "Even the bathroom had alien ambience. Nathan's verdict was that this was based.",
+      "explanation": "Desensitization should have kicked in years ago. Charlie's model therefore required constant increases in fart power. Nico called it a beautiful theory.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2025-03-03",
+          "text": "I’m starting to think that each one of our toots is stinkier than the last one because we should’ve gotten desensitized to the stink years ago"
+        },
+        {
+          "sender": "Nico",
+          "date": "2025-03-03",
+          "text": "This is a beautiful theory"
+        }
+      ]
+    },
+    {
+      "id": "jacky-clone-wars-trailer-landline-alert",
+      "kind": "single",
+      "category": "Breaking Star Wars news",
+      "title": "This Could Not Wait",
+      "prompt": "Jacky recalled getting so hyped by the Clone Wars season-three trailer that he had to alert a friend immediately. How did he deliver the news?",
+      "options": [
+        "Burned the trailer onto a DVD and biked it over",
+        "Printed screenshots and brought them to school",
+        "Called him on the landline"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "People were catching lightsabers. This warranted a household telephone call.",
       "receipts": [
         {
           "sender": "Jacky",
-          "date": "2024-05-25",
-          "text": "Bruh the galaxy’s edge bathroom play audio of aliens shitting and flushing toilets as you’re taking a piss 😂😂😂"
+          "date": "2025-02-07",
+          "text": "I remember back when the clone wars s3 trailer dropped I got so hyped I called Alex Lee over da fucking landline to tell him about it"
         },
         {
-          "sender": "Nathan",
-          "date": "2024-05-25",
-          "text": "That is so based"
+          "sender": "Jacky",
+          "date": "2025-02-07",
+          "text": "Shit was unprecedented ppl catching lightsabers n shit"
         }
       ]
     },
     {
-      "id": "ronan-smelled-poop-before-it-came-out",
+      "id": "ben-pottery-smudge-postmodern-expressionism-bit",
       "kind": "single",
-      "category": "Early detection",
-      "title": "The Smell Arrived First",
-      "prompt": "Ronan woke up to a mystery smell, searched everywhere, then went to the bathroom and recognized a version ten times stronger. What conclusion did he reach?",
+      "category": "Art defense",
+      "title": "The Smudge Was Intentional",
+      "prompt": "In Ben's pottery bit, he had accidentally smudged his work. What defense was he preparing for the art teacher?",
       "options": [
-        "The plumbing was sending smells backward through time",
-        "Someone had hidden food under his bed",
-        "He'd smelled his own shit before it came out"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Charlie offered a competing explanation: had Ronan farted himself awake? The investigation remained very local.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2024-07-04",
-          "text": "Bruh i woke up and i was like wtf is that smell couldn’t figure it out looked everywhere then i took a shit and it smelled the same but like x10 and it smelled so bad"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-07-04",
-          "text": "I think i smelled my own shit before it came out"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2024-07-04",
-          "text": "Did you fart yourself awake"
-        }
-      ]
-    },
-    {
-      "id": "charlie-numerical-dad-joke-cringe-metric",
-      "kind": "single",
-      "category": "Standards committee",
-      "title": "Ten Million DJ",
-      "prompt": "After watching hot-dog clips, Charlie proposed borrowing their numerical system for rating cringe. What was the unit?",
-      "options": [
-        "Dad jokes",
-        "Awkward silences",
-        "Secondhand embarrassments per minute"
+        "It was post-modern expressionism",
+        "The kiln had sabotaged his original vision",
+        "The piece was designed to be viewed underwater"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jimmy immediately supplied a reading of ten million DJ. The unit was ready for field use.",
+      "explanation": "A pottery mistake could apparently be reclassified as an artistic movement. Ben was ready with the terminology.",
       "receipts": [
         {
-          "sender": "Charlie",
-          "date": "2024-10-31",
-          "text": "Im still watching hot dog clips and they put cringe level at a numerical dad joke metric, we ought to do that"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-10-31",
-          "text": "10 million DJ😂"
+          "sender": "Ben",
+          "date": "2023-02-13",
+          "text": "Me trying to explain to my art teacher the smudge i accidentally made on my pottery is post-modern expressionism"
         }
       ]
     },
     {
-      "id": "nico-noodle-company-no-credit-lawsuit",
+      "id": "nathan-meal-delivery-robot-poop-plan",
       "kind": "single",
-      "category": "Corporate governance",
-      "title": "Clear the Trademark First",
-      "prompt": "Nico asked whether the group would sue over his hypothetical multimillion-dollar company. What was he planning to do that made Nathan immediately say yes?",
+      "category": "Last-mile delivery",
+      "title": "Special Instructions",
+      "prompt": "Nathan imagined a burrito bowl arriving with a giant shit on top. What piece of delivery infrastructure was central to his proposed sabotage?",
       "options": [
-        "Charge the group for using their own nicknames",
-        "Use Noodle in the company name without crediting them",
-        "Replace every employee with a group-chat bot"
+        "A restaurant's drive-through pneumatic tube",
+        "A meal-delivery robot he could open and send onward",
+        "A drone with a second, much worse cargo compartment"
       ],
       "answer": [
         1
       ],
-      "explanation": "Nico hadn't even started the company and was already checking how much group credit he could leave out. Nathan offered no legal reassurance.",
+      "explanation": "His plan was to pry open the robot, add the unwanted delivery, close it and let it finish the route.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2025-01-15",
-          "text": "If I were to make a multi million dollar company that involved the word Noodle in the name and I didn’t credit any of you guys for it would yall sue me?"
+          "sender": "Nathan",
+          "date": "2024-03-18",
+          "text": "One day soon im gonna pry open the hood of one of those meal delivery robots and poop in it then close it back up and send it on its way"
         },
         {
           "sender": "Nathan",
-          "date": "2025-01-15",
-          "text": "Yeah"
+          "date": "2024-03-18",
+          "text": "Could u imagine yur burrito bowl arrives at yur door and there’s a giant smelly shit on top of it"
         }
       ]
     },
     {
-      "id": "nathan-ben-two-ohio-cars-crashed-credit",
+      "id": "ronan-force-weight-plate-stops-rolling",
       "kind": "single",
-      "category": "Lore ownership",
-      "title": "An Extremely Small Traffic Jam",
-      "prompt": "Nathan recalled telling Ben and Aidan an internet story about Ohio supposedly having only two cars. What was the story's punchline?",
+      "category": "Jedi trials",
+      "title": "The Force Awakens at the Gym",
+      "prompt": "Ronan announced he'd just used the Force and wished he'd filmed it. What had apparently obeyed his outstretched hand?",
       "options": [
-        "Both cars belonged to the same driving instructor",
-        "They spent the whole day waiting at opposite red lights",
-        "The two cars crashed into each other"
+        "A basketball that rolled back uphill",
+        "A dumbbell that stopped mid-fall",
+        "A runaway weight plate that stopped rolling"
       ],
       "answer": [
         2
       ],
-      "explanation": "Ben said he'd heard the story at summer camp and probably told Nathan first, then claimed credit. Jimmy was still asking whether it was true.",
+      "explanation": "He'd extended his hand as a joke and the plate stopped completely. Ronan conceded it was a coincidence, but the timing still deserved a report.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2023-06-07",
-          "text": "Ben remember when I told u and Aidan that in like 1895 or sumn there were only two cars in all of Ohio and they crashed into each other and we were laughing for like 20 mins"
+          "sender": "Ronan",
+          "date": "2023-06-16",
+          "text": "Bruh on god i just used the force"
         },
         {
-          "sender": "Nathan",
-          "date": "2023-06-07",
-          "text": "Cuz I saw it on the internet"
+          "sender": "Ronan",
+          "date": "2023-06-16",
+          "text": "Nah bro my weight plate was rolling away like not stopping anytime soon and i just put my hand out like i was using the force as a joke and it just stopped completely"
         },
         {
-          "sender": "Ben",
-          "date": "2023-06-07",
-          "text": "Bro i heard that story in summer camp p sure i told you lmao"
-        },
-        {
-          "sender": "Ben",
-          "date": "2023-06-07",
-          "text": "Thus i take credit for a very hilarious trivia 😎"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2023-06-07",
-          "text": "Wait is that true😂"
+          "sender": "Ronan",
+          "date": "2023-06-16",
+          "text": "It was def a coincidence but that shit was crazy"
         }
       ]
     },
     {
-      "id": "jimmy-white-claw-terrible-soda-recollection",
+      "id": "jimmy-baby-family-photo-edited-in",
       "kind": "single",
-      "category": "Taste testing",
-      "title": "Zero Stars for This Soda",
-      "prompt": "Jimmy recalled trying White Claw without knowing what it was. What did he think he was drinking when he complained about the taste?",
+      "category": "Family archives",
+      "title": "Fix It in Post",
+      "prompt": "Jimmy said his family still roasted him for crying on vacation when he was one or two. What workaround had they used for the photo?",
       "options": [
-        "Soda",
-        "An energy drink",
-        "An unusually weak lemonade"
+        "Edited him into it afterward",
+        "Photographed an empty stroller in his place",
+        "Used a cardboard cutout of his face"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jimmy's review was simple: this soda was terrible. The product had been entered in the wrong category.",
+      "explanation": "Jimmy's defense was that he had been a baby. The family photo had needed post-production before he'd even learned to pose.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2024-08-21",
-          "text": "I didn’t know what it was I was like eew this soda is terrible😂"
+          "date": "2022-10-31",
+          "text": "When I was 1-2 I was at a family vacation and wouldn’t stop crying so they edited me into the photo and my extended family was roasting me about it I’m like haha yeah… I was a baby"
         }
       ]
     }
