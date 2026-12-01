@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "edition": 25,
+  "date": "2026-12-01",
+  "edition": 26,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,292 +9,307 @@
   },
   "questions": [
     {
-      "id": "nathan-fantasy-roster-combine-fullback",
+      "id": "charlie-laptop-coffee-shop-ninety-million-deal",
       "kind": "single",
-      "category": "Fantasy Stim League",
-      "title": "Built for the Run Game",
-      "prompt": "Nathan's offensive roster already had chocolate milk at running back and a scooter at receiver. Who did he remember to add at fullback?",
+      "category": "Computer requirements",
+      "title": "Business-Class Hardware",
+      "prompt": "While everyone argued over what laptop Charlie needed, he supplied his own use case. What did he want to be able to do?",
       "options": [
-        "A John Deere combine harvester",
-        "A Roomba with a stiff-arm",
-        "A forklift carrying Hodor"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Ronan called it Fantasy Stim League. Nathan realized he'd left the combine harvester off the team sheet.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-09-03",
-          "text": "QB: Simo Häyhä\nRB: chocolate milk\nRT: sudowudo\nRG: A&W root beer float\nC: hodor\nLG: charlie murlin\nLT: cool stick I found outside\nTE: keetongu from bionicle\nWR1: Five guys two patty cheeseburger\nWR2: ninebot electric scooter\nWR3: Ben 10"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-09-03",
-          "text": "Fantasy Stim League"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-09-03",
-          "text": "I have John Deere combine harvester as my fullback forgot to add"
-        }
-      ]
-    },
-    {
-      "id": "ronan-dream-invincible-curious-george-super-punch",
-      "kind": "single",
-      "category": "Dream boss fight",
-      "title": "Curiosity Has Hands",
-      "prompt": "Ronan described a dream enemy that kept finding him and punching a little harder each time. What was preparing to deliver the final super-punch when he woke up?",
-      "options": [
-        "A campus mascot with boxing gloves",
-        "A fat, invincible Curious George",
-        "A life-size Rock 'Em Sock 'Em robot"
+        "Run a stock exchange from the campus library",
+        "Close a $90 million deal in a coffee shop in twenty minutes",
+        "Buy a coffee shop so he'd never have to leave his laptop"
       ],
       "answer": [
         1
       ],
-      "explanation": "The setting was his frat house. Campus safety was also there, dressed like Zoolander in zebra pants, which apparently offered little reassurance.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2023-05-04",
-          "text": "It was like this fat invincible version of curious george and it would just punch you slightly harder every time it got to you and it was mad realistic bcs i was in our frat house and all the boys were there i woke up right before it was about to super punch my shit"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2023-05-04",
-          "text": "And the campus safety officer was there but he was like zoolander version with zebra pants"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-elf-adult-size-childhood-theory",
-      "kind": "single",
-      "category": "Christmas cinema",
-      "title": "Elf Biology",
-      "prompt": "As a kid, Jimmy had an explanation for why Will Ferrell towered over everyone in Elf. What did he think was happening?",
-      "options": [
-        "Buddy had been enlarged by Christmas magic",
-        "The other elves hadn't eaten enough candy",
-        "Buddy was an adult and the other elves were children"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Jimmy hadn't clocked that Buddy was a regular human. He thought elves just grew into Will Ferrell.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2022-11-06",
-          "text": "When I was a kid I didn’t realize Will Ferrell clearly isn’t an Elf and thought the reason he was bigger than the elves was because he was an adult and not because they’re elves"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2022-11-06",
-          "text": "Like I didn’t realize they’re naturally tiny and that he’s a regular ass dude"
-        }
-      ]
-    },
-    {
-      "id": "nico-art-essay-request-chat-debate",
-      "kind": "single",
-      "category": "Research department",
-      "title": "Please Argue for Academic Credit",
-      "prompt": "Nico needed points for an essay on medieval versus ancient art. How did he try to put the chat to work?",
-      "options": [
-        "Ask Dimitri and Jonathan to have the debate for him",
-        "Ask Jacky to draw both periods from memory",
-        "Ask everyone to vote on which civilization had better drip"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "He requested a conversation he could mine for essay arguments. Dimitri promptly asked how ancient they were talking, and the department got to work.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2023-12-09",
-          "text": "Yo Dimitri and Jonathan can yall cook up a conversation about whether medieval art is either a rejection or continuation of ancient art so I can get some good points to argue for for this essay💯💯"
-        },
-        {
-          "sender": "Dimitri",
-          "date": "2023-12-09",
-          "text": "how ancient?"
-        },
-        {
-          "sender": "Nico",
-          "date": "2023-12-09",
-          "text": "Egypt and Rome"
-        },
-        {
-          "sender": "Dimitri",
-          "date": "2023-12-09",
-          "text": "from what I know I dont see how medieval art would be connected to Egypt but I think theres probably a connection with Rome just with a much stronger influence of Christianity"
-        }
-      ]
-    },
-    {
-      "id": "charlie-toots-escalating-stink-desensitization",
-      "kind": "single",
-      "category": "Noodle science",
-      "title": "The Stink Arms Race",
-      "prompt": "Charlie reasoned that years of exposure should have made the group immune to its own fart smells. Since they still smelled bad, what did he conclude?",
-      "options": [
-        "The couch was storing every previous fart",
-        "Each new toot must be stinkier than the last",
-        "Everyone's sense of smell was improving together"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Desensitization should have kicked in years ago. Charlie's model therefore required constant increases in fart power. Nico called it a beautiful theory.",
+      "explanation": "The others were comparing specs. Charlie was trying to become the guy who briefly enters a coffee shop and conducts an enormous deal.",
       "receipts": [
         {
           "sender": "Charlie",
-          "date": "2025-03-03",
-          "text": "I’m starting to think that each one of our toots is stinkier than the last one because we should’ve gotten desensitized to the stink years ago"
+          "date": "2022-06-17",
+          "text": "I don’t need a powerful pc"
         },
         {
-          "sender": "Nico",
-          "date": "2025-03-03",
-          "text": "This is a beautiful theory"
+          "sender": "Charlie",
+          "date": "2022-06-17",
+          "text": "Need a fucking laptop so I can be one of those business tycoon who steps in a coffee shop for 20mins doing a 90 million deal"
         }
       ]
     },
     {
-      "id": "jacky-clone-wars-trailer-landline-alert",
+      "id": "nico-the-boys-first-discoverer-new-rule",
       "kind": "single",
-      "category": "Breaking Star Wars news",
-      "title": "This Could Not Wait",
-      "prompt": "Jacky recalled getting so hyped by the Clone Wars season-three trailer that he had to alert a friend immediately. How did he deliver the news?",
+      "category": "Official television history",
+      "title": "Please Update Your Memories",
+      "prompt": "Nico announced a new rule about The Boys. What version of events did he want the entire group to accept?",
       "options": [
-        "Burned the trailer onto a DVD and biked it over",
-        "Printed screenshots and brought them to school",
-        "Called him on the landline"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "People were catching lightsabers. This warranted a household telephone call.",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2025-02-07",
-          "text": "I remember back when the clone wars s3 trailer dropped I got so hyped I called Alex Lee over da fucking landline to tell him about it"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-02-07",
-          "text": "Shit was unprecedented ppl catching lightsabers n shit"
-        }
-      ]
-    },
-    {
-      "id": "ben-pottery-smudge-postmodern-expressionism-bit",
-      "kind": "single",
-      "category": "Art defense",
-      "title": "The Smudge Was Intentional",
-      "prompt": "In Ben's pottery bit, he had accidentally smudged his work. What defense was he preparing for the art teacher?",
-      "options": [
-        "It was post-modern expressionism",
-        "The kiln had sabotaged his original vision",
-        "The piece was designed to be viewed underwater"
+        "Nobody had seen it before him, and everyone owed him thanks for discovering it",
+        "They'd all watched it together and forgotten the entire thing",
+        "The show had been secretly based on Noodle from the start"
       ],
       "answer": [
         0
       ],
-      "explanation": "A pottery mistake could apparently be reclassified as an artistic movement. Ben was ready with the terminology.",
+      "explanation": "Nico wasn't recommending a show so much as rewriting the group's viewing history and assigning himself the credit.",
       "receipts": [
         {
-          "sender": "Ben",
-          "date": "2023-02-13",
-          "text": "Me trying to explain to my art teacher the smudge i accidentally made on my pottery is post-modern expressionism"
+          "sender": "Nico",
+          "date": "2022-09-04",
+          "text": "Ok so here’s the new rule. None of you guys have watched the boys before and I am the first one that discovered it and you all thank me for showing it yo you"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2022-09-04",
+          "text": "That’s rly how it felt when me and johannes started"
         }
       ]
     },
     {
-      "id": "nathan-meal-delivery-robot-poop-plan",
+      "id": "nathan-wizard-secret-society-smoking",
       "kind": "single",
-      "category": "Last-mile delivery",
-      "title": "Special Instructions",
-      "prompt": "Nathan imagined a burrito bowl arriving with a giant shit on top. What piece of delivery infrastructure was central to his proposed sabotage?",
+      "category": "Wizard induction",
+      "title": "The Ritual Is Pretty Casual",
+      "prompt": "Nathan said he might be inducted into a secret society that made people wizards. What did doing ‘wizard shit’ actually mean, by his own explanation?",
       "options": [
-        "A restaurant's drive-through pneumatic tube",
-        "A meal-delivery robot he could open and send onward",
-        "A drone with a second, much worse cargo compartment"
+        "Playing Skyrim with every spell mod installed",
+        "Wearing robes to study for chemistry",
+        "Smoking a lot of weed"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "There was apparently a ritual, but Nathan stressed it sounded much more casual than he was making it sound. Ronan said he'd have thought it was sick at eleven.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2023-04-25",
+          "text": "I think I’m about to be inducted into like a “secret society” but not rly more just like a group of friends that do “wizard shit”"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-04-25",
+          "text": "Like u just go to some ritual thing where they make u a “wizard” 😂 and then you do wizard shit which just means smoke a lot of weed"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-04-25",
+          "text": "It’s a lot more casual sounding than I’m describing it lmao"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2023-04-25",
+          "text": "I would have thought that was sick when i was like 11"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-noodle-olympics-milk-shot-points",
+      "kind": "single",
+      "category": "Olympic rulebook",
+      "title": "The Dairy Event",
+      "prompt": "Jimmy wanted a milk challenge in the Noodle Olympics, but with a scoring system instead of requiring everyone to finish. How would competitors earn points?",
+      "options": [
+        "One point for each shot of milk drunk",
+        "One point for identifying each milk by taste",
+        "One point for every minute without burping"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Sixteen shots were available, with a point for each one. Jimmy had turned finishing your milk into a score-based event.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2025-03-15",
+          "text": "Noodle Olympics should have us do the milk challenge but instead of finishing it you just get a point for each shot of milk you have out of 16 shots"
+        }
+      ]
+    },
+    {
+      "id": "ben-noodle-dei-hosting-congs-hiring-policy",
+      "kind": "single",
+      "category": "Human resources",
+      "title": "An Objection from HR",
+      "prompt": "While the group ranked who supplied the most congs, Ben invoked Noodle's DEI policy. What hiring criterion was he objecting to?",
+      "options": [
+        "Giving extra credit for being in every side chat",
+        "Selecting people based on how many congs they provide",
+        "Requiring candidates to solve a Rubik's cube"
       ],
       "answer": [
         1
       ],
-      "explanation": "His plan was to pry open the robot, add the unwanted delivery, close it and let it finish the route.",
+      "explanation": "The hosting leaderboard had acquired an employment-law objection. Ben argued that providing congs favored members with more resources.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2024-03-18",
-          "text": "One day soon im gonna pry open the hood of one of those meal delivery robots and poop in it then close it back up and send it on its way"
+          "sender": "Jimmy",
+          "date": "2023-12-10",
+          "text": "Me you Nico are probably 80% of congs at least big ones"
         },
         {
-          "sender": "Nathan",
-          "date": "2024-03-18",
-          "text": "Could u imagine yur burrito bowl arrives at yur door and there’s a giant smelly shit on top of it"
+          "sender": "Ben",
+          "date": "2023-12-10",
+          "text": "As part of Noodle DEI policy, hiring based on providing of congs creates a disparaging impact on lower socio-economic class members"
         }
       ]
     },
     {
-      "id": "ronan-force-weight-plate-stops-rolling",
+      "id": "dimitri-noodle-ten-passes-recruiting-chats",
       "kind": "single",
-      "category": "Jedi trials",
-      "title": "The Force Awakens at the Gym",
-      "prompt": "Ronan announced he'd just used the Force and wished he'd filmed it. What had apparently obeyed his outstretched hand?",
+      "category": "Noodle Inc growth",
+      "title": "The Product Is More Customers",
+      "prompt": "Dimitri proposed selling ten passes into Noodle chat per member. What was supposed to happen after those ten people joined?",
       "options": [
-        "A basketball that rolled back uphill",
-        "A dumbbell that stopped mid-fall",
-        "A runaway weight plate that stopped rolling"
+        "They'd pay for a lifetime exemption from chat laws",
+        "They'd replace the least active members in the main chat",
+        "They'd form another chat and recruit still more people"
       ],
       "answer": [
         2
       ],
-      "explanation": "He'd extended his hand as a joke and the plate stopped completely. Ronan conceded it was a coincidence, but the timing still deserved a report.",
+      "explanation": "Nathan identified the pyramid shape immediately. Dimitri supplied the updated terminology: multi-level marketing.",
       "receipts": [
         {
-          "sender": "Ronan",
-          "date": "2023-06-16",
-          "text": "Bruh on god i just used the force"
+          "sender": "Dimitri",
+          "date": "2024-11-19",
+          "text": "We all can sell 10 passes into noodle chat"
         },
         {
-          "sender": "Ronan",
-          "date": "2023-06-16",
-          "text": "Nah bro my weight plate was rolling away like not stopping anytime soon and i just put my hand out like i was using the force as a joke and it just stopped completely"
+          "sender": "Dimitri",
+          "date": "2024-11-19",
+          "text": "And then with those 10 people plus you form a new chat to recruit more people into"
         },
         {
-          "sender": "Ronan",
-          "date": "2023-06-16",
-          "text": "It was def a coincidence but that shit was crazy"
+          "sender": "Nathan",
+          "date": "2024-11-19",
+          "text": "Isn’t this just a pyramid scheme with extra steps"
+        },
+        {
+          "sender": "Dimitri",
+          "date": "2024-11-19",
+          "text": "Yeah its now called multi level marketing"
         }
       ]
     },
     {
-      "id": "jimmy-baby-family-photo-edited-in",
+      "id": "jacky-star-wars-fan-tiers-lightning-fingertips",
       "kind": "single",
-      "category": "Family archives",
-      "title": "Fix It in Post",
-      "prompt": "Jimmy said his family still roasted him for crying on vacation when he was one or two. What workaround had they used for the photo?",
+      "category": "Power scaling",
+      "title": "Unlimited Lore",
+      "prompt": "Nathan ranked Star Wars fans into six tiers, and Jacky claimed he'd already reached level six. How did Jacky illustrate just how far beyond the group he was?",
       "options": [
-        "Edited him into it afterward",
-        "Photographed an empty stroller in his place",
-        "Used a cardboard cutout of his face"
+        "Declared himself a god with lightning shooting from his fingertips",
+        "Claimed he could name every background extra by heartbeat",
+        "Announced he'd personally written the lost sequel trilogy"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jimmy's defense was that he had been a baby. The family photo had needed post-production before he'd even learned to pose.",
+      "explanation": "Nathan had made a fan hierarchy. Jacky had become a god in human clothing.",
       "receipts": [
         {
+          "sender": "Nathan",
+          "date": "2022-06-15",
+          "text": "1 Casuals\n2 Movie enthusiasts may watch the bigger live action shows \n3 all tv and game enthusiasts \n4 Myself\n5 super mega mega fans that dwarf my cast majority knowledge\n6 £§@»€)¿¡"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2022-06-15",
+          "text": "I’ve unironically reached level 6 at one point in my life"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2022-06-15",
+          "text": "I'm like a god in human clothing! LIGHTNING BOLTS SHOOT FROM MY FINGERTIPS!"
+        }
+      ]
+    },
+    {
+      "id": "ronan-aidan-vr-war-thunder-real-pilot-misunderstanding",
+      "kind": "single",
+      "category": "Flight credentials",
+      "title": "Congratulations on the Dogfight",
+      "prompt": "Nathan recalled Ronan congratulating Aidan as though he'd sent footage from an actual military dogfight. Where had Aidan's clip really come from?",
+      "options": [
+        "A remote-control plane with a tiny cockpit camera",
+        "War Thunder in a VR headset",
+        "A cockpit exhibit in an aviation museum"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Aidan clarified that he'd owned the headset before Ronan thought he was already a pilot. Jimmy confirmed VR War Thunder was fire.",
+      "receipts": [
+        {
+          "sender": "Aidan",
+          "date": "2023-07-26",
+          "text": "I’ve had the vr headset since before ronan though I was already a pilot lol. That’s what that video was from"
+        },
+        {
           "sender": "Jimmy",
-          "date": "2022-10-31",
-          "text": "When I was 1-2 I was at a family vacation and wouldn’t stop crying so they edited me into the photo and my extended family was roasting me about it I’m like haha yeah… I was a baby"
+          "date": "2023-07-26",
+          "text": "Vr warthunder was fire"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-07-26",
+          "text": "That was sop how Ronan thought u had just sent a highlight clip of u in a military aircraft killing someone in a dog fight to civilians and was like congrats dude that’s sick"
+        }
+      ]
+    },
+    {
+      "id": "charlie-rigby-youtube-response-research",
+      "kind": "single",
+      "category": "Reply preparation",
+      "title": "Let Me Consult the Experts",
+      "prompt": "Charlie announced he was researching how to respond in chat. What was his chosen preparation material?",
+      "options": [
+        "A compilation of Saul Goodman closing arguments",
+        "A guide to winning arguments without raising your voice",
+        "Top funny Rigby moments on YouTube"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "A reply was pending. Charlie had gone to the Regular Show highlight reel for guidance.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2022-05-08",
+          "text": "Watching top funny Rigby moments on YouTube to decide how to respond"
+        }
+      ]
+    },
+    {
+      "id": "nathan-lego-conversation-pocket-transforming-robot",
+      "kind": "single",
+      "category": "Always prepared",
+      "title": "He Had One on Him",
+      "prompt": "Nathan mentioned liking Lego and choosing civil engineering. How did the eighteen-year-old he was talking to demonstrate that he liked Lego too?",
+      "options": [
+        "Pulled a transforming Lego robot out of his pocket",
+        "Produced a laminated ranking of every Lego game",
+        "Opened a briefcase containing a complete Lego city"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The robot could turn into a Team Fortress gun. Nathan was then receiving a Team Fortress explanation; Ronan observed that the guy had come strapped with the Lego robot.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2023-06-26",
+          "text": "He’s 18 and when I said “I like legos, so i thought sure I’ll do civil engineering” he said “aye I like legos too” (not a civil major) and pulled a Lego robot out of his pocket and now he’s describing it to us"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2023-06-26",
+          "text": "Strapped with the lego robot at work is crazy 😂😂"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-06-26",
+          "text": "Describing team fortress two to us (none of us have ever played and I’m just tryna entertain him) because his Lego robot can transform in a team fortress gun"
         }
       ]
     }
