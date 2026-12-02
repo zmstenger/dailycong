@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "edition": 26,
+  "date": "2026-12-02",
+  "edition": 27,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,307 +9,277 @@
   },
   "questions": [
     {
-      "id": "charlie-laptop-coffee-shop-ninety-million-deal",
+      "id": "nico-nathan-ios-update-silent-troubleshooting",
       "kind": "single",
-      "category": "Computer requirements",
-      "title": "Business-Class Hardware",
-      "prompt": "While everyone argued over what laptop Charlie needed, he supplied his own use case. What did he want to be able to do?",
+      "category": "Technical support",
+      "title": "Never Interrupt an Update",
+      "prompt": "Nathan thought updating iOS might fix a problem. Nico said he already knew it wouldn't. Why hadn't he warned Nathan?",
       "options": [
-        "Run a stock exchange from the campus library",
-        "Close a $90 million deal in a coffee shop in twenty minutes",
-        "Buy a coffee shop so he'd never have to leave his laptop"
+        "He wanted to win a bet about how long the update took",
+        "He wanted Nathan to get the update anyway",
+        "He'd promised Charlie not to provide free tech support"
       ],
       "answer": [
         1
       ],
-      "explanation": "The others were comparing specs. Charlie was trying to become the guy who briefly enters a coffee shop and conducts an enormous deal.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2022-06-17",
-          "text": "I don’t need a powerful pc"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2022-06-17",
-          "text": "Need a fucking laptop so I can be one of those business tycoon who steps in a coffee shop for 20mins doing a 90 million deal"
-        }
-      ]
-    },
-    {
-      "id": "nico-the-boys-first-discoverer-new-rule",
-      "kind": "single",
-      "category": "Official television history",
-      "title": "Please Update Your Memories",
-      "prompt": "Nico announced a new rule about The Boys. What version of events did he want the entire group to accept?",
-      "options": [
-        "Nobody had seen it before him, and everyone owed him thanks for discovering it",
-        "They'd all watched it together and forgotten the entire thing",
-        "The show had been secretly based on Noodle from the start"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nico wasn't recommending a show so much as rewriting the group's viewing history and assigning himself the credit.",
+      "explanation": "Nico's troubleshooting silence had a separate objective: getting Nathan onto the update. Ronan reacted with fire.",
       "receipts": [
         {
           "sender": "Nico",
-          "date": "2022-09-04",
-          "text": "Ok so here’s the new rule. None of you guys have watched the boys before and I am the first one that discovered it and you all thank me for showing it yo you"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2022-09-04",
-          "text": "That’s rly how it felt when me and johannes started"
-        }
-      ]
-    },
-    {
-      "id": "nathan-wizard-secret-society-smoking",
-      "kind": "single",
-      "category": "Wizard induction",
-      "title": "The Ritual Is Pretty Casual",
-      "prompt": "Nathan said he might be inducted into a secret society that made people wizards. What did doing ‘wizard shit’ actually mean, by his own explanation?",
-      "options": [
-        "Playing Skyrim with every spell mod installed",
-        "Wearing robes to study for chemistry",
-        "Smoking a lot of weed"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "There was apparently a ritual, but Nathan stressed it sounded much more casual than he was making it sound. Ronan said he'd have thought it was sick at eleven.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2023-04-25",
-          "text": "I think I’m about to be inducted into like a “secret society” but not rly more just like a group of friends that do “wizard shit”"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2023-04-25",
-          "text": "Like u just go to some ritual thing where they make u a “wizard” 😂 and then you do wizard shit which just means smoke a lot of weed"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2023-04-25",
-          "text": "It’s a lot more casual sounding than I’m describing it lmao"
+          "date": "2025-02-15",
+          "text": "Nathan said he thought upgrading iOS might fix it but I knew it wouldn’t so I didn’t say anything cuz I wanted him to get the update😂"
         },
         {
           "sender": "Ronan",
-          "date": "2023-04-25",
-          "text": "I would have thought that was sick when i was like 11"
+          "date": "2025-02-15",
+          "text": "Reacted 🔥 to “ Nathan said he thought upgrading iOS might fix it but I knew it wouldn’t so I didn’t say anything cuz I wanted him to get the update😂”"
         }
       ]
     },
     {
-      "id": "jimmy-noodle-olympics-milk-shot-points",
+      "id": "jimmy-fresh-prince-cross-country-cab-intro",
       "kind": "single",
-      "category": "Olympic rulebook",
-      "title": "The Dairy Event",
-      "prompt": "Jimmy wanted a milk challenge in the Noodle Olympics, but with a scoring system instead of requiring everyone to finish. How would competitors earn points?",
+      "category": "Transportation lore",
+      "title": "That's a Serious Fare",
+      "prompt": "Because the TV version of the Fresh Prince intro cut out the plane section, what did Jimmy believe for years?",
       "options": [
-        "One point for each shot of milk drunk",
-        "One point for identifying each milk by taste",
-        "One point for every minute without burping"
+        "Will had taken a cab all the way from Philadelphia to Bel Air",
+        "Bel Air was a neighborhood just outside Philadelphia",
+        "The entire move had been a dream during the basketball game"
       ],
       "answer": [
         0
       ],
-      "explanation": "Sixteen shots were available, with a point for each one. Jimmy had turned finishing your milk into a score-based event.",
+      "explanation": "The missing flight left Jimmy picturing one extremely committed taxi ride.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2025-03-15",
-          "text": "Noodle Olympics should have us do the milk challenge but instead of finishing it you just get a point for each shot of milk you have out of 16 shots"
+          "date": "2023-04-06",
+          "text": "The fresh prince intro on tv cuts out the parts of the song where he’s on the plane so for years I thought he took a cab all the way from Philly to Bel Air"
         }
       ]
     },
     {
-      "id": "ben-noodle-dei-hosting-congs-hiring-policy",
+      "id": "ronan-debunks-nathan-hunger-games-nerf-ember",
       "kind": "single",
-      "category": "Human resources",
-      "title": "An Objection from HR",
-      "prompt": "While the group ranked who supplied the most congs, Ben invoked Noodle's DEI policy. What hiring criterion was he objecting to?",
+      "category": "The Ember incident",
+      "title": "Can I Go Next Time?",
+      "prompt": "Ronan got excited about Nathan's story of a Hunger Games-style Nerf event. What did Ronan do that accidentally got the event debunked?",
       "options": [
-        "Giving extra credit for being in every side chat",
-        "Selecting people based on how many congs they provide",
-        "Requiring candidates to solve a Rubik's cube"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The hosting leaderboard had acquired an employment-law objection. Ben argued that providing congs favored members with more resources.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2023-12-10",
-          "text": "Me you Nico are probably 80% of congs at least big ones"
-        },
-        {
-          "sender": "Ben",
-          "date": "2023-12-10",
-          "text": "As part of Noodle DEI policy, hiring based on providing of congs creates a disparaging impact on lower socio-economic class members"
-        }
-      ]
-    },
-    {
-      "id": "dimitri-noodle-ten-passes-recruiting-chats",
-      "kind": "single",
-      "category": "Noodle Inc growth",
-      "title": "The Product Is More Customers",
-      "prompt": "Dimitri proposed selling ten passes into Noodle chat per member. What was supposed to happen after those ten people joined?",
-      "options": [
-        "They'd pay for a lifetime exemption from chat laws",
-        "They'd replace the least active members in the main chat",
-        "They'd form another chat and recruit still more people"
+        "Searched the supposed arena on Google Street View",
+        "Asked a Nerf tournament organizer about the rules",
+        "Texted Nathan's mom to ask if he could go next time"
       ],
       "answer": [
         2
       ],
-      "explanation": "Nathan identified the pyramid shape immediately. Dimitri supplied the updated terminology: multi-level marketing.",
+      "explanation": "Nico remembered Nathan calling it The Ember and explaining that it didn't have a website because it was pretty unknown. Ronan's attempt to join had ruined the lore.",
       "receipts": [
         {
-          "sender": "Dimitri",
-          "date": "2024-11-19",
-          "text": "We all can sell 10 passes into noodle chat"
+          "sender": "Ronan",
+          "date": "2024-07-22",
+          "text": "The most op lore was when nathan made up this lore about some hunger games nerf war thing he went to and i was so excited about it i texted colleen and asked if we could go next time i was in cleveland, leading to the existence of such a thing being debunked and nathan being mad af at me 😂"
         },
         {
-          "sender": "Dimitri",
-          "date": "2024-11-19",
-          "text": "And then with those 10 people plus you form a new chat to recruit more people into"
+          "sender": "Nico",
+          "date": "2024-07-22",
+          "text": "NAAHH BRUH he was also telling me that it was called The Ember"
         },
         {
-          "sender": "Nathan",
-          "date": "2024-11-19",
-          "text": "Isn’t this just a pyramid scheme with extra steps"
-        },
-        {
-          "sender": "Dimitri",
-          "date": "2024-11-19",
-          "text": "Yeah its now called multi level marketing"
+          "sender": "Nico",
+          "date": "2024-07-22",
+          "text": "I remember asking him what the website for the place was called and he said they don’t have one cuz they are pretty unknown"
         }
       ]
     },
     {
-      "id": "jacky-star-wars-fan-tiers-lightning-fingertips",
+      "id": "charlie-aliens-fusion-power-elimination-cutoff",
       "kind": "single",
-      "category": "Power scaling",
-      "title": "Unlimited Lore",
-      "prompt": "Nathan ranked Star Wars fans into six tiers, and Jacky claimed he'd already reached level six. How did Jacky illustrate just how far beyond the group he was?",
+      "category": "First-contact policy",
+      "title": "Congratulations, You're a Target",
+      "prompt": "In Charlie's hypothetical, aliens could ignore a species until it reached a certain technological milestone. What achievement would make them decide it had to be eliminated?",
       "options": [
-        "Declared himself a god with lightning shooting from his fingertips",
-        "Claimed he could name every background extra by heartbeat",
-        "Announced he'd personally written the lost sequel trilogy"
+        "Getting access to fusion power",
+        "Inventing a social network that stayed profitable",
+        "Building a telescope that could see the aliens' house"
       ],
       "answer": [
         0
       ],
-      "explanation": "Nathan had made a fan hierarchy. Jacky had become a god in human clothing.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2022-06-15",
-          "text": "1 Casuals\n2 Movie enthusiasts may watch the bigger live action shows \n3 all tv and game enthusiasts \n4 Myself\n5 super mega mega fans that dwarf my cast majority knowledge\n6 £§@»€)¿¡"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2022-06-15",
-          "text": "I’ve unironically reached level 6 at one point in my life"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2022-06-15",
-          "text": "I'm like a god in human clothing! LIGHTNING BOLTS SHOOT FROM MY FINGERTIPS!"
-        }
-      ]
-    },
-    {
-      "id": "ronan-aidan-vr-war-thunder-real-pilot-misunderstanding",
-      "kind": "single",
-      "category": "Flight credentials",
-      "title": "Congratulations on the Dogfight",
-      "prompt": "Nathan recalled Ronan congratulating Aidan as though he'd sent footage from an actual military dogfight. Where had Aidan's clip really come from?",
-      "options": [
-        "A remote-control plane with a tiny cockpit camera",
-        "War Thunder in a VR headset",
-        "A cockpit exhibit in an aviation museum"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Aidan clarified that he'd owned the headset before Ronan thought he was already a pilot. Jimmy confirmed VR War Thunder was fire.",
-      "receipts": [
-        {
-          "sender": "Aidan",
-          "date": "2023-07-26",
-          "text": "I’ve had the vr headset since before ronan though I was already a pilot lol. That’s what that video was from"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2023-07-26",
-          "text": "Vr warthunder was fire"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2023-07-26",
-          "text": "That was sop how Ronan thought u had just sent a highlight clip of u in a military aircraft killing someone in a dog fight to civilians and was like congrats dude that’s sick"
-        }
-      ]
-    },
-    {
-      "id": "charlie-rigby-youtube-response-research",
-      "kind": "single",
-      "category": "Reply preparation",
-      "title": "Let Me Consult the Experts",
-      "prompt": "Charlie announced he was researching how to respond in chat. What was his chosen preparation material?",
-      "options": [
-        "A compilation of Saul Goodman closing arguments",
-        "A guide to winning arguments without raising your voice",
-        "Top funny Rigby moments on YouTube"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "A reply was pending. Charlie had gone to the Regular Show highlight reel for guidance.",
+      "explanation": "Humanity's energy breakthrough had become the point at which aliens could no longer leave it alone. Ronan immediately wanted the fusion scale for his power armor.",
       "receipts": [
         {
           "sender": "Charlie",
-          "date": "2022-05-08",
-          "text": "Watching top funny Rigby moments on YouTube to decide how to respond"
+          "date": "2024-07-11",
+          "text": "I feel like if aliens exist, a species getting access to fusion power is the cut off of when you can no longer ignore the existence of it and have to eliminate them"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-07-11",
+          "text": "Need that fusion power scale for my power armor"
         }
       ]
     },
     {
-      "id": "nathan-lego-conversation-pocket-transforming-robot",
+      "id": "jacky-breaking-bad-meth-cooking-worst-part-bit",
       "kind": "single",
-      "category": "Always prepared",
-      "title": "He Had One on Him",
-      "prompt": "Nathan mentioned liking Lego and choosing civil engineering. How did the eighteen-year-old he was talking to demonstrate that he liked Lego too?",
+      "category": "Television criticism",
+      "title": "Have You Tried Removing the Premise?",
+      "prompt": "While the group debated the worst parts of Breaking Bad, Jacky made his own sarcastic contribution. Which part did he claim the writers should have thought of something else for?",
       "options": [
-        "Pulled a transforming Lego robot out of his pocket",
-        "Produced a laminated ranking of every Lego game",
-        "Opened a briefcase containing a complete Lego city"
+        "The fact that everyone kept using cars",
+        "The meth cooking",
+        "The choice to set it anywhere on Earth"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "He followed up by questioning why The Walking Dead had walking zombies. Jacky's fix was to reconsider the entire premise.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2025-02-17",
+          "text": "My least favorite part about the show prolly is the meth cooking like why meth cooking like you really couldn’t have thought of something else?"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-02-17",
+          "text": "Why does the walking dead have walking zombies in it like if they just removed the zombies then the shows title would just make no sense"
+        }
+      ]
+    },
+    {
+      "id": "ben-tpain-youth-convention-balloon-walkoff-account",
+      "kind": "single",
+      "category": "Concert hazards",
+      "title": "A Very Small Stage Invasion",
+      "prompt": "Ben said T-Pain played his high-school youth group's national convention and apparently walked off. What did Ben say someone had thrown onstage?",
+      "options": [
+        "A full-size inflatable swimming pool",
+        "A plastic recorder",
+        "A balloon"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Ben's account of the abrupt exit involved a balloon. A remarkably lightweight item to end a concert with.",
+      "receipts": [
+        {
+          "sender": "Ben",
+          "date": "2022-07-23",
+          "text": "T-Pain played at my high school youth group’s national convention and apparently walked off cuz someone threw a balloon on the stage 😂😂😂😂"
+        }
+      ]
+    },
+    {
+      "id": "zach-ricky-costume-smokes-lets-go-house-show",
+      "kind": "single",
+      "category": "Method costuming",
+      "title": "Stay in Character",
+      "prompt": "At a house show, a smoker recognized Zach's Ricky costume. How did Zach immediately put the costume to work?",
+      "options": [
+        "Hit him with ‘smokes, let's go’",
+        "Asked him to invest in Freedom 35",
+        "Declared the venue a new branch of Sunnyvale"
       ],
       "answer": [
         0
       ],
-      "explanation": "The robot could turn into a Team Fortress gun. Nathan was then receiving a Team Fortress explanation; Ronan observed that the guy had come strapped with the Lego robot.",
+      "explanation": "The other guy was already holding a cigarette. Zach had been handed the perfect Ricky opening.",
+      "receipts": [
+        {
+          "sender": "Zach",
+          "date": "2022-10-29",
+          "text": "Lol at one of the house shows we went to last night I met a dude who recognized the Ricky costume as he was smoking a cig so of course I go “smokes let’s go”"
+        }
+      ]
+    },
+    {
+      "id": "nathan-aztec-death-whistle-heroic-run-now",
+      "kind": "single",
+      "category": "Imaginary heroics",
+      "title": "Go! Run Now!",
+      "prompt": "Nathan imagined dramatically shielding a girl from a terrifying noise and telling her to run. What was the actual threat in his scenario?",
+      "options": [
+        "A Bluetooth speaker stuck playing the THX intro",
+        "A guy with an Aztec death whistle",
+        "A lost delivery driver yelling through a megaphone"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The emergency was somebody with a whistle. Nathan had already announced that he wanted to sneak up on people with one.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2023-06-26",
-          "text": "He’s 18 and when I said “I like legos, so i thought sure I’ll do civil engineering” he said “aye I like legos too” (not a civil major) and pulled a Lego robot out of his pocket and now he’s describing it to us"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2023-06-26",
-          "text": "Strapped with the lego robot at work is crazy 😂😂"
+          "date": "2024-10-19",
+          "text": "I wanna sneak up behind u with an Aztec death whistle"
         },
         {
           "sender": "Nathan",
-          "date": "2023-06-26",
-          "text": "Describing team fortress two to us (none of us have ever played and I’m just tryna entertain him) because his Lego robot can transform in a team fortress gun"
+          "date": "2024-10-19",
+          "text": "Imagine you throw yo girl behind u from where the noise is coming from and scream “GO, RUN NOW”"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-mystery-book-ending-first-self-spoiler",
+      "kind": "single",
+      "category": "Reading strategy",
+      "title": "The Spoiler Came from Inside",
+      "prompt": "Jimmy recalled skipping to the end of And Then There Were None to pass a quiz, then deciding the story sounded good. What happened when he went back and read it?",
+      "options": [
+        "He accused the class of switching his copy for a sequel",
+        "He stopped at the last chapter so the twist could remain a surprise",
+        "He got mad that he'd spoiled it for himself"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Reading the ending had successfully sold Jimmy on the book. It had also already given him the ending.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2025-04-01",
+          "text": "Bro never read and then there were none"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2025-04-01",
+          "text": "I remember reading the end so I can pass the quiz and then being like wait the lore sounds op so I read it and then was mad that I spoiled it for myself"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2025-04-01",
+          "text": "Cuz the end is a twist in of itself so it makes the back third of the book so much different"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-three-noodle-dads-cheese-barn-photo",
+      "kind": "single",
+      "category": "The parent crossover",
+      "title": "Dad Cong",
+      "prompt": "Jimmy said he couldn't explain to his dad why a particular photo made him laugh so hard. Where had three Noodle dads congregated?",
+      "options": [
+        "A cheese barn",
+        "A trampoline park",
+        "A Build-A-Bear workshop"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Zach identified the trio as Dan, Jim Sr. and Sean. The photo had produced a Noodle dad crossover at the cheese barn.",
+      "receipts": [
+        {
+          "sender": "Zach",
+          "date": "2022-05-15",
+          "text": "The pic of Dan Jim sr and Sean Mullen at the cheese barn was so hax"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-05-15",
+          "text": "I can’t explain to my dad why it was so funny but when I saw 3 noodle dads at a cheese barn I couldn’t stop laughing"
         }
       ]
     }
