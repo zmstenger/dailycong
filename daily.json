@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "edition": 27,
+  "date": "2026-12-03",
+  "edition": 28,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,277 +9,312 @@
   },
   "questions": [
     {
-      "id": "nico-nathan-ios-update-silent-troubleshooting",
+      "id": "nico-dad-chipmunk-tail-field-study",
       "kind": "single",
-      "category": "Technical support",
-      "title": "Never Interrupt an Update",
-      "prompt": "Nathan thought updating iOS might fix a problem. Nico said he already knew it wouldn't. Why hadn't he warned Nathan?",
+      "category": "Dad science",
+      "title": "Peer Review Pending",
+      "prompt": "Nico's dad bought a trap and planned to spray-paint chipmunks' tails before releasing them. What question was this backyard research meant to answer?",
       "options": [
-        "He wanted to win a bet about how long the update took",
-        "He wanted Nathan to get the update anyway",
-        "He'd promised Charlie not to provide free tech support"
+        "Would the other chipmunks refuse to recognize them?",
+        "Would the released chipmunks come back?",
+        "Would the paint make them easier to train?"
       ],
       "answer": [
         1
       ],
-      "explanation": "Nico's troubleshooting silence had a separate objective: getting Nathan onto the update. Ronan reacted with fire.",
+      "explanation": "The painted tails were the tracking system for a chipmunk return study. Nathan immediately recognized it as the kind of experiment Dan would do.",
       "receipts": [
         {
           "sender": "Nico",
-          "date": "2025-02-15",
-          "text": "Nathan said he thought upgrading iOS might fix it but I knew it wouldn’t so I didn’t say anything cuz I wanted him to get the update😂"
+          "date": "2024-06-09",
+          "text": "Bruh my dad bought an animal trap so he can catch chipmunks and spray paint their tails"
         },
         {
-          "sender": "Ronan",
-          "date": "2025-02-15",
-          "text": "Reacted 🔥 to “ Nathan said he thought upgrading iOS might fix it but I knew it wouldn’t so I didn’t say anything cuz I wanted him to get the update😂”"
+          "sender": "Nico",
+          "date": "2024-06-09",
+          "text": "to see if they return to our backyard again"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-06-09",
+          "text": "That’s an experiment Dan would do"
         }
       ]
     },
     {
-      "id": "jimmy-fresh-prince-cross-country-cab-intro",
+      "id": "jimmy-roommate-separate-bananas-call",
       "kind": "single",
-      "category": "Transportation lore",
-      "title": "That's a Serious Fare",
-      "prompt": "Because the TV version of the Fresh Prince intro cut out the plane section, what did Jimmy believe for years?",
+      "category": "Phone clarifications",
+      "title": "Separate Bananas",
+      "prompt": "Jimmy's roommate told his dad he was ‘eating a banana with Jimmy.’ What clarification did the call apparently require a few seconds later?",
       "options": [
-        "Will had taken a cab all the way from Philadelphia to Bel Air",
-        "Bel Air was a neighborhood just outside Philadelphia",
-        "The entire move had been a dream during the basketball game"
+        "They each had their own banana",
+        "Jimmy was the name of the banana",
+        "The banana was only there for decoration"
       ],
       "answer": [
         0
       ],
-      "explanation": "The missing flight left Jimmy picturing one extremely committed taxi ride.",
+      "explanation": "A perfectly normal update had somehow left the banana-sharing arrangement unclear.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2023-04-06",
-          "text": "The fresh prince intro on tv cuts out the parts of the song where he’s on the plane so for years I thought he took a cab all the way from Philly to Bel Air"
+          "date": "2023-09-21",
+          "text": "My roommates dad called him and he goes “I’m chillin, just eating a banana with Jimmy” and then after a few seconds he goes “no dad we each have our own banana”"
         }
       ]
     },
     {
-      "id": "ronan-debunks-nathan-hunger-games-nerf-ember",
+      "id": "jacky-christmas-mariah-face-melting-project",
       "kind": "single",
-      "category": "The Ember incident",
-      "title": "Can I Go Next Time?",
-      "prompt": "Ronan got excited about Nathan's story of a Hunger Games-style Nerf event. What did Ronan do that accidentally got the event debunked?",
+      "category": "Seasonal filmmaking",
+      "title": "All I Want for Christmas Is Skin",
+      "prompt": "Jacky's Christmas project had a guy open a box and get his face melted off. Who was waiting inside the box?",
       "options": [
-        "Searched the supposed arena on Google Street View",
-        "Asked a Nerf tournament organizer about the rules",
-        "Texted Nathan's mom to ask if he could go next time"
+        "The Grinch",
+        "Michael Bublé",
+        "Mariah Carey"
       ],
       "answer": [
         2
       ],
-      "explanation": "Nico remembered Nathan calling it The Ember and explaining that it didn't have a website because it was pretty unknown. Ronan's attempt to join had ruined the lore.",
+      "explanation": "Jacky said he handled both the box-opening and face-melting scenes. A very different kind of Christmas special.",
       "receipts": [
         {
-          "sender": "Ronan",
-          "date": "2024-07-22",
-          "text": "The most op lore was when nathan made up this lore about some hunger games nerf war thing he went to and i was so excited about it i texted colleen and asked if we could go next time i was in cleveland, leading to the existence of such a thing being debunked and nathan being mad af at me 😂"
+          "sender": "Jacky",
+          "date": "2023-12-06",
+          "text": "The idea we came up with was a guy opening a box during Christmas time finding Mariah Carey inside of it who melts his face off"
         },
         {
-          "sender": "Nico",
-          "date": "2024-07-22",
-          "text": "NAAHH BRUH he was also telling me that it was called The Ember"
-        },
-        {
-          "sender": "Nico",
-          "date": "2024-07-22",
-          "text": "I remember asking him what the website for the place was called and he said they don’t have one cuz they are pretty unknown"
+          "sender": "Jacky",
+          "date": "2023-12-06",
+          "text": "I did the box opening and face melting scenes"
         }
       ]
     },
     {
-      "id": "charlie-aliens-fusion-power-elimination-cutoff",
+      "id": "ben-taking-it-easy-exclusion-law",
       "kind": "single",
-      "category": "First-contact policy",
-      "title": "Congratulations, You're a Target",
-      "prompt": "In Charlie's hypothetical, aliens could ignore a species until it reached a certain technological milestone. What achievement would make them decide it had to be eliminated?",
+      "category": "Noodle jurisprudence",
+      "title": "The Night Off Act",
+      "prompt": "Jimmy pointed out that Ben had said he wanted to take it easy that night. What rule did Ben invoke to explain why everyone else's hangout still counted as exclusion?",
       "options": [
-        "Getting access to fusion power",
-        "Inventing a social network that stayed profitable",
-        "Building a telescope that could see the aliens' house"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Humanity's energy breakthrough had become the point at which aliens could no longer leave it alone. Ronan immediately wanted the fusion scale for his power armor.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2024-07-11",
-          "text": "I feel like if aliens exist, a species getting access to fusion power is the cut off of when you can no longer ignore the existence of it and have to eliminate them"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-07-11",
-          "text": "Need that fusion power scale for my power armor"
-        }
-      ]
-    },
-    {
-      "id": "jacky-breaking-bad-meth-cooking-worst-part-bit",
-      "kind": "single",
-      "category": "Television criticism",
-      "title": "Have You Tried Removing the Premise?",
-      "prompt": "While the group debated the worst parts of Breaking Bad, Jacky made his own sarcastic contribution. Which part did he claim the writers should have thought of something else for?",
-      "options": [
-        "The fact that everyone kept using cars",
-        "The meth cooking",
-        "The choice to set it anywhere on Earth"
+        "If he stayed in, everyone had to send him a written summary",
+        "If he didn't want to go out, nobody else was legally allowed to hang out",
+        "If he declined, the hangout had to be renamed a meeting"
       ],
       "answer": [
         1
       ],
-      "explanation": "He followed up by questioning why The Walking Dead had walking zombies. Jacky's fix was to reconsider the entire premise.",
+      "explanation": "Ben's quiet night was apparently supposed to be legally binding on everyone else. Zach agreed that a hangout without him was a hallucination.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2025-02-17",
-          "text": "My least favorite part about the show prolly is the meth cooking like why meth cooking like you really couldn’t have thought of something else?"
+          "sender": "Jimmy",
+          "date": "2022-12-12",
+          "text": "You said you wanted to take it easy tn🥲"
         },
-        {
-          "sender": "Jacky",
-          "date": "2025-02-17",
-          "text": "Why does the walking dead have walking zombies in it like if they just removed the zombies then the shows title would just make no sense"
-        }
-      ]
-    },
-    {
-      "id": "ben-tpain-youth-convention-balloon-walkoff-account",
-      "kind": "single",
-      "category": "Concert hazards",
-      "title": "A Very Small Stage Invasion",
-      "prompt": "Ben said T-Pain played his high-school youth group's national convention and apparently walked off. What did Ben say someone had thrown onstage?",
-      "options": [
-        "A full-size inflatable swimming pool",
-        "A plastic recorder",
-        "A balloon"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Ben's account of the abrupt exit involved a balloon. A remarkably lightweight item to end a concert with.",
-      "receipts": [
         {
           "sender": "Ben",
-          "date": "2022-07-23",
-          "text": "T-Pain played at my high school youth group’s national convention and apparently walked off cuz someone threw a balloon on the stage 😂😂😂😂"
+          "date": "2022-12-12",
+          "text": "If I don’t want to go out by law no one else is allowed to hang out common sense dude"
+        },
+        {
+          "sender": "Zach",
+          "date": "2022-12-12",
+          "text": "If I’m not at the hangout. Didn’t ask, exclusion, never happened it was a hallucination"
         }
       ]
     },
     {
-      "id": "zach-ricky-costume-smokes-lets-go-house-show",
+      "id": "nico-elden-ring-boss-snap-bot-coincidence",
       "kind": "single",
-      "category": "Method costuming",
-      "title": "Stay in Character",
-      "prompt": "At a house show, a smoker recognized Zach's Ricky costume. How did Zach immediately put the costume to work?",
+      "category": "Uninvited co-op",
+      "title": "The Boss Found Your Snapchat",
+      "prompt": "Nico described someone fighting Morgott in Elden Ring when an unnerving coincidence happened. What was it?",
       "options": [
-        "Hit him with ‘smokes, let's go’",
-        "Asked him to invest in Freedom 35",
-        "Declared the venue a new branch of Sunnyvale"
+        "A Snapchat bot with almost the boss's name added him",
+        "The controller read out his home address",
+        "A delivery driver arrived dressed as the boss"
       ],
       "answer": [
         0
       ],
-      "explanation": "The other guy was already holding a cigarette. Zach had been handed the perfect Ricky opening.",
+      "explanation": "Nico first wrote the bot's name as morgott, then corrected it to Margott. Not exactly the same spelling, but still a suspiciously timed friend request.",
       "receipts": [
         {
-          "sender": "Zach",
-          "date": "2022-10-29",
-          "text": "Lol at one of the house shows we went to last night I met a dude who recognized the Ricky costume as he was smoking a cig so of course I go “smokes let’s go”"
-        }
-      ]
-    },
-    {
-      "id": "nathan-aztec-death-whistle-heroic-run-now",
-      "kind": "single",
-      "category": "Imaginary heroics",
-      "title": "Go! Run Now!",
-      "prompt": "Nathan imagined dramatically shielding a girl from a terrifying noise and telling her to run. What was the actual threat in his scenario?",
-      "options": [
-        "A Bluetooth speaker stuck playing the THX intro",
-        "A guy with an Aztec death whistle",
-        "A lost delivery driver yelling through a megaphone"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The emergency was somebody with a whistle. Nathan had already announced that he wanted to sneak up on people with one.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-10-19",
-          "text": "I wanna sneak up behind u with an Aztec death whistle"
+          "sender": "Nico",
+          "date": "2022-03-30",
+          "text": "Christos was playing a boss called morgott in Elden ring and as he was fighting him a snap bot named morgott added him"
         },
         {
-          "sender": "Nathan",
-          "date": "2024-10-19",
-          "text": "Imagine you throw yo girl behind u from where the noise is coming from and scream “GO, RUN NOW”"
+          "sender": "Nico",
+          "date": "2022-03-30",
+          "text": "Wait the name was morgott"
+        },
+        {
+          "sender": "Nico",
+          "date": "2022-03-30",
+          "text": "Margott*"
         }
       ]
     },
     {
-      "id": "jimmy-mystery-book-ending-first-self-spoiler",
+      "id": "ronan-greeting-mistaken-mom",
       "kind": "single",
-      "category": "Reading strategy",
-      "title": "The Spoiler Came from Inside",
-      "prompt": "Jimmy recalled skipping to the end of And Then There Were None to pass a quiz, then deciding the story sounded good. What happened when he went back and read it?",
+      "category": "Mistaken identity",
+      "title": "Sorry, Mom",
+      "prompt": "Ronan said hello to a guy, got a normal greeting back, and then received an unexpected apology. Who had the guy thought Ronan was?",
       "options": [
-        "He accused the class of switching his copy for a sequel",
-        "He stopped at the last chapter so the twist could remain a surprise",
-        "He got mad that he'd spoiled it for himself"
+        "His landlord",
+        "His little brother",
+        "His mom"
       ],
       "answer": [
         2
       ],
-      "explanation": "Reading the ending had successfully sold Jimmy on the book. It had also already given him the ending.",
+      "explanation": "The guy's correction was ‘oh sorry i thought you were my mom.’ Ronan's response was understandably ‘huh.’",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2025-04-01",
-          "text": "Bro never read and then there were none"
+          "sender": "Ronan",
+          "date": "2023-10-17",
+          "text": "i said what’s up to this kid and he was like hey whats up then he goes oh sorry i thought you were my mom"
         },
         {
-          "sender": "Jimmy",
-          "date": "2025-04-01",
-          "text": "I remember reading the end so I can pass the quiz and then being like wait the lore sounds op so I read it and then was mad that I spoiled it for myself"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2025-04-01",
-          "text": "Cuz the end is a twist in of itself so it makes the back third of the book so much different"
+          "sender": "Ronan",
+          "date": "2023-10-17",
+          "text": "I was like huh 😂😂😂😂"
         }
       ]
     },
     {
-      "id": "jimmy-three-noodle-dads-cheese-barn-photo",
+      "id": "zach-preschool-rush-dad-announcement",
       "kind": "single",
-      "category": "The parent crossover",
-      "title": "Dad Cong",
-      "prompt": "Jimmy said he couldn't explain to his dad why a particular photo made him laugh so hard. Where had three Noodle dads congregated?",
+      "category": "Early recruitment",
+      "title": "We Got Him",
+      "prompt": "Three-year-old Zach asked to hear yesterday's song again before preschool. What did his dad immediately do?",
       "options": [
-        "A cheese barn",
-        "A trampoline park",
-        "A Build-A-Bear workshop"
+        "Stopped the car to explain every Rush album in order",
+        "Got out and rushed to tell Zach's mom that Zach liked Rush",
+        "Told the preschool Zach would be late for band practice"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "A repeat-song request was enough to trigger an immediate Rush-fan announcement to the other parent.",
+      "receipts": [
+        {
+          "sender": "Zach",
+          "date": "2022-10-19",
+          "text": "I was 3 in the car dad about to drive me to pre school  and I asked my dad “can we play the song we played yesterday”"
+        },
+        {
+          "sender": "Zach",
+          "date": "2022-10-19",
+          "text": "my dad immediately gets out of the car rushes to my mom and says"
+        },
+        {
+          "sender": "Zach",
+          "date": "2022-10-19",
+          "text": "zach likes rush!"
+        }
+      ]
+    },
+    {
+      "id": "jacky-dad-storm-lights-power-outage-flex",
+      "kind": "single",
+      "category": "Emergency preparedness",
+      "title": "Finally, a Disaster",
+      "prompt": "According to Jacky, a tornado knocked out the power and made his dad happy. What had finally become useful?",
+      "options": [
+        "All the random storm lights he'd bought",
+        "His collection of hand-cranked radios",
+        "A generator he'd built into a shopping cart"
       ],
       "answer": [
         0
       ],
-      "explanation": "Zach identified the trio as Dan, Jim Sr. and Sean. The photo had produced a Noodle dad crossover at the cheese barn.",
+      "explanation": "The outage was finally his chance to flex the storm lights. Nathan's assessment: ‘He invites the apocalypse.’",
       "receipts": [
         {
-          "sender": "Zach",
-          "date": "2022-05-15",
-          "text": "The pic of Dan Jim sr and Sean Mullen at the cheese barn was so hax"
+          "sender": "Jacky",
+          "date": "2025-01-12",
+          "text": "he was finally able to flex all the random ass storm lights he bought"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-01-12",
+          "text": "He invites the apocalypse"
+        }
+      ]
+    },
+    {
+      "id": "nathan-building-climb-phone-second-ascent",
+      "kind": "single",
+      "category": "Unscheduled sequels",
+      "title": "You Have to Go Back",
+      "prompt": "Nathan recalled being freaked out while climbing a big building. Why did he have to climb it all over again right after getting down?",
+      "options": [
+        "His friends demanded a take with better lighting",
+        "He realized he'd climbed the wrong building",
+        "He'd left his phone at the top"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Nathan said the second ascent wasn't even scary anymore. He was just pissed off.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-03-26",
+          "text": "when we went back down I left my phone all the way up at the top so I had to fucking climb all the way back up to get it"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2022-03-26",
+          "text": "Wasn’t even scared the second time just pissed off"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-tabletop-leadership-gpa-board-games",
+      "kind": "single",
+      "category": "Higher education",
+      "title": "Masters of Our Craft",
+      "prompt": "Jimmy found a two-credit class that counted toward his GPA. What was he getting academic credit for while Ben complained about watching an hour of silent film?",
+      "options": [
+        "Running a fantasy football league",
+        "Playing board games",
+        "Reviewing campus vending machines"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The official title was ‘tabletop games and leadership.’ Jimmy suggested Ben take board-game class instead; Ben told him to feck off.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2023-01-25",
+          "text": "So op boys me and my friend Ryan signed up for a 2 credit hour board game class"
         },
         {
           "sender": "Jimmy",
-          "date": "2022-05-15",
-          "text": "I can’t explain to my dad why it was so funny but when I saw 3 noodle dads at a cheese barn I couldn’t stop laughing"
+          "date": "2023-01-25",
+          "text": "Idk but it counts towards GPA and is under educational leadership the class is called “tabletop games and leadership”"
+        },
+        {
+          "sender": "Ben",
+          "date": "2023-01-25",
+          "text": "Film studies class got me watching an hour of silent film tn 😐"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2023-01-25",
+          "text": "Damn maybe you should take board game class instead🤓"
+        },
+        {
+          "sender": "Ben",
+          "date": "2023-01-25",
+          "text": "Feck off"
         }
       ]
     }
