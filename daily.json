@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "edition": 28,
+  "date": "2026-12-04",
+  "edition": 29,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,312 +9,272 @@
   },
   "questions": [
     {
-      "id": "nico-dad-chipmunk-tail-field-study",
+      "id": "nathan-charlie-recess-scooter-180-cong",
       "kind": "single",
-      "category": "Dad science",
-      "title": "Peer Review Pending",
-      "prompt": "Nico's dad bought a trap and planned to spray-paint chipmunks' tails before releasing them. What question was this backyard research meant to answer?",
+      "category": "Cong planning",
+      "title": "The Session Ends When He Lands It",
+      "prompt": "Nathan pitched spending the next cong watching Charlie try to land a 180 at a skateboard jump arena. What equipment was Charlie supposed to use?",
       "options": [
-        "Would the other chipmunks refuse to recognize them?",
-        "Would the released chipmunks come back?",
-        "Would the paint make them easier to train?"
+        "A shopping cart with one bad wheel",
+        "One of the wheeled recess trays from Boulevard",
+        "An office chair with the back removed"
       ],
       "answer": [
         1
       ],
-      "explanation": "The painted tails were the tracking system for a chipmunk return study. Nathan immediately recognized it as the kind of experiment Dan would do.",
+      "explanation": "The whole day was going to be devoted to Charlie landing a trick on elementary-school recess equipment. Nathan thought it would be really cool when he finally hit it.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2024-06-09",
-          "text": "Bruh my dad bought an animal trap so he can catch chipmunks and spray paint their tails"
-        },
-        {
-          "sender": "Nico",
-          "date": "2024-06-09",
-          "text": "to see if they return to our backyard again"
+          "sender": "Nathan",
+          "date": "2024-04-01",
+          "text": "Our next Cong should be going to a skateboard jump arena and watching charlie try to hit a 180 off of the jump all day using the tray with wheels fuckers they had outside boulevard at recess"
         },
         {
           "sender": "Nathan",
-          "date": "2024-06-09",
-          "text": "That’s an experiment Dan would do"
+          "date": "2024-04-01",
+          "text": "It would be rly cool when charlie fiballly hit it"
         }
       ]
     },
     {
-      "id": "jimmy-roommate-separate-bananas-call",
+      "id": "ben-dream-grandma-bad-haircut-disownment",
       "kind": "single",
-      "category": "Phone clarifications",
-      "title": "Separate Bananas",
-      "prompt": "Jimmy's roommate told his dad he was ‘eating a banana with Jimmy.’ What clarification did the call apparently require a few seconds later?",
+      "category": "Family dream court",
+      "title": "Disownment-Level Anger",
+      "prompt": "In Ben's dream, his grandma shamed him in front of the entire family with what he called ‘disownment level anger.’ What had he done?",
       "options": [
-        "They each had their own banana",
-        "Jimmy was the name of the banana",
-        "The banana was only there for decoration"
+        "Gotten a bad haircut",
+        "Brought store-bought cookies to dinner",
+        "Forgotten how to spell his own surname"
       ],
       "answer": [
         0
       ],
-      "explanation": "A perfectly normal update had somehow left the banana-sharing arrangement unclear.",
+      "explanation": "Dream Ben had committed a haircut offense serious enough to threaten his place in the family.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2023-09-21",
-          "text": "My roommates dad called him and he goes “I’m chillin, just eating a banana with Jimmy” and then after a few seconds he goes “no dad we each have our own banana”"
+          "sender": "Ben",
+          "date": "2022-12-29",
+          "text": "I fucking love those kinds of dreams where you do a little thing and everyone hates you I literally had one last night where my grandma was shaming me in front of my entire family for having a bad haircut lmao"
+        },
+        {
+          "sender": "Ben",
+          "date": "2022-12-29",
+          "text": "Like disownment level anger"
         }
       ]
     },
     {
-      "id": "jacky-christmas-mariah-face-melting-project",
+      "id": "dimitri-three-year-geoguessr-no-job-plan",
       "kind": "single",
-      "category": "Seasonal filmmaking",
-      "title": "All I Want for Christmas Is Skin",
-      "prompt": "Jacky's Christmas project had a guy open a box and get his face melted off. Who was waiting inside the box?",
+      "category": "Career development",
+      "title": "A Three-Year Plan",
+      "prompt": "Dimitri announced a plan to spend the next three years getting really into something instead of looking for a job. What was the new career track?",
       "options": [
-        "The Grinch",
-        "Michael Bublé",
-        "Mariah Carey"
+        "Ranking every gas-station sandwich",
+        "Professional Wii bowling",
+        "GeoGuessr"
       ],
       "answer": [
         2
       ],
-      "explanation": "Jacky said he handled both the box-opening and face-melting scenes. A very different kind of Christmas special.",
+      "explanation": "The job search was going to have to wait for the geography grind.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2023-12-06",
-          "text": "The idea we came up with was a guy opening a box during Christmas time finding Mariah Carey inside of it who melts his face off"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2023-12-06",
-          "text": "I did the box opening and face melting scenes"
+          "sender": "Dimitri",
+          "date": "2024-12-17",
+          "text": "Also guys I think im gonna take the next three years get realllllly into geoguesser and not look for a job"
         }
       ]
     },
     {
-      "id": "ben-taking-it-easy-exclusion-law",
+      "id": "jimmy-fart-airflow-jacky-glasses-design",
       "kind": "single",
-      "category": "Noodle jurisprudence",
-      "title": "The Night Off Act",
-      "prompt": "Jimmy pointed out that Ben had said he wanted to take it easy that night. What rule did Ben invoke to explain why everyone else's hangout still counted as exclusion?",
+      "category": "Fluid dynamics",
+      "title": "A Narrow Operating Window",
+      "prompt": "Jimmy described calibrating an imaginary fart for Jacky's face. It needed enough force to open his nostrils, but not enough to do what?",
       "options": [
-        "If he stayed in, everyone had to send him a written summary",
-        "If he didn't want to go out, nobody else was legally allowed to hang out",
-        "If he declined, the hangout had to be renamed a meeting"
+        "Set off a car alarm across the street",
+        "Knock his glasses off",
+        "Lift him completely out of his chair"
       ],
       "answer": [
         1
       ],
-      "explanation": "Ben's quiet night was apparently supposed to be legally binding on everyone else. Zach agreed that a hangout without him was a hallucination.",
+      "explanation": "Jimmy had specified both a minimum nostril-opening force and a maximum glasses-removal force. He followed the announcement with ‘Wrong gc oops.’",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2022-12-12",
-          "text": "You said you wanted to take it easy tn🥲"
+          "date": "2022-10-19",
+          "text": "Whenever I rip ass I imagine Jacky’s nose is gently positioned betwixt my buttocks and make sure the air stream is gentle enough that it won’t knock his glasses off but hard enough to open his nostrils a little bit so he can enjoy the full glory of my sphincter winkter"
         },
         {
-          "sender": "Ben",
-          "date": "2022-12-12",
-          "text": "If I don’t want to go out by law no one else is allowed to hang out common sense dude"
-        },
-        {
-          "sender": "Zach",
-          "date": "2022-12-12",
-          "text": "If I’m not at the hangout. Didn’t ask, exclusion, never happened it was a hallucination"
+          "sender": "Jimmy",
+          "date": "2022-10-19",
+          "text": "Wrong gc oops"
         }
       ]
     },
     {
-      "id": "nico-elden-ring-boss-snap-bot-coincidence",
+      "id": "jacky-star-wars-water-planet-lecture-silence",
       "kind": "single",
-      "category": "Uninvited co-op",
-      "title": "The Boss Found Your Snapchat",
-      "prompt": "Nico described someone fighting Morgott in Elden Ring when an unnerving coincidence happened. What was it?",
+      "category": "A rare lore opportunity",
+      "title": "Your Entire Life Has Led to This",
+      "prompt": "A professor asked for a water planet in Star Wars. What did Jacky report doing when his specialist subject finally came up in class?",
       "options": [
-        "A Snapchat bot with almost the boss's name added him",
-        "The controller read out his home address",
-        "A delivery driver arrived dressed as the boss"
+        "Got scared by the large lecture hall and said nothing",
+        "Started explaining why the question needed an era specified",
+        "Answered with a ten-minute comparison of ocean worlds"
       ],
       "answer": [
         0
       ],
-      "explanation": "Nico first wrote the bot's name as morgott, then corrected it to Margott. Not exactly the same spelling, but still a suspiciously timed friend request.",
+      "explanation": "The Star Wars opening had arrived. Jacky remained silent. Nico's entire response was ‘NO.’",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2022-03-30",
-          "text": "Christos was playing a boss called morgott in Elden ring and as he was fighting him a snap bot named morgott added him"
+          "sender": "Jacky",
+          "date": "2023-01-09",
+          "text": "Professor just asked the class for a water planet in Star Wars and it’s a large lecture hall I got scared and didn’t say anything 😢"
         },
         {
           "sender": "Nico",
-          "date": "2022-03-30",
-          "text": "Wait the name was morgott"
-        },
-        {
-          "sender": "Nico",
-          "date": "2022-03-30",
-          "text": "Margott*"
+          "date": "2023-01-09",
+          "text": "NO"
         }
       ]
     },
     {
-      "id": "ronan-greeting-mistaken-mom",
+      "id": "ronan-nathan-late-night-snack-hypocrisy",
       "kind": "single",
-      "category": "Mistaken identity",
-      "title": "Sorry, Mom",
-      "prompt": "Ronan said hello to a guy, got a normal greeting back, and then received an unexpected apology. Who had the guy thought Ronan was?",
+      "category": "Do as I say",
+      "title": "The 11 p.m. Critic",
+      "prompt": "Ronan called talking down to Nathan about late-night eating his favorite hobby. What was Ronan secretly doing himself?",
       "options": [
-        "His landlord",
-        "His little brother",
-        "His mom"
+        "Setting an alarm to inspect Nathan's fridge",
+        "Saving every snack receipt for a future argument",
+        "Mucking absurdly at 11 p.m."
       ],
       "answer": [
         2
       ],
-      "explanation": "The guy's correction was ‘oh sorry i thought you were my mom.’ Ronan's response was understandably ‘huh.’",
+      "explanation": "The food lecture and the secret late-night feast were apparently compatible. His next message celebrated Hershey's Cookies 'n' Creme.",
       "receipts": [
         {
           "sender": "Ronan",
-          "date": "2023-10-17",
-          "text": "i said what’s up to this kid and he was like hey whats up then he goes oh sorry i thought you were my mom"
+          "date": "2025-03-12",
+          "text": "My favorite hobby is talking down to Nathan when he talks about eating late at night and secretly mucking absurdly at 11pm"
         },
         {
           "sender": "Ronan",
-          "date": "2023-10-17",
-          "text": "I was like huh 😂😂😂😂"
+          "date": "2025-03-12",
+          "text": "Hersheys cookies and cream 🤤🤤🤤"
         }
       ]
     },
     {
-      "id": "zach-preschool-rush-dad-announcement",
+      "id": "nathan-niche-expert-minecraft-job-security",
       "kind": "single",
-      "category": "Early recruitment",
-      "title": "We Got Him",
-      "prompt": "Three-year-old Zach asked to hear yesterday's song again before preschool. What did his dad immediately do?",
+      "category": "Professional development",
+      "title": "There's Your Solution, Now Get Out",
+      "prompt": "Nathan's dream career involved sitting around on company time until a problem only he could solve appeared. In his imagined exchange, what was he trying to get back to immediately after solving it?",
       "options": [
-        "Stopped the car to explain every Rush album in order",
-        "Got out and rushed to tell Zach's mom that Zach liked Rush",
-        "Told the preschool Zach would be late for band practice"
+        "Building a second office inside his office",
+        "Playing Minecraft",
+        "Watching a live feed of the break-room microwave"
       ],
       "answer": [
         1
       ],
-      "explanation": "A repeat-song request was enough to trigger an immediate Rush-fan announcement to the other parent.",
+      "explanation": "His plan was to become extremely good at one niche thing, solve the occasional irreplaceable problem, and return to Minecraft.",
       "receipts": [
         {
-          "sender": "Zach",
-          "date": "2022-10-19",
-          "text": "I was 3 in the car dad about to drive me to pre school  and I asked my dad “can we play the song we played yesterday”"
+          "sender": "Nathan",
+          "date": "2023-06-16",
+          "text": "My dream is to just be like top 100 in the country at just like 1 thing in my field, so I can sit on my ass all day and get lots of money seizing company time, but then ppl will have an issue that no one can solve except me so I keep my job"
         },
         {
-          "sender": "Zach",
-          "date": "2022-10-19",
-          "text": "my dad immediately gets out of the car rushes to my mom and says"
-        },
-        {
-          "sender": "Zach",
-          "date": "2022-10-19",
-          "text": "zach likes rush!"
+          "sender": "Nathan",
+          "date": "2023-06-16",
+          "text": "They can be like hey Nathan can you p-\n\nGekfhaubfkwifjfomendhsiw there’s yur solution now get out im playing Minecarft"
         }
       ]
     },
     {
-      "id": "jacky-dad-storm-lights-power-outage-flex",
+      "id": "ben-businessman-important-call-bathroom-theory",
       "kind": "single",
-      "category": "Emergency preparedness",
-      "title": "Finally, a Disaster",
-      "prompt": "According to Jacky, a tornado knocked out the power and made his dad happy. What had finally become useful?",
+      "category": "Executive presence",
+      "title": "Hold On, Let Me Take This",
+      "prompt": "Ben questioned what an important businessman was really doing when he excused himself with ‘hold on let me take this.’ What was Ben's theory?",
       "options": [
-        "All the random storm lights he'd bought",
-        "His collection of hand-cranked radios",
-        "A generator he'd built into a shopping cart"
+        "Taking a massive dump",
+        "Calling his mom for the correct answer",
+        "Checking whether his suit still had the price tag on it"
       ],
       "answer": [
         0
       ],
-      "explanation": "The outage was finally his chance to flex the storm lights. Nathan's assessment: ‘He invites the apocalypse.’",
+      "explanation": "The urgent executive call might just be an urgent bathroom visit. Ben suspected this was happening half the time.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2025-01-12",
-          "text": "he was finally able to flex all the random ass storm lights he bought"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2025-01-12",
-          "text": "He invites the apocalypse"
+          "sender": "Ben",
+          "date": "2023-07-11",
+          "text": "Do y’all think half the time an important businessman goes “hold on let me take this” and leaves the room he’s actually taking a massive dump"
         }
       ]
     },
     {
-      "id": "nathan-building-climb-phone-second-ascent",
+      "id": "nico-dream-arena-jonathan-gun-escalation",
       "kind": "single",
-      "category": "Unscheduled sequels",
-      "title": "You Have to Go Back",
-      "prompt": "Nathan recalled being freaked out while climbing a big building. Why did he have to climb it all over again right after getting down?",
+      "category": "Dream combat rules",
+      "title": "The Arena Rules Were Unclear",
+      "prompt": "In Nico's dream, Jacky and Jonathan were fighting in an arena. How did Jonathan abruptly escalate the fight?",
       "options": [
-        "His friends demanded a take with better lighting",
-        "He realized he'd climbed the wrong building",
-        "He'd left his phone at the top"
+        "Summoned a second Jacky to fight the first",
+        "Called in the Jurassic Park cast as referees",
+        "Pulled out a gun and shot Jacky"
       ],
       "answer": [
         2
       ],
-      "explanation": "Nathan said the second ascent wasn't even scary anymore. He was just pissed off.",
+      "explanation": "The arena fight became a revenge plot, and then Nico's dream became a full murder case.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2022-03-26",
-          "text": "when we went back down I left my phone all the way up at the top so I had to fucking climb all the way back up to get it"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2022-03-26",
-          "text": "Wasn’t even scared the second time just pissed off"
+          "sender": "Nico",
+          "date": "2023-04-23",
+          "text": "I had a dream jacky and jonathan were fighting in an arena but jonatham pulled out a gun and shot jacky so later I killed him in his sleep and it turned into a big murder case"
         }
       ]
     },
     {
-      "id": "jimmy-tabletop-leadership-gpa-board-games",
+      "id": "jimmy-dad-game-spectating-thirty-second-exit",
       "kind": "single",
-      "category": "Higher education",
-      "title": "Masters of Our Craft",
-      "prompt": "Jimmy found a two-credit class that counted toward his GPA. What was he getting academic credit for while Ben complained about watching an hour of silent film?",
+      "category": "The parent review",
+      "title": "Thanks for Watching",
+      "prompt": "Jimmy contrasted Nathan's dad asking to watch Clash Royale with his own dad's usual video-game spectator routine. How did Jimmy's dad's visits tend to end?",
       "options": [
-        "Running a fantasy football league",
-        "Playing board games",
-        "Reviewing campus vending machines"
+        "He asked for a controller and refused to give it back",
+        "After about thirty seconds, he said he didn't know what the shit was and left",
+        "He gave a detailed review of the game's historical accuracy"
       ],
       "answer": [
         1
       ],
-      "explanation": "The official title was ‘tabletop games and leadership.’ Jimmy suggested Ben take board-game class instead; Ben told him to feck off.",
+      "explanation": "Jimmy's dad would watch just long enough to confirm he had no idea what he was looking at. Tetris 99 had at least managed to get him playing once.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2023-01-25",
-          "text": "So op boys me and my friend Ryan signed up for a 2 credit hour board game class"
+          "sender": "Nathan",
+          "date": "2022-06-17",
+          "text": "Dan at dinner: play the game(clash Royale) again I want to watch"
         },
         {
           "sender": "Jimmy",
-          "date": "2023-01-25",
-          "text": "Idk but it counts towards GPA and is under educational leadership the class is called “tabletop games and leadership”"
-        },
-        {
-          "sender": "Ben",
-          "date": "2023-01-25",
-          "text": "Film studies class got me watching an hour of silent film tn 😐"
+          "date": "2022-06-17",
+          "text": "My dad consistently will come in when we play videogames, watch for like 30 seconds and then say “idk what this shit is” and leave"
         },
         {
           "sender": "Jimmy",
-          "date": "2023-01-25",
-          "text": "Damn maybe you should take board game class instead🤓"
-        },
-        {
-          "sender": "Ben",
-          "date": "2023-01-25",
-          "text": "Feck off"
+          "date": "2022-06-17",
+          "text": "One time he played Tetris 99 with me and Sam tho it was op"
         }
       ]
     }
