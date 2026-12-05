@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "edition": 29,
+  "date": "2026-12-05",
+  "edition": 30,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,272 +9,312 @@
   },
   "questions": [
     {
-      "id": "nathan-charlie-recess-scooter-180-cong",
+      "id": "jimmy-dirty-underwear-sean-pillowcase",
       "kind": "single",
-      "category": "Cong planning",
-      "title": "The Session Ends When He Lands It",
-      "prompt": "Nathan pitched spending the next cong watching Charlie try to land a 180 at a skateboard jump arena. What equipment was Charlie supposed to use?",
+      "category": "Household sabotage",
+      "title": "Please Change the Pillowcase",
+      "prompt": "Jimmy admitted hiding dirty underwear somewhere and sometimes forgetting about it for a month. Where was the hiding place?",
       "options": [
-        "A shopping cart with one bad wheel",
-        "One of the wheeled recess trays from Boulevard",
-        "An office chair with the back removed"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The whole day was going to be devoted to Charlie landing a trick on elementary-school recess equipment. Nathan thought it would be really cool when he finally hit it.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-04-01",
-          "text": "Our next Cong should be going to a skateboard jump arena and watching charlie try to hit a 180 off of the jump all day using the tray with wheels fuckers they had outside boulevard at recess"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-04-01",
-          "text": "It would be rly cool when charlie fiballly hit it"
-        }
-      ]
-    },
-    {
-      "id": "ben-dream-grandma-bad-haircut-disownment",
-      "kind": "single",
-      "category": "Family dream court",
-      "title": "Disownment-Level Anger",
-      "prompt": "In Ben's dream, his grandma shamed him in front of the entire family with what he called ‘disownment level anger.’ What had he done?",
-      "options": [
-        "Gotten a bad haircut",
-        "Brought store-bought cookies to dinner",
-        "Forgotten how to spell his own surname"
+        "Inside Sean's pillowcase",
+        "Behind the living-room thermostat",
+        "In the cereal box nobody liked"
       ],
       "answer": [
         0
       ],
-      "explanation": "Dream Ben had committed a haircut offense serious enough to threaten his place in the family.",
+      "explanation": "Jimmy first framed this as something he did as a kid, then clarified that he meant high school. Jacky's response: ‘What the fuck jimmy.’",
       "receipts": [
         {
-          "sender": "Ben",
-          "date": "2022-12-29",
-          "text": "I fucking love those kinds of dreams where you do a little thing and everyone hates you I literally had one last night where my grandma was shaming me in front of my entire family for having a bad haircut lmao"
+          "sender": "Jimmy",
+          "date": "2022-09-13",
+          "text": "Ik you’re joking but when I was a kid I’d consistently put dirty underwear in Sean’s pillowcase and sometimes would forget for like a month"
         },
         {
-          "sender": "Ben",
-          "date": "2022-12-29",
-          "text": "Like disownment level anger"
+          "sender": "Jimmy",
+          "date": "2022-09-13",
+          "text": "I say kid I mean high school💀"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2022-09-13",
+          "text": "What the fuck jimmy"
         }
       ]
     },
     {
-      "id": "dimitri-three-year-geoguessr-no-job-plan",
+      "id": "nathan-peter-parker-fbi-watchlist-logic",
       "kind": "single",
-      "category": "Career development",
-      "title": "A Three-Year Plan",
-      "prompt": "Dimitri announced a plan to spend the next three years getting really into something instead of looking for a job. What was the new career track?",
+      "category": "Civilian identity problems",
+      "title": "Forget the Spider-Man Part",
+      "prompt": "Nathan thought the FBI should watch Peter Parker even if it didn't know he was Spider-Man. What was already suspicious enough?",
       "options": [
-        "Ranking every gas-station sandwich",
-        "Professional Wii bowling",
-        "GeoGuessr"
+        "His suspiciously cheap apartment in New York",
+        "Every superpowered New York terrorist knew him",
+        "He kept submitting expense claims for web fluid"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The secret identity wasn't necessary to notice that this one guy knew an alarming number of supervillains.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2025-01-03",
+          "text": "The FBI should have Peter Parker on a watch list regardless of if they know he’s Spiderman because every superpowered New York terrorist know his ass"
+        }
+      ]
+    },
+    {
+      "id": "ben-percy-jackson-greek-history-reading-plan",
+      "kind": "single",
+      "category": "Independent study",
+      "title": "A Rigorous Reading List",
+      "prompt": "Ben's ambitious reading list included every World Almanac volume so he could ‘know everything.’ Which books were supposed to teach him Greek history and philosophy?",
+      "options": [
+        "The complete Garfield collections",
+        "The Guinness World Records books",
+        "Percy Jackson"
       ],
       "answer": [
         2
       ],
-      "explanation": "The job search was going to have to wait for the geography grind.",
+      "explanation": "The syllabus went from knowing absolutely everything to learning Greek history through Percy Jackson.",
       "receipts": [
         {
-          "sender": "Dimitri",
-          "date": "2024-12-17",
-          "text": "Also guys I think im gonna take the next three years get realllllly into geoguesser and not look for a job"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-fart-airflow-jacky-glasses-design",
-      "kind": "single",
-      "category": "Fluid dynamics",
-      "title": "A Narrow Operating Window",
-      "prompt": "Jimmy described calibrating an imaginary fart for Jacky's face. It needed enough force to open his nostrils, but not enough to do what?",
-      "options": [
-        "Set off a car alarm across the street",
-        "Knock his glasses off",
-        "Lift him completely out of his chair"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Jimmy had specified both a minimum nostril-opening force and a maximum glasses-removal force. He followed the announcement with ‘Wrong gc oops.’",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2022-10-19",
-          "text": "Whenever I rip ass I imagine Jacky’s nose is gently positioned betwixt my buttocks and make sure the air stream is gentle enough that it won’t knock his glasses off but hard enough to open his nostrils a little bit so he can enjoy the full glory of my sphincter winkter"
+          "sender": "Ben",
+          "date": "2022-12-29",
+          "text": "Every single volume of the world almanac so I know everything 🧠🔥"
         },
         {
-          "sender": "Jimmy",
-          "date": "2022-10-19",
-          "text": "Wrong gc oops"
+          "sender": "Ben",
+          "date": "2022-12-29",
+          "text": "percy jackson (understand greek history and philosophy)"
         }
       ]
     },
     {
-      "id": "jacky-star-wars-water-planet-lecture-silence",
+      "id": "jacky-skyrim-sell-shopkeepers-own-inventory",
       "kind": "single",
-      "category": "A rare lore opportunity",
-      "title": "Your Entire Life Has Led to This",
-      "prompt": "A professor asked for a water planet in Star Wars. What did Jacky report doing when his specialist subject finally came up in class?",
+      "category": "Retail innovation",
+      "title": "They're Already in Stock",
+      "prompt": "Jacky said Skyrim let him gain money and level Speech repeatedly through an especially broken sales arrangement. What was he selling to shopkeepers?",
       "options": [
-        "Got scared by the large lecture hall and said nothing",
-        "Started explaining why the question needed an era specified",
-        "Answered with a ten-minute comparison of ocean worlds"
+        "Their own items",
+        "Maps showing the location of their own shops",
+        "The same horse, delivered to a different entrance"
       ],
       "answer": [
         0
       ],
-      "explanation": "The Star Wars opening had arrived. Jacky remained silent. Nico's entire response was ‘NO.’",
+      "explanation": "Jacky described selling merchants their own inventory and said he'd just leveled Speech about twelve times. Nathan: ‘That's why we love it so much.’",
       "receipts": [
         {
           "sender": "Jacky",
-          "date": "2023-01-09",
-          "text": "Professor just asked the class for a water planet in Star Wars and it’s a large lecture hall I got scared and didn’t say anything 😢"
+          "date": "2022-06-01",
+          "text": "Bruh Skyrim is so broken"
         },
         {
-          "sender": "Nico",
-          "date": "2023-01-09",
-          "text": "NO"
+          "sender": "Jacky",
+          "date": "2022-06-01",
+          "text": "On pc if you drag an item of yours into a shopkeepers inventory you can sell them their own items and gain money"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2022-06-01",
+          "text": "I just leveled my speech like 12 times"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2022-06-01",
+          "text": "That’s why we love it so much"
         }
       ]
     },
     {
-      "id": "ronan-nathan-late-night-snack-hypocrisy",
+      "id": "ronan-childhood-juice-spill-the-mans",
       "kind": "single",
-      "category": "Do as I say",
-      "title": "The 11 p.m. Critic",
-      "prompt": "Ronan called talking down to Nathan about late-night eating his favorite hobby. What was Ronan secretly doing himself?",
+      "category": "Delegation skills",
+      "title": "The Mans Will Do It",
+      "prompt": "Ronan recalled a story his mom told about a little kid spilling juice and being told to clean it up. How did the child try to delegate the job?",
       "options": [
-        "Setting an alarm to inspect Nathan's fridge",
-        "Saving every snack receipt for a future argument",
-        "Mucking absurdly at 11 p.m."
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The food lecture and the secret late-night feast were apparently compatible. His next message celebrated Hershey's Cookies 'n' Creme.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2025-03-12",
-          "text": "My favorite hobby is talking down to Nathan when he talks about eating late at night and secretly mucking absurdly at 11pm"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-03-12",
-          "text": "Hersheys cookies and cream 🤤🤤🤤"
-        }
-      ]
-    },
-    {
-      "id": "nathan-niche-expert-minecraft-job-security",
-      "kind": "single",
-      "category": "Professional development",
-      "title": "There's Your Solution, Now Get Out",
-      "prompt": "Nathan's dream career involved sitting around on company time until a problem only he could solve appeared. In his imagined exchange, what was he trying to get back to immediately after solving it?",
-      "options": [
-        "Building a second office inside his office",
-        "Playing Minecraft",
-        "Watching a live feed of the break-room microwave"
+        "Said the spill was now the dog's responsibility",
+        "Announced that ‘the mans will do it’",
+        "Asked to speak to the manager of the house"
       ],
       "answer": [
         1
       ],
-      "explanation": "His plan was to become extremely good at one niche thing, solve the occasional irreplaceable problem, and return to Minecraft.",
+      "explanation": "Ronan's greeting ‘Hi gentlemans’ had reminded him of the child's confidence that the mans would handle the spill.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2023-06-16",
-          "text": "My dream is to just be like top 100 in the country at just like 1 thing in my field, so I can sit on my ass all day and get lots of money seizing company time, but then ppl will have an issue that no one can solve except me so I keep my job"
+          "sender": "Ronan",
+          "date": "2023-07-23",
+          "text": "Hi gentlemans"
         },
         {
-          "sender": "Nathan",
-          "date": "2023-06-16",
-          "text": "They can be like hey Nathan can you p-\n\nGekfhaubfkwifjfomendhsiw there’s yur solution now get out im playing Minecarft"
+          "sender": "Ronan",
+          "date": "2023-07-23",
+          "text": "My mom has a funny a story about one time when amelia was little at our house she spilled juice or something and colleen was like clean it up and amelia goes “the mans will do it”"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2023-07-23",
+          "text": "Saying gentlemans reminded me of that"
         }
       ]
     },
     {
-      "id": "ben-businessman-important-call-bathroom-theory",
+      "id": "jimmy-daydrinking-pokemon-trivia-detour",
       "kind": "single",
-      "category": "Executive presence",
-      "title": "Hold On, Let Me Take This",
-      "prompt": "Ben questioned what an important businessman was really doing when he excused himself with ‘hold on let me take this.’ What was Ben's theory?",
+      "category": "Side quests",
+      "title": "Back to the Main Quest",
+      "prompt": "Jimmy said he paused a day-drinking session for a campus event, won it, and then went straight back to drinking. What had he stopped to win?",
       "options": [
-        "Taking a massive dump",
-        "Calling his mom for the correct answer",
-        "Checking whether his suit still had the price tag on it"
+        "A speed-interview competition",
+        "A blindfolded campus-map challenge",
+        "Pokémon trivia"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Jimmy's itinerary had room for a quick Pokémon trivia victory between drinks. He later said the funny part was that he'd won.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2025-02-13",
+          "text": "I went daydrinking for a few hours then won at campus pokemon trivia"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2025-02-13",
+          "text": "was like aight ima go back to drinking have fun"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2025-02-13",
+          "text": "I just found it funny that I won it"
+        }
+      ]
+    },
+    {
+      "id": "nico-grandparents-microwaved-chocolate-milk",
+      "kind": "single",
+      "category": "Literal recipes",
+      "title": "Hot Chocolate, Technically",
+      "prompt": "Nico said his grandparents didn't know what he meant when he asked for hot chocolate as a kid. What did they make instead?",
+      "options": [
+        "A mug of hot water with a chocolate bar standing in it",
+        "Microwaved chocolate milk",
+        "Chocolate ice cream on warm toast"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "They had chocolate milk. They had a microwave. The request had been fulfilled literally.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2024-09-08",
+          "text": "When I was a kid and asked my Spanish grandparents for hot chocolate but they didn’t know what it was so they microwaved chocolate milk"
+        }
+      ]
+    },
+    {
+      "id": "dimitri-recalls-teacher-nico-overdue-essay-dispatch",
+      "kind": "single",
+      "category": "Noodle administration",
+      "title": "Please Forward to the Entire Cong",
+      "prompt": "Dimitri recalled a teacher's email to Nico that treated him as the group's point of contact. What did the teacher need Nico to get his friends to do?",
+      "options": [
+        "Turn in their essays, already three weeks late",
+        "Stop submitting the same essay under different names",
+        "Choose one group member to speak for the whole class"
       ],
       "answer": [
         0
       ],
-      "explanation": "The urgent executive call might just be an urgent bathroom visit. Ben suspected this was happening half the time.",
+      "explanation": "Nico remembered the message naming Jimmy, Jonathan, Nathan and Dimitri. Nathan's reaction was that the teacher knew they were in cahoots.",
       "receipts": [
         {
-          "sender": "Ben",
-          "date": "2023-07-11",
-          "text": "Do y’all think half the time an important businessman goes “hold on let me take this” and leaves the room he’s actually taking a massive dump"
+          "sender": "Nico",
+          "date": "2024-10-13",
+          "text": "Bruh who had the pic of the email Mr cotton sent me"
+        },
+        {
+          "sender": "Dimitri",
+          "date": "2024-10-13",
+          "text": "It’s the one where he’s like nico please ask (all noodle members in the class) to turn in their assignments"
+        },
+        {
+          "sender": "Nico",
+          "date": "2024-10-13",
+          "text": "“Please tell your friends jimmy jonathan Nathan and dimitri to turn in their essays. It’s been 3 weeks”"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-10-13",
+          "text": "Like bruh he just knew we was in kahoots"
         }
       ]
     },
     {
-      "id": "nico-dream-arena-jonathan-gun-escalation",
+      "id": "charlie-chatgpt-unrelated-military-facility-standards",
       "kind": "single",
-      "category": "Dream combat rules",
-      "title": "The Arena Rules Were Unclear",
-      "prompt": "In Nico's dream, Jacky and Jonathan were fighting in an arena. How did Jonathan abruptly escalate the fight?",
+      "category": "Research gone sideways",
+      "title": "I Said It Was Unrelated",
+      "prompt": "Charlie asked whether he should be concerned about ChatGPT's research sources. What had it unexpectedly started consulting?",
       "options": [
-        "Summoned a second Jacky to fight the first",
-        "Called in the Jurassic Park cast as referees",
-        "Pulled out a gun and shot Jacky"
+        "Competitive hot-dog-eating regulations",
+        "Medieval siege-engine maintenance manuals",
+        "Navy, Air Force and Marine base facility standards"
       ],
       "answer": [
         2
       ],
-      "explanation": "The arena fight became a revenge plot, and then Nico's dream became a full murder case.",
+      "explanation": "Zach asked what Charlie had prompted it with. Charlie's answer supplied no further clarity: ‘I said it was unrelated.’",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2023-04-23",
-          "text": "I had a dream jacky and jonathan were fighting in an arena but jonatham pulled out a gun and shot jacky so later I killed him in his sleep and it turned into a big murder case"
+          "sender": "Charlie",
+          "date": "2025-01-10",
+          "text": "Should I be cornered about the searched websites ChatGPT used in my prompt as it pulled in navy, af, and Marines base facility standards, which was not at all related to what I asked it"
+        },
+        {
+          "sender": "Zach",
+          "date": "2025-01-10",
+          "text": "What did u ask lmao"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2025-01-10",
+          "text": "I said it was unrelated"
         }
       ]
     },
     {
-      "id": "jimmy-dad-game-spectating-thirty-second-exit",
+      "id": "nathan-breaking-bad-dance-fake-bags-crowd",
       "kind": "single",
-      "category": "The parent review",
-      "title": "Thanks for Watching",
-      "prompt": "Jimmy contrasted Nathan's dad asking to watch Clash Royale with his own dad's usual video-game spectator routine. How did Jimmy's dad's visits tend to end?",
+      "category": "Live performance",
+      "title": "Jesse, We Have to Dance",
+      "prompt": "Nathan described a dance-competition duo in lab hazmat suits announcing ‘Jesse we have to cook.’ What did they start throwing into the crowd while dancing?",
       "options": [
-        "He asked for a controller and refused to give it back",
-        "After about thirty seconds, he said he didn't know what the shit was and left",
-        "He gave a detailed review of the game's historical accuracy"
+        "Individually wrapped slices of pizza",
+        "Fake dime bags of meth",
+        "Los Pollos Hermanos job applications"
       ],
       "answer": [
         1
       ],
-      "explanation": "Jimmy's dad would watch just long enough to confirm he had no idea what he was looking at. Tetris 99 had at least managed to get him playing once.",
+      "explanation": "The Breaking Bad routine came with its own fake product distribution.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2022-06-17",
-          "text": "Dan at dinner: play the game(clash Royale) again I want to watch"
+          "date": "2023-04-11",
+          "text": "Greek life has a dance competition and the fiji duo dressed in lab hazmat suits said “Jesse we have to cook” and then started throwing fake dime bags of meth into the crowd"
         },
         {
-          "sender": "Jimmy",
-          "date": "2022-06-17",
-          "text": "My dad consistently will come in when we play videogames, watch for like 30 seconds and then say “idk what this shit is” and leave"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2022-06-17",
-          "text": "One time he played Tetris 99 with me and Sam tho it was op"
+          "sender": "Nathan",
+          "date": "2023-04-11",
+          "text": "As they were dancing"
         }
       ]
     }
