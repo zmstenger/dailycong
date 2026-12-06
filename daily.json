@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "edition": 30,
+  "date": "2026-12-06",
+  "edition": 31,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,312 +9,282 @@
   },
   "questions": [
     {
-      "id": "jimmy-dirty-underwear-sean-pillowcase",
+      "id": "ben-cleveland-pittsburgh-appalachian-machete-game",
       "kind": "single",
-      "category": "Household sabotage",
-      "title": "Please Change the Pillowcase",
-      "prompt": "Jimmy admitted hiding dirty underwear somewhere and sometimes forgetting about it for a month. Where was the hiding place?",
+      "category": "Rivalry redesign",
+      "title": "A Different Kind of Away Game",
+      "prompt": "After Cleveland beat Pittsburgh, Ben proposed keeping the two cities but replacing football. What was his new version of the rivalry?",
       "options": [
-        "Inside Sean's pillowcase",
-        "Behind the living-room thermostat",
-        "In the cereal box nobody liked"
+        "Machete-wielding soldiers fighting in the Appalachian wilderness",
+        "A demolition derby using only abandoned shopping carts",
+        "A spelling bee held inside a permanently moving steel mill"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jimmy first framed this as something he did as a kid, then clarified that he meant high school. Jacky's response: ‘What the fuck jimmy.’",
+      "explanation": "Dimitri immediately said he'd watch that all day. Ben's sports redesign had moved the rivalry into the wilderness.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2022-09-13",
-          "text": "Ik you’re joking but when I was a kid I’d consistently put dirty underwear in Sean’s pillowcase and sometimes would forget for like a month"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2022-09-13",
-          "text": "I say kid I mean high school💀"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2022-09-13",
-          "text": "What the fuck jimmy"
-        }
-      ]
-    },
-    {
-      "id": "nathan-peter-parker-fbi-watchlist-logic",
-      "kind": "single",
-      "category": "Civilian identity problems",
-      "title": "Forget the Spider-Man Part",
-      "prompt": "Nathan thought the FBI should watch Peter Parker even if it didn't know he was Spider-Man. What was already suspicious enough?",
-      "options": [
-        "His suspiciously cheap apartment in New York",
-        "Every superpowered New York terrorist knew him",
-        "He kept submitting expense claims for web fluid"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The secret identity wasn't necessary to notice that this one guy knew an alarming number of supervillains.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2025-01-03",
-          "text": "The FBI should have Peter Parker on a watch list regardless of if they know he’s Spiderman because every superpowered New York terrorist know his ass"
-        }
-      ]
-    },
-    {
-      "id": "ben-percy-jackson-greek-history-reading-plan",
-      "kind": "single",
-      "category": "Independent study",
-      "title": "A Rigorous Reading List",
-      "prompt": "Ben's ambitious reading list included every World Almanac volume so he could ‘know everything.’ Which books were supposed to teach him Greek history and philosophy?",
-      "options": [
-        "The complete Garfield collections",
-        "The Guinness World Records books",
-        "Percy Jackson"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The syllabus went from knowing absolutely everything to learning Greek history through Percy Jackson.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2022-12-29",
-          "text": "Every single volume of the world almanac so I know everything 🧠🔥"
+          "sender": "Dimitri",
+          "date": "2023-11-19",
+          "text": "Cleveland has defeated Pittsburgh"
         },
         {
           "sender": "Ben",
-          "date": "2022-12-29",
-          "text": "percy jackson (understand greek history and philosophy)"
-        }
-      ]
-    },
-    {
-      "id": "jacky-skyrim-sell-shopkeepers-own-inventory",
-      "kind": "single",
-      "category": "Retail innovation",
-      "title": "They're Already in Stock",
-      "prompt": "Jacky said Skyrim let him gain money and level Speech repeatedly through an especially broken sales arrangement. What was he selling to shopkeepers?",
-      "options": [
-        "Their own items",
-        "Maps showing the location of their own shops",
-        "The same horse, delivered to a different entrance"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Jacky described selling merchants their own inventory and said he'd just leveled Speech about twelve times. Nathan: ‘That's why we love it so much.’",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2022-06-01",
-          "text": "Bruh Skyrim is so broken"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2022-06-01",
-          "text": "On pc if you drag an item of yours into a shopkeepers inventory you can sell them their own items and gain money"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2022-06-01",
-          "text": "I just leveled my speech like 12 times"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2022-06-01",
-          "text": "That’s why we love it so much"
-        }
-      ]
-    },
-    {
-      "id": "ronan-childhood-juice-spill-the-mans",
-      "kind": "single",
-      "category": "Delegation skills",
-      "title": "The Mans Will Do It",
-      "prompt": "Ronan recalled a story his mom told about a little kid spilling juice and being told to clean it up. How did the child try to delegate the job?",
-      "options": [
-        "Said the spill was now the dog's responsibility",
-        "Announced that ‘the mans will do it’",
-        "Asked to speak to the manager of the house"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Ronan's greeting ‘Hi gentlemans’ had reminded him of the child's confidence that the mans would handle the spill.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2023-07-23",
-          "text": "Hi gentlemans"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2023-07-23",
-          "text": "My mom has a funny a story about one time when amelia was little at our house she spilled juice or something and colleen was like clean it up and amelia goes “the mans will do it”"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2023-07-23",
-          "text": "Saying gentlemans reminded me of that"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-daydrinking-pokemon-trivia-detour",
-      "kind": "single",
-      "category": "Side quests",
-      "title": "Back to the Main Quest",
-      "prompt": "Jimmy said he paused a day-drinking session for a campus event, won it, and then went straight back to drinking. What had he stopped to win?",
-      "options": [
-        "A speed-interview competition",
-        "A blindfolded campus-map challenge",
-        "Pokémon trivia"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Jimmy's itinerary had room for a quick Pokémon trivia victory between drinks. He later said the funny part was that he'd won.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2025-02-13",
-          "text": "I went daydrinking for a few hours then won at campus pokemon trivia"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2025-02-13",
-          "text": "was like aight ima go back to drinking have fun"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2025-02-13",
-          "text": "I just found it funny that I won it"
-        }
-      ]
-    },
-    {
-      "id": "nico-grandparents-microwaved-chocolate-milk",
-      "kind": "single",
-      "category": "Literal recipes",
-      "title": "Hot Chocolate, Technically",
-      "prompt": "Nico said his grandparents didn't know what he meant when he asked for hot chocolate as a kid. What did they make instead?",
-      "options": [
-        "A mug of hot water with a chocolate bar standing in it",
-        "Microwaved chocolate milk",
-        "Chocolate ice cream on warm toast"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "They had chocolate milk. They had a microwave. The request had been fulfilled literally.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2024-09-08",
-          "text": "When I was a kid and asked my Spanish grandparents for hot chocolate but they didn’t know what it was so they microwaved chocolate milk"
-        }
-      ]
-    },
-    {
-      "id": "dimitri-recalls-teacher-nico-overdue-essay-dispatch",
-      "kind": "single",
-      "category": "Noodle administration",
-      "title": "Please Forward to the Entire Cong",
-      "prompt": "Dimitri recalled a teacher's email to Nico that treated him as the group's point of contact. What did the teacher need Nico to get his friends to do?",
-      "options": [
-        "Turn in their essays, already three weeks late",
-        "Stop submitting the same essay under different names",
-        "Choose one group member to speak for the whole class"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nico remembered the message naming Jimmy, Jonathan, Nathan and Dimitri. Nathan's reaction was that the teacher knew they were in cahoots.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2024-10-13",
-          "text": "Bruh who had the pic of the email Mr cotton sent me"
+          "date": "2023-11-19",
+          "text": "Cool sports game idea: cleveland versus pittsburgh but instead of football it’s in the Appalachian wilderness w inbred machete wielding soldiers fighting each other"
         },
         {
           "sender": "Dimitri",
-          "date": "2024-10-13",
-          "text": "It’s the one where he’s like nico please ask (all noodle members in the class) to turn in their assignments"
-        },
-        {
-          "sender": "Nico",
-          "date": "2024-10-13",
-          "text": "“Please tell your friends jimmy jonathan Nathan and dimitri to turn in their essays. It’s been 3 weeks”"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-10-13",
-          "text": "Like bruh he just knew we was in kahoots"
+          "date": "2023-11-19",
+          "text": "I’d watch that all day"
         }
       ]
     },
     {
-      "id": "charlie-chatgpt-unrelated-military-facility-standards",
+      "id": "jacky-nico-name-tag-halloween-costume",
       "kind": "single",
-      "category": "Research gone sideways",
-      "title": "I Said It Was Unrelated",
-      "prompt": "Charlie asked whether he should be concerned about ChatGPT's research sources. What had it unexpectedly started consulting?",
+      "category": "Costume department",
+      "title": "The Budget Is One Name Tag",
+      "prompt": "Jacky first said he'd just be himself for Halloween, then proposed buying a name tag. Who was the tag supposed to turn him into?",
       "options": [
-        "Competitive hot-dog-eating regulations",
-        "Medieval siege-engine maintenance manuals",
-        "Navy, Air Force and Marine base facility standards"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Zach asked what Charlie had prompted it with. Charlie's answer supplied no further clarity: ‘I said it was unrelated.’",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2025-01-10",
-          "text": "Should I be cornered about the searched websites ChatGPT used in my prompt as it pulled in navy, af, and Marines base facility standards, which was not at all related to what I asked it"
-        },
-        {
-          "sender": "Zach",
-          "date": "2025-01-10",
-          "text": "What did u ask lmao"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2025-01-10",
-          "text": "I said it was unrelated"
-        }
-      ]
-    },
-    {
-      "id": "nathan-breaking-bad-dance-fake-bags-crowd",
-      "kind": "single",
-      "category": "Live performance",
-      "title": "Jesse, We Have to Dance",
-      "prompt": "Nathan described a dance-competition duo in lab hazmat suits announcing ‘Jesse we have to cook.’ What did they start throwing into the crowd while dancing?",
-      "options": [
-        "Individually wrapped slices of pizza",
-        "Fake dime bags of meth",
-        "Los Pollos Hermanos job applications"
+        "His own evil twin",
+        "Nico",
+        "The RPAC parking attendant"
       ],
       "answer": [
         1
       ],
-      "explanation": "The Breaking Bad routine came with its own fake product distribution.",
+      "explanation": "Jacky's entire Nico costume was going to be the name tag. No further transformation was specified.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2022-10-28",
+          "text": "I will be myself"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2022-10-28",
+          "text": "I will buy a name tag and write Nico poggio I think that will be a satisfactory costume"
+        }
+      ]
+    },
+    {
+      "id": "dimitri-nic-factory-fast-hit-quality-testing",
+      "kind": "single",
+      "category": "Factory tour recollections",
+      "title": "Quality Control Is One Guy",
+      "prompt": "Dimitri remembered a YouTube Short of a disposable-vape factory worker doing product testing. What was the worker's testing method in the clip he described?",
+      "options": [
+        "Weighing each vape before and after a machine took a puff",
+        "Comparing the vapor from each one against a color chart",
+        "Taking a hit from all of them really fast"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The quality-control process Dimitri remembered was a worker rapidly hitting the vapes one after another.",
+      "receipts": [
+        {
+          "sender": "Dimitri",
+          "date": "2022-11-30",
+          "text": "I wish I had saved it but I just remembered this YouTube short I saw that showed a worker in a disposable nic factory testing all the vapes by taking a hit of all of them really fast it was sop"
+        }
+      ]
+    },
+    {
+      "id": "nathan-i-be-fartin-unsent-chat-comments",
+      "kind": "single",
+      "category": "Internal moderation",
+      "title": "The Drafts Are Stinking",
+      "prompt": "Nathan explained that ‘I be fartin’ sometimes meant something besides actual farting. What was he doing in those moments?",
+      "options": [
+        "Thinking up nasty chat comments and deciding not to send them",
+        "Recording a voice message and deleting every take",
+        "Writing anonymous one-star reviews of the cong"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The fart announcement could be a status update from Nathan's unsent-message department.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2023-04-11",
-          "text": "Greek life has a dance competition and the fiji duo dressed in lab hazmat suits said “Jesse we have to cook” and then started throwing fake dime bags of meth into the crowd"
+          "date": "2023-08-10",
+          "text": "Just so y’all know when I say I be fartin it actually means I’ve been cooking up some rly nasty shit to say in gc and just decided it wasn’t worth"
+        }
+      ]
+    },
+    {
+      "id": "ronan-empty-moving-truck-npc-side-quest",
+      "kind": "single",
+      "category": "Random encounters",
+      "title": "You Have Aggroed a Pedestrian",
+      "prompt": "Ronan pointed out that drivers were honking at an empty moving truck. What did one of the passing pedestrians do after Ronan brought it to his attention?",
+      "options": [
+        "Climbed into the truck and started accepting deliveries",
+        "Got riled up and began arguing with the drivers",
+        "Tried to sell the drivers tickets to watch the truck move"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Ronan announced he'd aggroed an NPC, then called the result an Assassin's Creed random side quest.",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2024-08-23",
+          "text": "Just aggrod an npc"
         },
         {
+          "sender": "Ronan",
+          "date": "2024-08-23",
+          "text": "So a bunch of people were sitting behind an empty moving truck and honking at it and I saw these two guys walking by as I passed. I said look at this, they’re honking at a fucking empty truck and this one guy was like British he got all riled up and now he’s like arguing with people in the cars literally some NPC shit"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-08-23",
+          "text": "Assassin’s creed rng side quest"
+        }
+      ]
+    },
+    {
+      "id": "nico-spit-toilet-missed-self-hawk-tuah",
+      "kind": "single",
+      "category": "Bathroom ballistics",
+      "title": "Friendly Fire",
+      "prompt": "Nico said he'd accidentally ‘hawk tuahed’ himself while going pee. Where had he actually been trying to spit?",
+      "options": [
+        "Into an empty cup on the windowsill",
+        "Into a tissue he was holding",
+        "Into the toilet"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The intended target was the toilet. Nico reported that the spit had landed on his own meat instead, and felt the whole chat needed the update.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2024-10-02",
+          "text": "Bruh I personally DMed this to jikky but I gotta tell chat I just accidentally hawk tuahed myself because I was going pee and tried to spit in the toilet but landed on my meat instead"
+        }
+      ]
+    },
+    {
+      "id": "nathan-chainsaw-man-surplus-outro-budget-bit",
+      "kind": "single",
+      "category": "Imaginary studio accounting",
+      "title": "Spend Every Last Cent",
+      "prompt": "Nathan imagined the Chainsaw Man studio discovering an extra $3 million in its budget. What did his fictional boss insist they spend all of it on?",
+      "options": [
+        "A life-size chainsaw-shaped office building",
+        "A different outro for every episode",
+        "One incredibly detailed background pigeon"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "In Nathan's bit, every extra production dollar had already been assigned to making another outro.",
+      "receipts": [
+        {
           "sender": "Nathan",
-          "date": "2023-04-11",
-          "text": "As they were dancing"
+          "date": "2022-11-27",
+          "text": "“CSM studios boss! We have an extra 3 million dollars from the production of CSM! Isn’t that great?!”\n\nBoss: “spend every last cent on making a different outro for every episode”"
+        }
+      ]
+    },
+    {
+      "id": "zach-phone-distraction-closed-toilet-lid",
+      "kind": "single",
+      "category": "Please Look Up",
+      "title": "The Lid Was Not a Suggestion",
+      "prompt": "Zach said he was looking at his phone while starting to pee and didn't notice a crucial problem for several seconds. What had he missed?",
+      "options": [
+        "The toilet lid was completely closed",
+        "He'd walked into the shower instead",
+        "The toilet bowl was full of clean laundry"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "About five seconds of peeing on the closed lid were enough to interrupt the phone session. His review: ‘Was so op.’",
+      "receipts": [
+        {
+          "sender": "Zach",
+          "date": "2022-05-30",
+          "text": "Just went to go pee and was on my phone so I wasn’t looking and didn’t notice that the toilet lid was completely on so I j started peeing on the toilet lid for like 5 seconds"
+        },
+        {
+          "sender": "Zach",
+          "date": "2022-05-30",
+          "text": "Was so op"
+        }
+      ]
+    },
+    {
+      "id": "dimitri-message-quota-thousand-years-death",
+      "kind": "single",
+      "category": "Noodle labor policy",
+      "title": "A Modest Posting Requirement",
+      "prompt": "Dimitri announced a penalty for anyone failing to satisfy their message quota. How excessive was the punishment he proposed?",
+      "options": [
+        "A mandatory three-hour narration training seminar",
+        "Paying everyone's phone bills until the next cong",
+        "One thousand years of death punishment"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The message quota had somehow acquired a punishment that required death to last a thousand years. Jimmy put ‘Punishment’ in quotes.",
+      "receipts": [
+        {
+          "sender": "Dimitri",
+          "date": "2024-09-30",
+          "text": "Anyone caught not satisfying their message quota will receive 1000 years of death punishment"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2024-09-30",
+          "text": "“Punishment” lol"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-infrastructure-fart-jar-business-pivot",
+      "kind": "single",
+      "category": "Noodle Inc.",
+      "title": "A Leaner Business Model",
+      "prompt": "Nico posted an elaborate plan for a sustainable transportation infrastructure firm. What simpler business did Jimmy pitch instead?",
+      "options": [
+        "Selling potholes back to the cities that made them",
+        "Selling the group's farts in jars under different OF model names",
+        "Charging tolls on the route from the couch to the fridge"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The smart-highway and EV-infrastructure proposal was met with a fart-jar business. Zach suggested the jars might sell better under Charlie's name and photo.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2024-10-21",
+          "text": "Company Idea: Smart Transportation Solutions"
+        },
+        {
+          "sender": "Nico",
+          "date": "2024-10-21",
+          "text": "Highkey so fire let’s get started💯"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2024-10-21",
+          "text": "What if we just fart in jars and label them with different OF model names and sell them online to neckbeards"
+        },
+        {
+          "sender": "Zach",
+          "date": "2024-10-21",
+          "text": "I think we’d make more money if we used Charlie’s name and photo"
         }
       ]
     }
