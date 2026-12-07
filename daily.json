@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "edition": 31,
+  "date": "2026-12-07",
+  "edition": 32,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,282 +9,287 @@
   },
   "questions": [
     {
-      "id": "ben-cleveland-pittsburgh-appalachian-machete-game",
+      "id": "nico-return-to-sender-minecraft-mythical-dimension",
       "kind": "single",
-      "category": "Rivalry redesign",
-      "title": "A Different Kind of Away Game",
-      "prompt": "After Cleveland beat Pittsburgh, Ben proposed keeping the two cities but replacing football. What was his new version of the rivalry?",
+      "category": "Accidental worldbuilding",
+      "title": "The Lost Realm of Sender",
+      "prompt": "For years, Nico misunderstood Minecraft's ‘Return to Sender’ achievement. What did he think Sender was?",
       "options": [
-        "Machete-wielding soldiers fighting in the Appalachian wilderness",
-        "A demolition derby using only abandoned shopping carts",
-        "A spelling bee held inside a permanently moving steel mill"
+        "The name of the first player to beat a ghast",
+        "A mythical dimension where ghasts originated",
+        "A secret village that only appeared after midnight"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The achievement was about returning a ghast's own fireball. Nico had supplied an entire origin dimension instead.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2024-02-03",
+          "text": "I didn’t know the Minecraft achievement Return to Sender where you kill a ghast with its own fireball meant returning something to the person that sent it. I thought Sender was like some mythical dimension and there was lore that the Ghasts originated from there"
+        }
+      ]
+    },
+    {
+      "id": "jacky-wukong-mountain-reversed-rock-footage",
+      "kind": "single",
+      "category": "Childhood special effects",
+      "title": "The Magic Was the Reverse Button",
+      "prompt": "Jacky hyped up a childhood Sun Wukong scene where Buddha sealed Wukong inside a mountain. What did looking it up on YouTube reveal about the effect?",
+      "options": [
+        "They'd blown up a rock and reversed the footage",
+        "The mountain was a blanket being pulled over an action figure",
+        "They'd filmed a sandcastle collapsing and turned the camera sideways"
       ],
       "answer": [
         0
       ],
-      "explanation": "Dimitri immediately said he'd watch that all day. Ben's sports redesign had moved the rivalry into the wilderness.",
+      "explanation": "Jacky had been describing one of his favorite scenes to his little brother. The adult rewatch exposed a very economical mountain-sealing technique.",
       "receipts": [
         {
-          "sender": "Dimitri",
-          "date": "2023-11-19",
-          "text": "Cleveland has defeated Pittsburgh"
+          "sender": "Jacky",
+          "date": "2025-03-19",
+          "text": "This discussion reminds me of when I was describing the sun wukong show my grandparents used to have on dvd to my little brother and I was telling him how lit the show was and how the buddha sealing wukong away in the mountain was one of my favorite scenes in the show"
         },
+        {
+          "sender": "Jacky",
+          "date": "2025-03-19",
+          "text": "And then when I looked up the scene on YouTube bruh all they did was blow up a rock and then reverse the footage man 😭"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-03-19",
+          "text": "Shit always looked so much cooler as a kid"
+        }
+      ]
+    },
+    {
+      "id": "nathan-personal-lore-two-thirds-asked-permission",
+      "kind": "single",
+      "category": "Noodle procedure",
+      "title": "Your Lore Is Awaiting Approval",
+      "prompt": "Nathan proposed routing personal lore through a second chat before it could reach main. What approval did a story need there?",
+      "options": [
+        "One signature from a member who wasn't in the story",
+        "A unanimous vote from everyone currently typing",
+        "Asked credentials from at least two-thirds of the group"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Jimmy replied that over two-thirds thought the message was stupid. Nathan defended his incredibly overcomplicated versions.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-07-07",
+          "text": "New chat rule: there is to be a second group chat erected for all messages with any personal lore, in that gc you will request to share and at least a 2 thirds majority of the gc must give asked credentials in order for this lore to be disclosed in the main gc"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-07-07",
+          "text": "Over 2/3 of this gc thinks that message was stupid"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2022-07-07",
+          "text": "No I like my incredibly over complicated versions"
+        }
+      ]
+    },
+    {
+      "id": "ronan-elf-filter-chat-exit",
+      "kind": "single",
+      "category": "Community standards",
+      "title": "The Filter Policy Was Strict",
+      "prompt": "Ronan said he'd been in the chat from its conception but left because he kept getting yelled at. What was his offense?",
+      "options": [
+        "Using a filter other than the elf",
+        "Sending selfies with the camera facing the right way",
+        "Failing to put a location sticker on every snap"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Ronan's explanation for leaving was an elf-only filter policy. Nathan had remembered a different reason, and Ronan allowed ‘Probably who knows.’",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2025-02-07",
+          "text": "I was in it at conception but i left cause i got yelled at every time i used a different filter besides the elf"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-02-07",
+          "text": "I think u left out of disgust with someone I thought"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-02-07",
+          "text": "Probably who knows"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-stickman-golf-missed-one-piece-backstory",
+      "kind": "single",
+      "category": "Divided attention",
+      "title": "Wait, Who Is That?",
+      "prompt": "Jimmy said he missed an entire two-episode One Piece backstory without noticing until the character came up hours later. What had his attention instead?",
+      "options": [
+        "A Duolingo leaderboard feud",
+        "Super Stickman Golf 3",
+        "An argument with the TV's subtitle settings"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The golf session had consumed the whole backstory. Jimmy's eventual reaction was essentially ‘who, what happened?’",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2025-02-20",
+          "text": "One time I stimmed super stickman golf 3 so intensely that I missed an entire 2 episode backstory in one piece"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2025-02-20",
+          "text": "Didn’t even realize I did it until they mentioned him hours later and I’m like who what happened"
+        }
+      ]
+    },
+    {
+      "id": "ben-lebron-roast-placeholder-stage-direction",
+      "kind": "single",
+      "category": "Comedy in production",
+      "title": "Insert Devastating Roast Here",
+      "prompt": "Ben started roasting Nathan for not knowing who LeBron was. What did Ben put where the actual punchline should have gone?",
+      "options": [
+        "A screenshot of a blank Wikipedia page",
+        "A request for Nathan to finish the joke himself",
+        "A parenthetical asking for something funny that makes everyone laugh and hate Nathan"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Ben skipped directly to specifying the desired audience response. The devastating material itself was still pending.",
+      "receipts": [
         {
           "sender": "Ben",
-          "date": "2023-11-19",
-          "text": "Cool sports game idea: cleveland versus pittsburgh but instead of football it’s in the Appalachian wilderness w inbred machete wielding soldiers fighting each other"
-        },
-        {
-          "sender": "Dimitri",
-          "date": "2023-11-19",
-          "text": "I’d watch that all day"
+          "date": "2022-12-19",
+          "text": "Nathan you didn’t know who lebron was until uh uh (something super funny that makes everyone laugh at this message and hate nathan)"
         }
       ]
     },
     {
-      "id": "jacky-nico-name-tag-halloween-costume",
+      "id": "dimitri-drunk-always-legally-nico-recollection",
       "kind": "single",
-      "category": "Costume department",
-      "title": "The Budget Is One Name Tag",
-      "prompt": "Jacky first said he'd just be himself for Halloween, then proposed buying a name tag. Who was the tag supposed to turn him into?",
+      "category": "Early research questions",
+      "title": "Can This Be the Default?",
+      "prompt": "Nico recalled one of Dimitri's first times getting drunk. What goal did Nico remember Dimitri immediately trying to figure out?",
       "options": [
-        "His own evil twin",
-        "Nico",
-        "The RPAC parking attendant"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Jacky's entire Nico costume was going to be the name tag. No further transformation was specified.",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2022-10-28",
-          "text": "I will be myself"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2022-10-28",
-          "text": "I will buy a name tag and write Nico poggio I think that will be a satisfactory costume"
-        }
-      ]
-    },
-    {
-      "id": "dimitri-nic-factory-fast-hit-quality-testing",
-      "kind": "single",
-      "category": "Factory tour recollections",
-      "title": "Quality Control Is One Guy",
-      "prompt": "Dimitri remembered a YouTube Short of a disposable-vape factory worker doing product testing. What was the worker's testing method in the clip he described?",
-      "options": [
-        "Weighing each vape before and after a machine took a puff",
-        "Comparing the vapor from each one against a color chart",
-        "Taking a hit from all of them really fast"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The quality-control process Dimitri remembered was a worker rapidly hitting the vapes one after another.",
-      "receipts": [
-        {
-          "sender": "Dimitri",
-          "date": "2022-11-30",
-          "text": "I wish I had saved it but I just remembered this YouTube short I saw that showed a worker in a disposable nic factory testing all the vapes by taking a hit of all of them really fast it was sop"
-        }
-      ]
-    },
-    {
-      "id": "nathan-i-be-fartin-unsent-chat-comments",
-      "kind": "single",
-      "category": "Internal moderation",
-      "title": "The Drafts Are Stinking",
-      "prompt": "Nathan explained that ‘I be fartin’ sometimes meant something besides actual farting. What was he doing in those moments?",
-      "options": [
-        "Thinking up nasty chat comments and deciding not to send them",
-        "Recording a voice message and deleting every take",
-        "Writing anonymous one-star reviews of the cong"
+        "How to feel like that all the time, but legally",
+        "How to bottle the feeling and sell it to professors",
+        "How to get college credit for the experience"
       ],
       "answer": [
         0
       ],
-      "explanation": "The fart announcement could be a status update from Nathan's unsent-message department.",
+      "explanation": "Nico remembered a question about making the feeling permanent and legal. Zach also remembered the ‘all the time’ idea, while admitting he'd been drunk too.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2023-08-10",
-          "text": "Just so y’all know when I say I be fartin it actually means I’ve been cooking up some rly nasty shit to say in gc and just decided it wasn’t worth"
+          "sender": "Nico",
+          "date": "2022-04-17",
+          "text": "Anyone remember when one of the first times dimitri got drunk he said “how do I feel like this always but legally”"
+        },
+        {
+          "sender": "Zach",
+          "date": "2022-04-17",
+          "text": "I think it was like “I want to feel like this all the time” or something like that 😂😂😂 although I don’t remember I was drunk too I think"
         }
       ]
     },
     {
-      "id": "ronan-empty-moving-truck-npc-side-quest",
+      "id": "zach-uncle-joke-explanation-defense",
       "kind": "single",
-      "category": "Random encounters",
-      "title": "You Have Aggroed a Pedestrian",
-      "prompt": "Ronan pointed out that drivers were honking at an empty moving truck. What did one of the passing pedestrians do after Ronan brought it to his attention?",
+      "category": "Damage control",
+      "title": "It Went Over Everyone's Head",
+      "prompt": "Zach said his uncle told a joke nobody got. How did his uncle try to turn the failed landing into a sign of quality?",
       "options": [
-        "Climbed into the truck and started accepting deliveries",
-        "Got riled up and began arguing with the drivers",
-        "Tried to sell the drivers tickets to watch the truck move"
+        "Claimed it was a joke for the next generation",
+        "Said the best jokes are the ones you have to explain",
+        "Said everyone laughing would have spoiled the timing"
       ],
       "answer": [
         1
       ],
-      "explanation": "Ronan announced he'd aggroed an NPC, then called the result an Assassin's Creed random side quest.",
+      "explanation": "Having to explain the joke had become the defense of the joke.",
       "receipts": [
         {
-          "sender": "Ronan",
+          "sender": "Zach",
           "date": "2024-08-23",
-          "text": "Just aggrod an npc"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-08-23",
-          "text": "So a bunch of people were sitting behind an empty moving truck and honking at it and I saw these two guys walking by as I passed. I said look at this, they’re honking at a fucking empty truck and this one guy was like British he got all riled up and now he’s like arguing with people in the cars literally some NPC shit"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-08-23",
-          "text": "Assassin’s creed rng side quest"
+          "text": "One time my uncle told a joke no one got and then he saved it by saying “the best jokes are the ones you gotta explain”"
         }
       ]
     },
     {
-      "id": "nico-spit-toilet-missed-self-hawk-tuah",
+      "id": "ronan-game-pass-sweepstake-entry-glitch",
       "kind": "single",
-      "category": "Bathroom ballistics",
-      "title": "Friendly Fire",
-      "prompt": "Nico said he'd accidentally ‘hawk tuahed’ himself while going pee. Where had he actually been trying to spit?",
+      "category": "Rewards programs",
+      "title": "He Kept the Receipts",
+      "prompt": "Ronan was redeeming Game Pass points for sweepstakes entries when the process glitched. How did he respond?",
       "options": [
-        "Into an empty cup on the windowsill",
-        "Into a tissue he was holding",
-        "Into the toilet"
+        "Asked support to convert the prize into cash",
+        "Started a second account to apologize for the first",
+        "Repeated the redemption hundreds of times and saved the receipts"
       ],
       "answer": [
         2
       ],
-      "explanation": "The intended target was the toilet. Nico reported that the spit had landed on his own meat instead, and felt the whole chat needed the update.",
+      "explanation": "Ronan said he'd done it about 500 times and had all the receipts. Sam told him he'd better win the Wonka prize.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2024-10-02",
-          "text": "Bruh I personally DMed this to jikky but I gotta tell chat I just accidentally hawk tuahed myself because I was going pee and tried to spit in the toilet but landed on my meat instead"
+          "sender": "Ronan",
+          "date": "2024-02-05",
+          "text": "I was spending my game pass points on 25 sweepstake entries but it glitched so i did it like 500 times prolly got like 100k + entries 😂"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-02-05",
+          "text": "I got all the receipts too"
+        },
+        {
+          "sender": "Sam",
+          "date": "2024-02-05",
+          "text": "You better win that Wonka shit my boy"
         }
       ]
     },
     {
-      "id": "nathan-chainsaw-man-surplus-outro-budget-bit",
+      "id": "jimmy-mom-replaces-kindred-reading-assignment",
       "kind": "single",
-      "category": "Imaginary studio accounting",
-      "title": "Spend Every Last Cent",
-      "prompt": "Nathan imagined the Chainsaw Man studio discovering an extra $3 million in its budget. What did his fictional boss insist they spend all of it on?",
+      "category": "The alternative syllabus",
+      "title": "Mom Has Overridden the Assignment",
+      "prompt": "Jimmy said his mom disliked the book he'd been assigned for class. What was her proposed way around the assignment?",
       "options": [
-        "A life-size chainsaw-shaped office building",
-        "A different outro for every episode",
-        "One incredibly detailed background pigeon"
+        "Have Jimmy write a review based entirely on the cover",
+        "Give him a different book and tell the English teacher herself",
+        "Send the teacher a ranked list of every book Jimmy had ever read"
       ],
       "answer": [
         1
       ],
-      "explanation": "In Nathan's bit, every extra production dollar had already been assigned to making another outro.",
+      "explanation": "Jimmy said he read The Other Wes Moore instead of Kindred. His mom had offered to explain the substitution to the teacher.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2022-11-27",
-          "text": "“CSM studios boss! We have an extra 3 million dollars from the production of CSM! Isn’t that great?!”\n\nBoss: “spend every last cent on making a different outro for every episode”"
-        }
-      ]
-    },
-    {
-      "id": "zach-phone-distraction-closed-toilet-lid",
-      "kind": "single",
-      "category": "Please Look Up",
-      "title": "The Lid Was Not a Suggestion",
-      "prompt": "Zach said he was looking at his phone while starting to pee and didn't notice a crucial problem for several seconds. What had he missed?",
-      "options": [
-        "The toilet lid was completely closed",
-        "He'd walked into the shower instead",
-        "The toilet bowl was full of clean laundry"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "About five seconds of peeing on the closed lid were enough to interrupt the phone session. His review: ‘Was so op.’",
-      "receipts": [
-        {
-          "sender": "Zach",
-          "date": "2022-05-30",
-          "text": "Just went to go pee and was on my phone so I wasn’t looking and didn’t notice that the toilet lid was completely on so I j started peeing on the toilet lid for like 5 seconds"
-        },
-        {
-          "sender": "Zach",
-          "date": "2022-05-30",
-          "text": "Was so op"
-        }
-      ]
-    },
-    {
-      "id": "dimitri-message-quota-thousand-years-death",
-      "kind": "single",
-      "category": "Noodle labor policy",
-      "title": "A Modest Posting Requirement",
-      "prompt": "Dimitri announced a penalty for anyone failing to satisfy their message quota. How excessive was the punishment he proposed?",
-      "options": [
-        "A mandatory three-hour narration training seminar",
-        "Paying everyone's phone bills until the next cong",
-        "One thousand years of death punishment"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The message quota had somehow acquired a punishment that required death to last a thousand years. Jimmy put ‘Punishment’ in quotes.",
-      "receipts": [
-        {
-          "sender": "Dimitri",
-          "date": "2024-09-30",
-          "text": "Anyone caught not satisfying their message quota will receive 1000 years of death punishment"
+          "sender": "Jimmy",
+          "date": "2025-01-24",
+          "text": "One personal example is that my mom saw that I had to read kindred for class and thought it was stupid so she said “if you read this book instead I’ll tell your English teacher what I did and it’ll be fine” so I read the other wes Moore"
         },
         {
           "sender": "Jimmy",
-          "date": "2024-09-30",
-          "text": "“Punishment” lol"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-infrastructure-fart-jar-business-pivot",
-      "kind": "single",
-      "category": "Noodle Inc.",
-      "title": "A Leaner Business Model",
-      "prompt": "Nico posted an elaborate plan for a sustainable transportation infrastructure firm. What simpler business did Jimmy pitch instead?",
-      "options": [
-        "Selling potholes back to the cities that made them",
-        "Selling the group's farts in jars under different OF model names",
-        "Charging tolls on the route from the couch to the fridge"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The smart-highway and EV-infrastructure proposal was met with a fart-jar business. Zach suggested the jars might sell better under Charlie's name and photo.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2024-10-21",
-          "text": "Company Idea: Smart Transportation Solutions"
-        },
-        {
-          "sender": "Nico",
-          "date": "2024-10-21",
-          "text": "Highkey so fire let’s get started💯"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-10-21",
-          "text": "What if we just fart in jars and label them with different OF model names and sell them online to neckbeards"
-        },
-        {
-          "sender": "Zach",
-          "date": "2024-10-21",
-          "text": "I think we’d make more money if we used Charlie’s name and photo"
+          "date": "2025-01-24",
+          "text": "The other Wes Moore is a fantastic book so W Jen"
         }
       ]
     }
