@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "edition": 32,
+  "date": "2026-12-09",
+  "edition": 34,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,287 +9,257 @@
   },
   "questions": [
     {
-      "id": "nico-return-to-sender-minecraft-mythical-dimension",
+      "id": "nico-minecraft-username-imposter-original",
       "kind": "single",
-      "category": "Accidental worldbuilding",
-      "title": "The Lost Realm of Sender",
-      "prompt": "For years, Nico misunderstood Minecraft's ‘Return to Sender’ achievement. What did he think Sender was?",
+      "category": "Identity theft, block edition",
+      "title": "No, I'm the Original",
+      "prompt": "Nico recalled Bohdan adopting the Minecraft name orangeshark4. What made the situation especially infuriating for Nico?",
       "options": [
-        "The name of the first player to beat a ghast",
-        "A mythical dimension where ghasts originated",
-        "A secret village that only appeared after midnight"
+        "He convinced a server Nico was the one copying him",
+        "He charged Nico diamonds to keep using his own name",
+        "He made Nico pass a quiz to prove they knew each other"
       ],
       "answer": [
-        1
+        0
       ],
-      "explanation": "The achievement was about returning a ghast's own fireball. Nico had supplied an entire origin dimension instead.",
+      "explanation": "Bohdan had claimed original status and cast Nico as the imitation. Nico's review of the experience: ‘I was so salty.’",
       "receipts": [
         {
           "sender": "Nico",
-          "date": "2024-02-03",
-          "text": "I didn’t know the Minecraft achievement Return to Sender where you kill a ghast with its own fireball meant returning something to the person that sent it. I thought Sender was like some mythical dimension and there was lore that the Ghasts originated from there"
+          "date": "2025-02-13",
+          "text": "Bohdan made his Minecraft name orangeshark4 and convinced everyone on this one server that he was the OG and I copied"
+        },
+        {
+          "sender": "Nico",
+          "date": "2025-02-13",
+          "text": "I was so salty"
         }
       ]
     },
     {
-      "id": "jacky-wukong-mountain-reversed-rock-footage",
+      "id": "charlie-clash-orthodontist-front-desk-check",
       "kind": "single",
-      "category": "Childhood special effects",
-      "title": "The Magic Was the Reverse Button",
-      "prompt": "Jacky hyped up a childhood Sun Wukong scene where Buddha sealed Wukong inside a mountain. What did looking it up on YouTube reveal about the effect?",
+      "category": "The waiting-room meta",
+      "title": "Is Everything Okay?",
+      "prompt": "Charlie lost a Clash battle at the orthodontist. What made him realize he'd apparently made a scene?",
       "options": [
-        "They'd blown up a rock and reversed the footage",
-        "The mountain was a blanket being pulled over an action figure",
-        "They'd filmed a sandcastle collapsing and turned the camera sideways"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Jacky had been describing one of his favorite scenes to his little brother. The adult rewatch exposed a very economical mountain-sealing technique.",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2025-03-19",
-          "text": "This discussion reminds me of when I was describing the sun wukong show my grandparents used to have on dvd to my little brother and I was telling him how lit the show was and how the buddha sealing wukong away in the mountain was one of my favorite scenes in the show"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-03-19",
-          "text": "And then when I looked up the scene on YouTube bruh all they did was blow up a rock and then reverse the footage man 😭"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-03-19",
-          "text": "Shit always looked so much cooler as a kid"
-        }
-      ]
-    },
-    {
-      "id": "nathan-personal-lore-two-thirds-asked-permission",
-      "kind": "single",
-      "category": "Noodle procedure",
-      "title": "Your Lore Is Awaiting Approval",
-      "prompt": "Nathan proposed routing personal lore through a second chat before it could reach main. What approval did a story need there?",
-      "options": [
-        "One signature from a member who wasn't in the story",
-        "A unanimous vote from everyone currently typing",
-        "Asked credentials from at least two-thirds of the group"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Jimmy replied that over two-thirds thought the message was stupid. Nathan defended his incredibly overcomplicated versions.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2022-07-07",
-          "text": "New chat rule: there is to be a second group chat erected for all messages with any personal lore, in that gc you will request to share and at least a 2 thirds majority of the gc must give asked credentials in order for this lore to be disclosed in the main gc"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2022-07-07",
-          "text": "Over 2/3 of this gc thinks that message was stupid"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2022-07-07",
-          "text": "No I like my incredibly over complicated versions"
-        }
-      ]
-    },
-    {
-      "id": "ronan-elf-filter-chat-exit",
-      "kind": "single",
-      "category": "Community standards",
-      "title": "The Filter Policy Was Strict",
-      "prompt": "Ronan said he'd been in the chat from its conception but left because he kept getting yelled at. What was his offense?",
-      "options": [
-        "Using a filter other than the elf",
-        "Sending selfies with the camera facing the right way",
-        "Failing to put a location sticker on every snap"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Ronan's explanation for leaving was an elf-only filter policy. Nathan had remembered a different reason, and Ronan allowed ‘Probably who knows.’",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2025-02-07",
-          "text": "I was in it at conception but i left cause i got yelled at every time i used a different filter besides the elf"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2025-02-07",
-          "text": "I think u left out of disgust with someone I thought"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-02-07",
-          "text": "Probably who knows"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-stickman-golf-missed-one-piece-backstory",
-      "kind": "single",
-      "category": "Divided attention",
-      "title": "Wait, Who Is That?",
-      "prompt": "Jimmy said he missed an entire two-episode One Piece backstory without noticing until the character came up hours later. What had his attention instead?",
-      "options": [
-        "A Duolingo leaderboard feud",
-        "Super Stickman Golf 3",
-        "An argument with the TV's subtitle settings"
+        "The dentist asked him to explain his deck",
+        "The front-desk staff asked if he was okay",
+        "Another patient offered to finish the battle"
       ],
       "answer": [
         1
       ],
-      "explanation": "The golf session had consumed the whole backstory. Jimmy's eventual reaction was essentially ‘who, what happened?’",
+      "explanation": "The battle had ended, but the waiting room was still checking on him.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2025-02-20",
-          "text": "One time I stimmed super stickman golf 3 so intensely that I missed an entire 2 episode backstory in one piece"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2025-02-20",
-          "text": "Didn’t even realize I did it until they mentioned him hours later and I’m like who what happened"
+          "sender": "Charlie",
+          "date": "2022-06-16",
+          "text": "I lost a clash battle in the orthodontist and I guess I made a pretty big scene cuz all the desk ladies asked if I was ok"
         }
       ]
     },
     {
-      "id": "ben-lebron-roast-placeholder-stage-direction",
+      "id": "dimitri-reference-professor-inscription-misspelling",
       "kind": "single",
-      "category": "Comedy in production",
-      "title": "Insert Devastating Roast Here",
-      "prompt": "Ben started roasting Nathan for not knowing who LeBron was. What did Ben put where the actual punchline should have gone?",
+      "category": "Academic gratitude",
+      "title": "Dear Proffesor",
+      "prompt": "Dimitri was giving a book to a professor who'd written him a reference letter. What went wrong almost immediately in the handwritten message?",
       "options": [
-        "A screenshot of a blank Wikipedia page",
-        "A request for Nathan to finish the joke himself",
-        "A parenthetical asking for something funny that makes everyone laugh and hate Nathan"
+        "He thanked a different professor",
+        "He signed it with the professor's name",
+        "He misspelled ‘professor’ on the second word, in pen"
       ],
       "answer": [
         2
       ],
-      "explanation": "Ben skipped directly to specifying the desired audience response. The devastating material itself was still pending.",
+      "explanation": "The thank-you book needed white-out before it could leave the premises.",
+      "receipts": [
+        {
+          "sender": "Dimitri",
+          "date": "2025-01-24",
+          "text": "Bruh I’m gonna give a book to a professor who wrote me a reference letter and on the fucking second word I misspelled professor, proffesor with pen"
+        }
+      ]
+    },
+    {
+      "id": "jacky-assignment-thousand-out-of-ten-grade",
+      "kind": "single",
+      "category": "Extra credit has escaped",
+      "title": "Four Hundred Percent",
+      "prompt": "Jacky recalled his grade briefly reaching 400%. What had happened to one assignment?",
+      "options": [
+        "The teacher entered a score of 1000 out of 10",
+        "The school counted every answer as a separate class",
+        "His partner's entire grade was transferred to him"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Jacky said he reported the mistake, but still got plenty of points. For a moment, the gradebook had become very generous.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2023-10-26",
+          "text": "Mr isaacs put in an assignment as 1000/10 one time my grade was 400 percent but I had to tell him and gave me hella points anyway"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-unbrushed-teeth-nightmare-immediate-punishment",
+      "kind": "single",
+      "category": "The subconscious dentist",
+      "title": "Skip Once, Pay Immediately",
+      "prompt": "Jimmy said the one time he skipped brushing before bed, his dreams immediately punished him. What happened in the dream?",
+      "options": [
+        "Every person he met handed him a toothbrush",
+        "His teeth shifted into strange positions and fell out",
+        "He had to brush every tooth in the whole group chat"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "One missed brushing had apparently been enough for his brain to stage a complete dental disaster.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2023-05-07",
+          "text": "The one time I didn’t brush my teeth before going to bed I had dreams that my teeth permanently shifted into weird spots and started falling out"
+        }
+      ]
+    },
+    {
+      "id": "ronan-tebow-clash-name-football-debate",
+      "kind": "single",
+      "category": "An unsolicited scouting report",
+      "title": "I Only Came Here to Clash",
+      "prompt": "Ronan said Nathan misread his Clash of Clans name as Tebow. What did Ronan say he ended up getting bullied for?",
+      "options": [
+        "Not having a quarterback in his clan",
+        "Refusing to rename every troop after an NFL player",
+        "Not being tapped in to how bad Tim Tebow was"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Ronan also credited a Jimmy voice-message rant as the main catalyst. A clan-name misunderstanding had become football homework.",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2025-01-14",
+          "text": "Nathan thought my clash of clans name was Tebow and then i got bullied for not being tapped in to how ass he was"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-01-14",
+          "text": "Actually the main catalyst was Jimmy ripping a DNA shout about tebow beating the steelers in the playoffs"
+        }
+      ]
+    },
+    {
+      "id": "nathan-clash-sporcle-forgets-own-deck",
+      "kind": "single",
+      "category": "Know your own cards",
+      "title": "They're Literally in Your Deck",
+      "prompt": "Nathan missed seven cards on a Clash Royale Sporcle quiz. Which two omissions were especially hard to defend?",
+      "options": [
+        "Valkyrie and Bats, which were in his own deck",
+        "Two cards shown in the quiz's instructions",
+        "The only two cards he'd ever upgraded"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The quiz exposed a gap between having a deck and remembering what was in it.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-03-25",
+          "text": "I just did the clash Royale cards sporcle again out of boredom and I only missed 7 cards but I missed Valkyrie and bats which is in my own fuckinh deck"
+        }
+      ]
+    },
+    {
+      "id": "ben-government-simulation-air-ohio-separatists",
+      "kind": "single",
+      "category": "Atmospheric lore",
+      "title": "The Air System Is Down",
+      "prompt": "During a discussion of unhealthy outdoor air, Ben joked that the government's simulation air system had failed. Who did he blame for breaking it?",
+      "options": [
+        "The rival Noodle weather bureau",
+        "The Ohio separatists",
+        "The people trying to turn Earth into Arrakis"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Ben supplied the sabotage theory; Charlie followed with the observation that the world was turning into Arrakis.",
       "receipts": [
         {
           "sender": "Ben",
-          "date": "2022-12-19",
-          "text": "Nathan you didn’t know who lebron was until uh uh (something super funny that makes everyone laugh at this message and hate nathan)"
-        }
-      ]
-    },
-    {
-      "id": "dimitri-drunk-always-legally-nico-recollection",
-      "kind": "single",
-      "category": "Early research questions",
-      "title": "Can This Be the Default?",
-      "prompt": "Nico recalled one of Dimitri's first times getting drunk. What goal did Nico remember Dimitri immediately trying to figure out?",
-      "options": [
-        "How to feel like that all the time, but legally",
-        "How to bottle the feeling and sell it to professors",
-        "How to get college credit for the experience"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nico remembered a question about making the feeling permanent and legal. Zach also remembered the ‘all the time’ idea, while admitting he'd been drunk too.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2022-04-17",
-          "text": "Anyone remember when one of the first times dimitri got drunk he said “how do I feel like this always but legally”"
+          "date": "2023-06-28",
+          "text": "The government simulation air stimulant is down they dont want you going outside and experiencing true nature"
         },
         {
-          "sender": "Zach",
-          "date": "2022-04-17",
-          "text": "I think it was like “I want to feel like this all the time” or something like that 😂😂😂 although I don’t remember I was drunk too I think"
-        }
-      ]
-    },
-    {
-      "id": "zach-uncle-joke-explanation-defense",
-      "kind": "single",
-      "category": "Damage control",
-      "title": "It Went Over Everyone's Head",
-      "prompt": "Zach said his uncle told a joke nobody got. How did his uncle try to turn the failed landing into a sign of quality?",
-      "options": [
-        "Claimed it was a joke for the next generation",
-        "Said the best jokes are the ones you have to explain",
-        "Said everyone laughing would have spoiled the timing"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Having to explain the joke had become the defense of the joke.",
-      "receipts": [
+          "sender": "Ben",
+          "date": "2023-06-28",
+          "text": "The ohio separtists broke down the system"
+        },
         {
-          "sender": "Zach",
-          "date": "2024-08-23",
-          "text": "One time my uncle told a joke no one got and then he saved it by saying “the best jokes are the ones you gotta explain”"
+          "sender": "Charlie",
+          "date": "2023-06-28",
+          "text": "The world is slowly devolving into Arrakis"
         }
       ]
     },
     {
-      "id": "ronan-game-pass-sweepstake-entry-glitch",
+      "id": "jimmy-religion-class-lil-baby-recurring-lessons",
       "kind": "single",
-      "category": "Rewards programs",
-      "title": "He Kept the Receipts",
-      "prompt": "Ronan was redeeming Game Pass points for sweepstakes entries when the process glitched. How did he respond?",
+      "category": "The updated syllabus",
+      "title": "Lil Baby Will Be on the Exam",
+      "prompt": "A student in Jimmy's religion class mentioned going to a Lil Baby concert. According to Jimmy, what happened to the lessons afterward?",
       "options": [
-        "Asked support to convert the prize into cash",
-        "Started a second account to apologize for the first",
-        "Repeated the redemption hundreds of times and saved the receipts"
+        "The class had to write concert reviews for credit",
+        "The professor replaced the textbook with lyrics",
+        "The professor started bringing up Lil Baby in every lesson"
       ],
       "answer": [
         2
       ],
-      "explanation": "Ronan said he'd done it about 500 times and had all the receipts. Sam told him he'd better win the Wonka prize.",
+      "explanation": "One concert anecdote had apparently become a permanent teaching resource.",
       "receipts": [
         {
-          "sender": "Ronan",
-          "date": "2024-02-05",
-          "text": "I was spending my game pass points on 25 sweepstake entries but it glitched so i did it like 500 times prolly got like 100k + entries 😂"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-02-05",
-          "text": "I got all the receipts too"
-        },
-        {
-          "sender": "Sam",
-          "date": "2024-02-05",
-          "text": "You better win that Wonka shit my boy"
+          "sender": "Jimmy",
+          "date": "2023-03-09",
+          "text": "This dude in my religion class told the class he went to a Lil Baby concert and now our professor brings up Lil Baby in every lesson"
         }
       ]
     },
     {
-      "id": "jimmy-mom-replaces-kindred-reading-assignment",
+      "id": "zach-overwatch-game-sharing-signing-nathan-out",
       "kind": "single",
-      "category": "The alternative syllabus",
-      "title": "Mom Has Overridden the Assignment",
-      "prompt": "Jimmy said his mom disliked the book he'd been assigned for class. What was her proposed way around the assignment?",
+      "category": "Shared account, shared problem",
+      "title": "Our Game Is Your Problem",
+      "prompt": "Zach recalled sharing Nathan's Overwatch with Nico and Charlie. What kept happening to Nathan so the others could play together?",
       "options": [
-        "Have Jimmy write a review based entirely on the cover",
-        "Give him a different book and tell the English teacher herself",
-        "Send the teacher a ranked list of every book Jimmy had ever read"
+        "They kept signing him out of his Xbox",
+        "They kept spending his saved in-game currency",
+        "They kept replacing his custom controls"
       ],
       "answer": [
-        1
+        0
       ],
-      "explanation": "Jimmy said he read The Other Wes Moore instead of Kindred. His mom had offered to explain the substitution to the teacher.",
+      "explanation": "Nathan later confirmed he remembered being signed out for Overwatch. The group session came with an involuntary sacrifice.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2025-01-24",
-          "text": "One personal example is that my mom saw that I had to read kindred for class and thought it was stupid so she said “if you read this book instead I’ll tell your English teacher what I did and it’ll be fine” so I read the other wes Moore"
+          "sender": "Zach",
+          "date": "2024-03-05",
+          "text": "Remember the time me Nico and Charlie were all game sharing overwatch from Nathan at the same time so we kept having to sign him out of his Xbox when we were playing together"
         },
         {
-          "sender": "Jimmy",
-          "date": "2025-01-24",
-          "text": "The other Wes Moore is a fantastic book so W Jen"
+          "sender": "Nathan",
+          "date": "2024-03-05",
+          "text": "I mean. I remember being signed out of my Xbox for overwatch"
         }
       ]
     }
