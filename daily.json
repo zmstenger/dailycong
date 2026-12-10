@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "edition": 34,
+  "date": "2026-12-10",
+  "edition": 35,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,257 +9,282 @@
   },
   "questions": [
     {
-      "id": "nico-minecraft-username-imposter-original",
+      "id": "nico-ben-ten-omnitrix-real-transformation",
       "kind": "single",
-      "category": "Identity theft, block edition",
-      "title": "No, I'm the Original",
-      "prompt": "Nico recalled Bohdan adopting the Minecraft name orangeshark4. What made the situation especially infuriating for Nico?",
+      "category": "Expectations for the toy aisle",
+      "title": "Batteries Included, Aliens Not",
+      "prompt": "In first grade, Nico asked his mom for a Ben 10 Omnitrix. What did he genuinely expect the toy to do?",
       "options": [
-        "He convinced a server Nico was the one copying him",
-        "He charged Nico diamonds to keep using his own name",
-        "He made Nico pass a quiz to prove they knew each other"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Bohdan had claimed original status and cast Nico as the imitation. Nico's review of the experience: ‘I was so salty.’",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2025-02-13",
-          "text": "Bohdan made his Minecraft name orangeshark4 and convinced everyone on this one server that he was the OG and I copied"
-        },
-        {
-          "sender": "Nico",
-          "date": "2025-02-13",
-          "text": "I was so salty"
-        }
-      ]
-    },
-    {
-      "id": "charlie-clash-orthodontist-front-desk-check",
-      "kind": "single",
-      "category": "The waiting-room meta",
-      "title": "Is Everything Okay?",
-      "prompt": "Charlie lost a Clash battle at the orthodontist. What made him realize he'd apparently made a scene?",
-      "options": [
-        "The dentist asked him to explain his deck",
-        "The front-desk staff asked if he was okay",
-        "Another patient offered to finish the battle"
+        "Unlock a secret episode on the television",
+        "Transform him like the real Omnitrix",
+        "Let him call Ben 10 on a hidden channel"
       ],
       "answer": [
         1
       ],
-      "explanation": "The battle had ended, but the waiting room was still checking on him.",
+      "explanation": "Nico wasn't just shopping for a watch. Jimmy followed with his own disappointment that a cereal-box Green Lantern ring hadn't worked.",
       "receipts": [
         {
-          "sender": "Charlie",
-          "date": "2022-06-16",
-          "text": "I lost a clash battle in the orthodontist and I guess I made a pretty big scene cuz all the desk ladies asked if I was ok"
+          "sender": "Nico",
+          "date": "2022-07-29",
+          "text": "Oh yeah random thought, when I was in 1st grade I asked my mom to get me one of those Ben ten omnitrix and I genuinely thought It would transform me"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-07-29",
+          "text": "I got a green lantern ring in a cereal box and was sad it didn’t work"
         }
       ]
     },
     {
-      "id": "dimitri-reference-professor-inscription-misspelling",
+      "id": "ben-five-dollar-loan-two-cent-loss-binding",
       "kind": "single",
-      "category": "Academic gratitude",
-      "title": "Dear Proffesor",
-      "prompt": "Dimitri was giving a book to a professor who'd written him a reference letter. What went wrong almost immediately in the handwritten message?",
+      "category": "Noodle financial assistance",
+      "title": "Read the Extremely Small Print",
+      "prompt": "Nico reported being down two cents on his stocks. How did Ben's offer of help turn into an awful deal?",
       "options": [
-        "He thanked a different professor",
-        "He signed it with the professor's name",
-        "He misspelled ‘professor’ on the second word, in pen"
+        "A two-cent refund required buying a five-dollar membership",
+        "A five-dollar grant had to be repaid in Noodle points",
+        "A five-dollar loan came with an astronomical daily interest rate"
       ],
       "answer": [
         2
       ],
-      "explanation": "The thank-you book needed white-out before it could leave the premises.",
+      "explanation": "Ben called it a low-interest loan, hid the ridiculous daily rate far below the offer, then declared Nico's ‘Sure’ legally binding.",
       "receipts": [
         {
-          "sender": "Dimitri",
-          "date": "2025-01-24",
-          "text": "Bruh I’m gonna give a book to a professor who wrote me a reference letter and on the fucking second word I misspelled professor, proffesor with pen"
+          "sender": "Nico",
+          "date": "2023-07-27",
+          "text": "Down 2 cents today"
+        },
+        {
+          "sender": "Ben",
+          "date": "2023-07-27",
+          "text": "I’m so sorry to hear that nico, would you like a low interest loan of $5"
+        },
+        {
+          "sender": "Nico",
+          "date": "2023-07-27",
+          "text": "Sure"
+        },
+        {
+          "sender": "Ben",
+          "date": "2023-07-27",
+          "text": "That is legally binding"
         }
       ]
     },
     {
-      "id": "jacky-assignment-thousand-out-of-ten-grade",
+      "id": "nathan-dyson-sphere-solar-system-roadtrip",
       "kind": "single",
-      "category": "Extra credit has escaped",
-      "title": "Four Hundred Percent",
-      "prompt": "Jacky recalled his grade briefly reaching 400%. What had happened to one assignment?",
+      "category": "Leaving the neighborhood",
+      "title": "Take the Whole Solar System",
+      "prompt": "Nathan proposed building a Dyson sphere, then added a transportation upgrade. What was the plan?",
       "options": [
-        "The teacher entered a score of 1000 out of 10",
-        "The school counted every answer as a separate class",
-        "His partner's entire grade was transferred to him"
+        "Attach a solar-system-sized rocket and take everything strolling through the universe",
+        "Put a steering wheel on Earth and let everyone vote on the destination",
+        "Build a second sun so the first one could be used as an engine"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jacky said he reported the mistake, but still got plenty of points. For a moment, the gradebook had become very generous.",
+      "explanation": "Exploring space didn't have to mean leaving the solar system behind. Nathan proposed bringing it along.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2024-10-24",
+          "text": "Let’s skip straight to where we make a Dyson sphere"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-10-24",
+          "text": "And then hear me out we attach a solar system sized rocket to our Dyson sphere so we can take our solar system strolling through the universe with us"
+        }
+      ]
+    },
+    {
+      "id": "zach-streaming-timestamp-comments-emotional-scene",
+      "kind": "single",
+      "category": "Audience participation",
+      "title": "The Scene Has Been Commented On",
+      "prompt": "Charlie wanted timestamped comments in films, like SoundCloud. What did Zach imagine ruining a serious emotional scene?",
+      "options": [
+        "A pop-up asking everyone to rate the crying",
+        "Someone's ‘she bad doe’ comment appearing on screen",
+        "The group voting to skip straight to the credits"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Charlie saw an opportunity for commentary. Zach pictured exactly the kind of commentary they'd get.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2023-10-18",
+          "text": "Streaming services should have comment sections at certain time points in the film like SoundCloud"
+        },
+        {
+          "sender": "Zach",
+          "date": "2023-10-18",
+          "text": "Imagine ur watching like a super serious emotional scene then u see “she bad doe” pop up on the screen"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-hand-sanitizer-register-for-sale",
+      "kind": "single",
+      "category": "The sample was not a sample",
+      "title": "That'll Be Extra",
+      "prompt": "Jimmy used a partly full hand-sanitizer bottle beside a cash register. What did the person at the register tell him?",
+      "options": [
+        "It was a display bottle filled with plain water",
+        "He'd just used the staff's last ration for the day",
+        "It was merchandise for sale, not sanitizer for customers to use"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Jimmy's defense was that the bottle wasn't even full. Asked whether he bought it afterward, he said no.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2022-11-27",
+          "text": "There was a 2/3 full hand sanitizer bottle by the cash register so I used some and he’s like “bro that’s for sale that’s not for use” I’m like oh… it wasn’t full tho lmao"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-11-27",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": "ronan-bitcoin-miners-vpn-fake-us-operation",
+      "kind": "single",
+      "category": "A very fake gold rush",
+      "title": "Location: Allegedly America",
+      "prompt": "Ronan floated a prank involving a bunch of bitcoin miners. How would they make it look like a massive operation was in the US?",
+      "options": [
+        "Turn on a VPN",
+        "Rename every computer ‘American Bitcoin’",
+        "Mail in photos of ordinary construction equipment"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Ronan's proposed prank was location theater: get someone excited about a huge US operation by changing what the location appeared to be.",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2024-11-01",
+          "text": "It would be funny if a bunch of bitcoin miners turned on a vpn and made him get fired up thinking there was a massive operation in the US"
+        }
+      ]
+    },
+    {
+      "id": "jacky-kotor-force-storm-lucky-dice-thug",
+      "kind": "single",
+      "category": "The Force versus probability",
+      "title": "The Thug Rolled Well",
+      "prompt": "Jacky's complaint about KOTOR wasn't that a Force storm looked weak. What made him object to a random thug surviving it?",
+      "options": [
+        "The thug could pause the game and heal himself",
+        "A lucky twenty-sided-die roll could let him dodge it",
+        "The storm needed a paid upgrade to damage civilians"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Jacky expected the Force storm to do damage. Nathan suggested dodging one should require two consecutive natural twenties.",
       "receipts": [
         {
           "sender": "Jacky",
-          "date": "2023-10-26",
-          "text": "Mr isaacs put in an assignment as 1000/10 one time my grade was 400 percent but I had to tell him and gave me hella points anyway"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-unbrushed-teeth-nightmare-immediate-punishment",
-      "kind": "single",
-      "category": "The subconscious dentist",
-      "title": "Skip Once, Pay Immediately",
-      "prompt": "Jimmy said the one time he skipped brushing before bed, his dreams immediately punished him. What happened in the dream?",
-      "options": [
-        "Every person he met handed him a toothbrush",
-        "His teeth shifted into strange positions and fell out",
-        "He had to brush every tooth in the whole group chat"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "One missed brushing had apparently been enough for his brain to stage a complete dental disaster.",
-      "receipts": [
+          "date": "2024-10-24",
+          "text": "Yeah same you see, when I cast a force storm on somebody, I expect that shit to do damage, but in kotor a random thug will just dodge it cuz he rolled lucky on a 20 sided dice"
+        },
         {
-          "sender": "Jimmy",
-          "date": "2023-05-07",
-          "text": "The one time I didn’t brush my teeth before going to bed I had dreams that my teeth permanently shifted into weird spots and started falling out"
+          "sender": "Nathan",
+          "date": "2024-10-24",
+          "text": "Bruh a fucking FORCE STORM should require like 2 consecutive nat 20s to dodge"
         }
       ]
     },
     {
-      "id": "ronan-tebow-clash-name-football-debate",
+      "id": "dimitri-family-guy-copyright-mid-watch",
       "kind": "single",
-      "category": "An unsolicited scouting report",
-      "title": "I Only Came Here to Clash",
-      "prompt": "Ronan said Nathan misread his Clash of Clans name as Tebow. What did Ronan say he ended up getting bullied for?",
+      "category": "The episode has left the building",
+      "title": "An Unscheduled Ending",
+      "prompt": "Dimitri was watching a bootleg full Family Guy episode on YouTube. What interrupted the viewing?",
       "options": [
-        "Not having a quarterback in his clan",
-        "Refusing to rename every troop after an NFL player",
-        "Not being tapped in to how bad Tim Tebow was"
+        "It turned into a livestream of someone playing Subway Surfers",
+        "The uploader replaced the ending with an apology video",
+        "The episode got taken down for copyright while he was watching"
       ],
       "answer": [
         2
       ],
-      "explanation": "Ronan also credited a Jimmy voice-message rant as the main catalyst. A clan-name misunderstanding had become football homework.",
+      "explanation": "He'd found the full episode. Keeping it available until the end was another matter.",
       "receipts": [
         {
-          "sender": "Ronan",
-          "date": "2025-01-14",
-          "text": "Nathan thought my clash of clans name was Tebow and then i got bullied for not being tapped in to how ass he was"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-01-14",
-          "text": "Actually the main catalyst was Jimmy ripping a DNA shout about tebow beating the steelers in the playoffs"
+          "sender": "Dimitri",
+          "date": "2024-07-22",
+          "text": "Bruh i was watching one of those bootleg full family guy episodes on YouTube and it got copyright taken down mid watch lol"
         }
       ]
     },
     {
-      "id": "nathan-clash-sporcle-forgets-own-deck",
+      "id": "charlie-collective-chatgpt-inject-exam-knowledge",
       "kind": "single",
-      "category": "Know your own cards",
-      "title": "They're Literally in Your Deck",
-      "prompt": "Nathan missed seven cards on a Clash Royale Sporcle quiz. Which two omissions were especially hard to defend?",
+      "category": "Crowdsourced studying",
+      "title": "Everybody Talk Into the Bot",
+      "prompt": "Charlie proposed helping Ronan prepare for an exam through a collective Noodle effort. What was everyone supposed to do?",
       "options": [
-        "Valkyrie and Bats, which were in his own deck",
-        "Two cards shown in the quiz's instructions",
-        "The only two cards he'd ever upgraded"
+        "Chat with ChatGPT about surrounding subtopics to inject enough knowledge to pass",
+        "Record a separate voice message for every page of the textbook",
+        "Write the exam answers as lyrics so Ronan could memorize a song"
       ],
       "answer": [
         0
       ],
-      "explanation": "The quiz exposed a gap between having a deck and remembering what was in it.",
+      "explanation": "Charlie envisioned the group all talking to ChatGPT until enough relevant knowledge had been injected.",
       "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2022-03-25",
-          "text": "I just did the clash Royale cards sporcle again out of boredom and I only missed 7 cards but I missed Valkyrie and bats which is in my own fuckinh deck"
-        }
-      ]
-    },
-    {
-      "id": "ben-government-simulation-air-ohio-separatists",
-      "kind": "single",
-      "category": "Atmospheric lore",
-      "title": "The Air System Is Down",
-      "prompt": "During a discussion of unhealthy outdoor air, Ben joked that the government's simulation air system had failed. Who did he blame for breaking it?",
-      "options": [
-        "The rival Noodle weather bureau",
-        "The Ohio separatists",
-        "The people trying to turn Earth into Arrakis"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Ben supplied the sabotage theory; Charlie followed with the observation that the world was turning into Arrakis.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2023-06-28",
-          "text": "The government simulation air stimulant is down they dont want you going outside and experiencing true nature"
-        },
-        {
-          "sender": "Ben",
-          "date": "2023-06-28",
-          "text": "The ohio separtists broke down the system"
-        },
         {
           "sender": "Charlie",
-          "date": "2023-06-28",
-          "text": "The world is slowly devolving into Arrakis"
+          "date": "2023-12-04",
+          "text": "Ronna what’s ur exam on, if we collectively noodle chatted ChatGPT on various different surrounding subtopics on the content i feel as if we could inject knowledge into enough to pass"
         }
       ]
     },
     {
-      "id": "jimmy-religion-class-lil-baby-recurring-lessons",
+      "id": "nathan-false-awakening-state-school-sooty-jacky",
       "kind": "single",
-      "category": "The updated syllabus",
-      "title": "Lil Baby Will Be on the Exam",
-      "prompt": "A student in Jimmy's religion class mentioned going to a Lil Baby concert. According to Jimmy, what happened to the lessons afterward?",
+      "category": "The dream has a second floor",
+      "title": "You're Still Asleep, Bro",
+      "prompt": "Nathan dreamed about going to state school, then dreamed he'd woken up and discussed it with Jacky. What was odd about dream-Jacky?",
       "options": [
-        "The class had to write concert reviews for credit",
-        "The professor replaced the textbook with lyrics",
-        "The professor started bringing up Lil Baby in every lesson"
+        "He was giving the conversation a letter grade",
+        "His face was covered in soot, like he'd just left a coal mine",
+        "He kept turning into a different college mascot"
       ],
       "answer": [
-        2
+        1
       ],
-      "explanation": "One concert anecdote had apparently become a permanent teaching resource.",
+      "explanation": "The wake-up and five-minute conversation were still inside the dream. Jacky had arrived looking like he'd finished a mining shift.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2023-03-09",
-          "text": "This dude in my religion class told the class he went to a Lil Baby concert and now our professor brings up Lil Baby in every lesson"
-        }
-      ]
-    },
-    {
-      "id": "zach-overwatch-game-sharing-signing-nathan-out",
-      "kind": "single",
-      "category": "Shared account, shared problem",
-      "title": "Our Game Is Your Problem",
-      "prompt": "Zach recalled sharing Nathan's Overwatch with Nico and Charlie. What kept happening to Nathan so the others could play together?",
-      "options": [
-        "They kept signing him out of his Xbox",
-        "They kept spending his saved in-game currency",
-        "They kept replacing his custom controls"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nathan later confirmed he remembered being signed out for Overwatch. The group session came with an involuntary sacrifice.",
-      "receipts": [
-        {
-          "sender": "Zach",
-          "date": "2024-03-05",
-          "text": "Remember the time me Nico and Charlie were all game sharing overwatch from Nathan at the same time so we kept having to sign him out of his Xbox when we were playing together"
+          "sender": "Nathan",
+          "date": "2024-10-04",
+          "text": "Been having some absolutely god damn wild dreams I think I had a dream about going to state school  then woke up from that dream while still dreaming and discussed state school with jacky for like 5 minutes"
         },
         {
           "sender": "Nathan",
-          "date": "2024-03-05",
-          "text": "I mean. I remember being signed out of my Xbox for overwatch"
+          "date": "2024-10-04",
+          "text": "Jaxky had soot all over his face"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-10-04",
+          "text": "He looked like he just got out of a coal mine"
         }
       ]
     }
