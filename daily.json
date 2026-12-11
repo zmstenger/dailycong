@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "edition": 35,
+  "date": "2026-12-11",
+  "edition": 36,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,282 +9,262 @@
   },
   "questions": [
     {
-      "id": "nico-ben-ten-omnitrix-real-transformation",
+      "id": "ronan-ninjahamster-bionicle-camera-takeover",
       "kind": "single",
-      "category": "Expectations for the toy aisle",
-      "title": "Batteries Included, Aliens Not",
-      "prompt": "In first grade, Nico asked his mom for a Ben 10 Omnitrix. What did he genuinely expect the toy to do?",
+      "category": "The channel has a new host",
+      "title": "My Friend Made This",
+      "prompt": "Nathan recalled trying to film a Bionicle MOC showcase when Ronan took the camera to show him how it was done. How did Ronan introduce the model?",
       "options": [
-        "Unlock a secret episode on the television",
-        "Transform him like the real Omnitrix",
-        "Let him call Ben 10 on a hidden channel"
+        "As a confidential prototype nobody was allowed to see",
+        "As a Bionicle his friend made, on a Ninjahamster-style YouTube intro",
+        "As the first official product from Noodle Industries"
       ],
       "answer": [
         1
       ],
-      "explanation": "Nico wasn't just shopping for a watch. Jimmy followed with his own disappointment that a cereal-box Green Lantern ring hadn't worked.",
+      "explanation": "Nathan had been trying to show his own model. Suddenly he was the host's unnamed friend, and hadn't known YouTube was involved.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2022-07-29",
-          "text": "Oh yeah random thought, when I was in 1st grade I asked my mom to get me one of those Ben ten omnitrix and I genuinely thought It would transform me"
+          "sender": "Nathan",
+          "date": "2024-10-31",
+          "text": "This dude Ronan rly took my digital camera ages and ages ago when I tried to make a MOC showcase for a bionicle and said “no dude yur doing it wrong let me show you….\nHey guys ninjahamster here with a bionicle MOC my friend made”"
         },
         {
-          "sender": "Jimmy",
-          "date": "2022-07-29",
-          "text": "I got a green lantern ring in a cereal box and was sad it didn’t work"
+          "sender": "Nathan",
+          "date": "2024-10-31",
+          "text": "I was like dang bruh I didn’t know this was getting to YouTube but word"
         }
       ]
     },
     {
-      "id": "ben-five-dollar-loan-two-cent-loss-binding",
+      "id": "nico-typing-test-invalid-autocorrect-dependency",
       "kind": "single",
-      "category": "Noodle financial assistance",
-      "title": "Read the Extremely Small Print",
-      "prompt": "Nico reported being down two cents on his stocks. How did Ben's offer of help turn into an awful deal?",
+      "category": "Assisted typing",
+      "title": "Test Invalid",
+      "prompt": "During the group's typing-test session, Nico tried typing the way he normally did. Why did the test declare his attempt invalid?",
       "options": [
-        "A two-cent refund required buying a five-dollar membership",
-        "A five-dollar grant had to be repaid in Noodle points",
-        "A five-dollar loan came with an astronomical daily interest rate"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Ben called it a low-interest loan, hid the ridiculous daily rate far below the offer, then declared Nico's ‘Sure’ legally binding.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2023-07-27",
-          "text": "Down 2 cents today"
-        },
-        {
-          "sender": "Ben",
-          "date": "2023-07-27",
-          "text": "I’m so sorry to hear that nico, would you like a low interest loan of $5"
-        },
-        {
-          "sender": "Nico",
-          "date": "2023-07-27",
-          "text": "Sure"
-        },
-        {
-          "sender": "Ben",
-          "date": "2023-07-27",
-          "text": "That is legally binding"
-        }
-      ]
-    },
-    {
-      "id": "nathan-dyson-sphere-solar-system-roadtrip",
-      "kind": "single",
-      "category": "Leaving the neighborhood",
-      "title": "Take the Whole Solar System",
-      "prompt": "Nathan proposed building a Dyson sphere, then added a transportation upgrade. What was the plan?",
-      "options": [
-        "Attach a solar-system-sized rocket and take everything strolling through the universe",
-        "Put a steering wheel on Earth and let everyone vote on the destination",
-        "Build a second sun so the first one could be used as an engine"
+        "His typing contained too many inaccuracies without the usual autocorrect rescue",
+        "He accidentally typed the whole passage into the group chat",
+        "He kept entering people's nicknames instead of the test words"
       ],
       "answer": [
         0
       ],
-      "explanation": "Exploring space didn't have to mean leaving the solar system behind. Nathan proposed bringing it along.",
+      "explanation": "Nico followed up with examples like ‘jimky jakcu chatlie.’ The chat's spelling ecosystem had been doing some heavy lifting.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2024-10-24",
-          "text": "Let’s skip straight to where we make a Dyson sphere"
+          "sender": "Nico",
+          "date": "2025-03-03",
+          "text": "I first tried doing it how I normally type but auto correct has my shit so cooked that I had too many inaccuracies that it said test invalid 😭"
         },
         {
-          "sender": "Nathan",
-          "date": "2024-10-24",
-          "text": "And then hear me out we attach a solar system sized rocket to our Dyson sphere so we can take our solar system strolling through the universe with us"
+          "sender": "Nico",
+          "date": "2025-03-03",
+          "text": "Like bruh the amount of times I type the names jimky jakcu chatlie is insane"
         }
       ]
     },
     {
-      "id": "zach-streaming-timestamp-comments-emotional-scene",
+      "id": "jacky-luke-drunk-souls-country-music-boss",
       "kind": "single",
-      "category": "Audience participation",
-      "title": "The Scene Has Been Commented On",
-      "prompt": "Charlie wanted timestamped comments in films, like SoundCloud. What did Zach imagine ruining a serious emotional scene?",
+      "category": "Boss-fight preparation",
+      "title": "The First Boss Goes Country",
+      "prompt": "Jacky tried getting Luke into a drunk Dark Souls 3 run. What did Luke do to get into the groove of the first boss?",
       "options": [
-        "A pop-up asking everyone to rate the crying",
-        "Someone's ‘she bad doe’ comment appearing on screen",
-        "The group voting to skip straight to the credits"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Charlie saw an opportunity for commentary. Zach pictured exactly the kind of commentary they'd get.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2023-10-18",
-          "text": "Streaming services should have comment sections at certain time points in the film like SoundCloud"
-        },
-        {
-          "sender": "Zach",
-          "date": "2023-10-18",
-          "text": "Imagine ur watching like a super serious emotional scene then u see “she bad doe” pop up on the screen"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-hand-sanitizer-register-for-sale",
-      "kind": "single",
-      "category": "The sample was not a sample",
-      "title": "That'll Be Extra",
-      "prompt": "Jimmy used a partly full hand-sanitizer bottle beside a cash register. What did the person at the register tell him?",
-      "options": [
-        "It was a display bottle filled with plain water",
-        "He'd just used the staff's last ration for the day",
-        "It was merchandise for sale, not sanitizer for customers to use"
+        "Muted the game and listened to an audiobook",
+        "Asked everyone to announce his attacks like a sports broadcast",
+        "Started playing country music"
       ],
       "answer": [
         2
       ],
-      "explanation": "Jimmy's defense was that the bottle wasn't even full. Asked whether he bought it afterward, he said no.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2022-11-27",
-          "text": "There was a 2/3 full hand sanitizer bottle by the cash register so I used some and he’s like “bro that’s for sale that’s not for use” I’m like oh… it wasn’t full tho lmao"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2022-11-27",
-          "text": "No"
-        }
-      ]
-    },
-    {
-      "id": "ronan-bitcoin-miners-vpn-fake-us-operation",
-      "kind": "single",
-      "category": "A very fake gold rush",
-      "title": "Location: Allegedly America",
-      "prompt": "Ronan floated a prank involving a bunch of bitcoin miners. How would they make it look like a massive operation was in the US?",
-      "options": [
-        "Turn on a VPN",
-        "Rename every computer ‘American Bitcoin’",
-        "Mail in photos of ordinary construction equipment"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Ronan's proposed prank was location theater: get someone excited about a huge US operation by changing what the location appeared to be.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2024-11-01",
-          "text": "It would be funny if a bunch of bitcoin miners turned on a vpn and made him get fired up thinking there was a massive operation in the US"
-        }
-      ]
-    },
-    {
-      "id": "jacky-kotor-force-storm-lucky-dice-thug",
-      "kind": "single",
-      "category": "The Force versus probability",
-      "title": "The Thug Rolled Well",
-      "prompt": "Jacky's complaint about KOTOR wasn't that a Force storm looked weak. What made him object to a random thug surviving it?",
-      "options": [
-        "The thug could pause the game and heal himself",
-        "A lucky twenty-sided-die roll could let him dodge it",
-        "The storm needed a paid upgrade to damage civilians"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Jacky expected the Force storm to do damage. Nathan suggested dodging one should require two consecutive natural twenties.",
+      "explanation": "Jacky's proposed Souls session acquired a very different soundtrack before the first boss was done.",
       "receipts": [
         {
           "sender": "Jacky",
-          "date": "2024-10-24",
-          "text": "Yeah same you see, when I cast a force storm on somebody, I expect that shit to do damage, but in kotor a random thug will just dodge it cuz he rolled lucky on a 20 sided dice"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-10-24",
-          "text": "Bruh a fucking FORCE STORM should require like 2 consecutive nat 20s to dodge"
+          "date": "2023-11-23",
+          "text": "Tried getting Luke to do a drunk souls 3 and this dude to get into the groove of the first boss started playing country music"
         }
       ]
     },
     {
-      "id": "dimitri-family-guy-copyright-mid-watch",
+      "id": "nathan-lego-castle-all-bags-mixed",
       "kind": "single",
-      "category": "The episode has left the building",
-      "title": "An Unscheduled Ending",
-      "prompt": "Dimitri was watching a bootleg full Family Guy episode on YouTube. What interrupted the viewing?",
+      "category": "Instructions were a suggestion",
+      "title": "One Extremely Large Bag",
+      "prompt": "While talking about a huge LEGO set, Nathan recalled making a castle build take an eternity with his dad. What had young Nathan done?",
       "options": [
-        "It turned into a livestream of someone playing Subway Surfers",
-        "The uploader replaced the ending with an apology video",
-        "The episode got taken down for copyright while he was watching"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "He'd found the full episode. Keeping it available until the end was another matter.",
-      "receipts": [
-        {
-          "sender": "Dimitri",
-          "date": "2024-07-22",
-          "text": "Bruh i was watching one of those bootleg full family guy episodes on YouTube and it got copyright taken down mid watch lol"
-        }
-      ]
-    },
-    {
-      "id": "charlie-collective-chatgpt-inject-exam-knowledge",
-      "kind": "single",
-      "category": "Crowdsourced studying",
-      "title": "Everybody Talk Into the Bot",
-      "prompt": "Charlie proposed helping Ronan prepare for an exam through a collective Noodle effort. What was everyone supposed to do?",
-      "options": [
-        "Chat with ChatGPT about surrounding subtopics to inject enough knowledge to pass",
-        "Record a separate voice message for every page of the textbook",
-        "Write the exam answers as lyrics so Ronan could memorize a song"
+        "Opened every bag at once and mixed all the pieces together",
+        "Tried to finish the roof before building the walls",
+        "Insisted they sort every brick by how cool it looked"
       ],
       "answer": [
         0
       ],
-      "explanation": "Charlie envisioned the group all talking to ChatGPT until enough relevant knowledge had been injected.",
+      "explanation": "The bags had provided an order of operations. Nathan had converted them into one giant search problem.",
       "receipts": [
         {
-          "sender": "Charlie",
-          "date": "2023-12-04",
-          "text": "Ronna what’s ur exam on, if we collectively noodle chatted ChatGPT on various different surrounding subtopics on the content i feel as if we could inject knowledge into enough to pass"
+          "sender": "Nathan",
+          "date": "2022-12-26",
+          "text": "One time when I was younger I got this rly big castle set and I opened up every bag at once and mixed everything together and it took me and my dad an actual eternity to finish it"
         }
       ]
     },
     {
-      "id": "nathan-false-awakening-state-school-sooty-jacky",
+      "id": "jimmy-ben-basketball-identification-fouls-a-lot",
       "kind": "single",
-      "category": "The dream has a second floor",
-      "title": "You're Still Asleep, Bro",
-      "prompt": "Nathan dreamed about going to state school, then dreamed he'd woken up and discussed it with Jacky. What was odd about dream-Jacky?",
+      "category": "The scouting report",
+      "title": "Oh, That Ben",
+      "prompt": "Jimmy was helping Erik remember Ben from basketball. Alongside height and blond hair, what identifying detail did he add?",
       "options": [
-        "He was giving the conversation a letter grade",
-        "His face was covered in soot, like he'd just left a coal mine",
-        "He kept turning into a different college mascot"
+        "He narrates his own highlight reel",
+        "He fouls a lot",
+        "He only shoots when someone says ‘for Noodle’"
       ],
       "answer": [
         1
       ],
-      "explanation": "The wake-up and five-minute conversation were still inside the dream. Jacky had arrived looking like he'd finished a mining shift.",
+      "explanation": "According to Jimmy, that description was enough for Erik to remember him.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2022-05-25",
+          "text": "One time I played basketball at the rec with my friend Erik and Ben was there and before Ben got to my house I asked Erik “remember our friend Ben, he’s around my height, blonde, and he fouls a lot” and Erik remembered who he was"
+        }
+      ]
+    },
+    {
+      "id": "ben-lectures-subway-surfers-tiktok-study-hack",
+      "kind": "single",
+      "category": "The attention economy",
+      "title": "Make the Lecture More Like TikTok",
+      "prompt": "In a discussion of class notes and devices, Ben offered a way to make listening to lectures feel like TikTok. What was his method?",
+      "options": [
+        "Read the notes in a robotic voice at double speed",
+        "Add a fresh set of captions every thirty seconds",
+        "Play Subway Surfers while listening"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The lecture didn't need better content. Apparently it needed a second activity taking up the screen.",
+      "receipts": [
+        {
+          "sender": "Ben",
+          "date": "2023-11-06",
+          "text": "I find playing subway surfers while listening to lectures is the best way to do it, it’s j like tiktok"
+        }
+      ]
+    },
+    {
+      "id": "charlie-mac-fingerprint-sudo-lockout",
+      "kind": "single",
+      "category": "Convenience has consequences",
+      "title": "The Password Shortcut Backfired",
+      "prompt": "Charlie tried following a video to make his Mac accept a fingerprint for administrator commands. How did the experiment end?",
+      "options": [
+        "He couldn't access those administrator commands at all",
+        "Every command opened a different browser tab",
+        "The fingerprint worked, but only upside down"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Charlie had wanted to stop typing a password. Instead he reported losing access to sudo entirely. Jacky's next suggestion was to ask Bing AI.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2023-04-03",
+          "text": "I was playing around in terminal because I couldn’t install apps from the internet and I saw this cool video to use a finger print for sudo instead of manually typing your password but somehow I messed it up and now I can’t access sudo at all"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2023-04-03",
+          "text": "Ask bing ai"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2023-04-03",
+          "text": "I’m deadass btw"
+        }
+      ]
+    },
+    {
+      "id": "nico-alabama-robert-morris-bracket-wrong-side",
+      "kind": "single",
+      "category": "Check your own bracket",
+      "title": "Wait, Who Am I Rooting For?",
+      "prompt": "Nico had been rooting for Alabama because he thought he'd picked them to win. What did checking his bracket reveal?",
+      "options": [
+        "He'd picked Alabama in the wrong tournament",
+        "He'd actually picked Robert Morris",
+        "He'd forgotten to submit any picks"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Nico had been supporting the opposite side from the one he'd written down.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2025-03-21",
+          "text": "I thought I had Alabama winning the whole time so I was rooting for them but I just found out I actually put down Robert morris"
+        }
+      ]
+    },
+    {
+      "id": "nathan-fraternity-roast-cleveland-seven-times",
+      "kind": "single",
+      "category": "The hometown reputation",
+      "title": "But Are You From Cleveland?",
+      "prompt": "Nathan said a fraternity brother was going around roasting the pledges. What did Nathan's entire roast consist of?",
+      "options": [
+        "A slideshow of every Cleveland team losing",
+        "A dramatic reading of the city's Wikipedia page",
+        "Being asked if he was from Cleveland about seven times"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Nathan's response when his turn came was ‘shout out to Ohio, get bent.’ The hometown theme survived the roast.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2024-10-04",
-          "text": "Been having some absolutely god damn wild dreams I think I had a dream about going to state school  then woke up from that dream while still dreaming and discussed state school with jacky for like 5 minutes"
+          "date": "2022-03-21",
+          "text": "during ritual one brother went around roasting all the pledges and for my part he just asked me if I was from Cleveland like 7 times"
         },
         {
           "sender": "Nathan",
-          "date": "2024-10-04",
-          "text": "Jaxky had soot all over his face"
+          "date": "2022-03-21",
+          "text": "And as a response when it was my turn to speak I said “shout out to Ohio, get bent”"
+        }
+      ]
+    },
+    {
+      "id": "ben-accounting-counting-jim-sr-friend-silence",
+      "kind": "single",
+      "category": "Professional introductions",
+      "title": "What Was Your Major Again?",
+      "prompt": "Jim Sr.'s friend couldn't hear Ben say ‘accounting’ and asked him to repeat it. What did Ben say that sent the conversation straight into silence?",
+      "options": [
+        "COUNTING",
+        "Financial wizardry",
+        "Mostly spreadsheets and vibes"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "After Ben's joke and the silence, the friend asked what his major was again. Ben called it an NPC interaction for both of them.",
+      "receipts": [
+        {
+          "sender": "Ben",
+          "date": "2023-01-15",
+          "text": "My one-on-one brief interaction with jim sr’s friend:\nMe: hey how’s it going\nFriend: good good what’s your major?\nMe: accounting *noisy at moment i say it*\nFriend: sorry what was that?\nMe: COUNTING (HAHAHSHAHAHAHSHSDYHSHSDHSKSNXJ)\nBoth of us: *silence*\nMe: yeah it’s fun…\nFriend: sorry what’s your major?\n*Interaction ends"
         },
         {
-          "sender": "Nathan",
-          "date": "2024-10-04",
-          "text": "He looked like he just got out of a coal mine"
+          "sender": "Ben",
+          "date": "2023-01-15",
+          "text": "Such an npc interaction for both parties involved 😂😂😂"
         }
       ]
     }
