@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "edition": 36,
+  "date": "2026-12-12",
+  "edition": 37,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,262 +9,312 @@
   },
   "questions": [
     {
-      "id": "ronan-ninjahamster-bionicle-camera-takeover",
+      "id": "jimmy-esports-smash-one-visit",
       "kind": "single",
-      "category": "The channel has a new host",
-      "title": "My Friend Made This",
-      "prompt": "Nathan recalled trying to film a Bionicle MOC showcase when Ronan took the camera to show him how it was done. How did Ronan introduce the model?",
+      "category": "A brief professional career",
+      "title": "Undefeated, Then Gone",
+      "prompt": "Jimmy said his dad spent two years encouraging him to try esports for the money. What happened when he finally went to an open Smash event?",
       "options": [
-        "As a confidential prototype nobody was allowed to see",
-        "As a Bionicle his friend made, on a Ninjahamster-style YouTube intro",
-        "As the first official product from Noodle Industries"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Nathan had been trying to show his own model. Suddenly he was the host's unnamed friend, and hadn't known YouTube was involved.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-10-31",
-          "text": "This dude Ronan rly took my digital camera ages and ages ago when I tried to make a MOC showcase for a bionicle and said “no dude yur doing it wrong let me show you….\nHey guys ninjahamster here with a bionicle MOC my friend made”"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-10-31",
-          "text": "I was like dang bruh I didn’t know this was getting to YouTube but word"
-        }
-      ]
-    },
-    {
-      "id": "nico-typing-test-invalid-autocorrect-dependency",
-      "kind": "single",
-      "category": "Assisted typing",
-      "title": "Test Invalid",
-      "prompt": "During the group's typing-test session, Nico tried typing the way he normally did. Why did the test declare his attempt invalid?",
-      "options": [
-        "His typing contained too many inaccuracies without the usual autocorrect rescue",
-        "He accidentally typed the whole passage into the group chat",
-        "He kept entering people's nicknames instead of the test words"
+        "He beat every esports Smash player there, then left",
+        "He signed up as a coach without entering a match",
+        "He won one match and immediately asked about his salary"
       ],
       "answer": [
         0
       ],
-      "explanation": "Nico followed up with examples like ‘jimky jakcu chatlie.’ The chat's spelling ecosystem had been doing some heavy lifting.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2025-03-03",
-          "text": "I first tried doing it how I normally type but auto correct has my shit so cooked that I had too many inaccuracies that it said test invalid 😭"
-        },
-        {
-          "sender": "Nico",
-          "date": "2025-03-03",
-          "text": "Like bruh the amount of times I type the names jimky jakcu chatlie is insane"
-        }
-      ]
-    },
-    {
-      "id": "jacky-luke-drunk-souls-country-music-boss",
-      "kind": "single",
-      "category": "Boss-fight preparation",
-      "title": "The First Boss Goes Country",
-      "prompt": "Jacky tried getting Luke into a drunk Dark Souls 3 run. What did Luke do to get into the groove of the first boss?",
-      "options": [
-        "Muted the game and listened to an audiobook",
-        "Asked everyone to announce his attacks like a sports broadcast",
-        "Started playing country music"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Jacky's proposed Souls session acquired a very different soundtrack before the first boss was done.",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2023-11-23",
-          "text": "Tried getting Luke to do a drunk souls 3 and this dude to get into the groove of the first boss started playing country music"
-        }
-      ]
-    },
-    {
-      "id": "nathan-lego-castle-all-bags-mixed",
-      "kind": "single",
-      "category": "Instructions were a suggestion",
-      "title": "One Extremely Large Bag",
-      "prompt": "While talking about a huge LEGO set, Nathan recalled making a castle build take an eternity with his dad. What had young Nathan done?",
-      "options": [
-        "Opened every bag at once and mixed all the pieces together",
-        "Tried to finish the roof before building the walls",
-        "Insisted they sort every brick by how cool it looked"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "The bags had provided an order of operations. Nathan had converted them into one giant search problem.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2022-12-26",
-          "text": "One time when I was younger I got this rly big castle set and I opened up every bag at once and mixed everything together and it took me and my dad an actual eternity to finish it"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-ben-basketball-identification-fouls-a-lot",
-      "kind": "single",
-      "category": "The scouting report",
-      "title": "Oh, That Ben",
-      "prompt": "Jimmy was helping Erik remember Ben from basketball. Alongside height and blond hair, what identifying detail did he add?",
-      "options": [
-        "He narrates his own highlight reel",
-        "He fouls a lot",
-        "He only shoots when someone says ‘for Noodle’"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "According to Jimmy, that description was enough for Erik to remember him.",
+      "explanation": "According to Jimmy, he showed up, beat everyone and left. His other scouting observation was that he was the only one wearing deodorant.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2022-05-25",
-          "text": "One time I played basketball at the rec with my friend Erik and Ben was there and before Ben got to my house I asked Erik “remember our friend Ben, he’s around my height, blonde, and he fouls a lot” and Erik remembered who he was"
-        }
-      ]
-    },
-    {
-      "id": "ben-lectures-subway-surfers-tiktok-study-hack",
-      "kind": "single",
-      "category": "The attention economy",
-      "title": "Make the Lecture More Like TikTok",
-      "prompt": "In a discussion of class notes and devices, Ben offered a way to make listening to lectures feel like TikTok. What was his method?",
-      "options": [
-        "Read the notes in a robotic voice at double speed",
-        "Add a fresh set of captions every thirty seconds",
-        "Play Subway Surfers while listening"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The lecture didn't need better content. Apparently it needed a second activity taking up the screen.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2023-11-06",
-          "text": "I find playing subway surfers while listening to lectures is the best way to do it, it’s j like tiktok"
-        }
-      ]
-    },
-    {
-      "id": "charlie-mac-fingerprint-sudo-lockout",
-      "kind": "single",
-      "category": "Convenience has consequences",
-      "title": "The Password Shortcut Backfired",
-      "prompt": "Charlie tried following a video to make his Mac accept a fingerprint for administrator commands. How did the experiment end?",
-      "options": [
-        "He couldn't access those administrator commands at all",
-        "Every command opened a different browser tab",
-        "The fingerprint worked, but only upside down"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Charlie had wanted to stop typing a password. Instead he reported losing access to sudo entirely. Jacky's next suggestion was to ask Bing AI.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2023-04-03",
-          "text": "I was playing around in terminal because I couldn’t install apps from the internet and I saw this cool video to use a finger print for sudo instead of manually typing your password but somehow I messed it up and now I can’t access sudo at all"
+          "date": "2023-07-12",
+          "text": "My dad bugged me for like 2 years of college to do esports cuz you can make money off it so I went to an open smash thing whooped every esports smash player then left"
         },
         {
-          "sender": "Jacky",
-          "date": "2023-04-03",
-          "text": "Ask bing ai"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2023-04-03",
-          "text": "I’m deadass btw"
+          "sender": "Jimmy",
+          "date": "2023-07-12",
+          "text": "I had to be the only mf in there wearing deodorant"
         }
       ]
     },
     {
-      "id": "nico-alabama-robert-morris-bracket-wrong-side",
+      "id": "ben-undercover-cops-halloween-clothes",
       "kind": "single",
-      "category": "Check your own bracket",
-      "title": "Wait, Who Am I Rooting For?",
-      "prompt": "Nico had been rooting for Alabama because he thought he'd picked them to win. What did checking his bracket reveal?",
+      "category": "Costume design",
+      "title": "How Undercover Are We Talking?",
+      "prompt": "Jimmy announced that Sean and his roommate would be undercover cops for Halloween. What problem did Ben immediately spot with the costume?",
       "options": [
-        "He'd picked Alabama in the wrong tournament",
-        "He'd actually picked Robert Morris",
-        "He'd forgotten to submit any picks"
+        "They would need two more people to play uniformed backup",
+        "Undercover cops would just be wearing normal clothes",
+        "Nobody would let them into a party with fake handcuffs"
       ],
       "answer": [
         1
       ],
-      "explanation": "Nico had been supporting the opposite side from the one he'd written down.",
+      "explanation": "Jimmy had asked the same thing. The solution was apparently to wear a costume but make badges and stuff.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2025-03-21",
-          "text": "I thought I had Alabama winning the whole time so I was rooting for them but I just found out I actually put down Robert morris"
+          "sender": "Jimmy",
+          "date": "2022-10-13",
+          "text": "This is gonna be funny as hell Sean and his roommate are dressing as undercover cops for Halloween"
+        },
+        {
+          "sender": "Ben",
+          "date": "2022-10-13",
+          "text": "If they’re undercover, wouldn’t the costume just be wearing normal clothing 😐"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-10-13",
+          "text": "No they’re gonna wear a costume but make badges and stuff"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-10-13",
+          "text": "I asked the same thing"
         }
       ]
     },
     {
-      "id": "nathan-fraternity-roast-cleveland-seven-times",
+      "id": "nathan-warriors-cat-larp-mom",
       "kind": "single",
-      "category": "The hometown reputation",
-      "title": "But Are You From Cleveland?",
-      "prompt": "Nathan said a fraternity brother was going around roasting the pledges. What did Nathan's entire roast consist of?",
+      "category": "The books got immersive",
+      "title": "Caught in Character",
+      "prompt": "Ronan called running around on all fours a universal playground experience for Warriors readers. What did Nathan admit his mom had caught him doing?",
       "options": [
-        "A slideshow of every Cleveland team losing",
-        "A dramatic reading of the city's Wikipedia page",
-        "Being asked if he was from Cleveland about seven times"
+        "Naming every neighborhood cat after a Warriors character",
+        "Holding a clan meeting with stuffed animals",
+        "LARPing Warriors at home"
       ],
       "answer": [
         2
       ],
-      "explanation": "Nathan's response when his turn came was ‘shout out to Ohio, get bent.’ The hometown theme survived the roast.",
+      "explanation": "Nathan's mom recognized the source material. Charlie, meanwhile, insisted he had never LARPed as a wild cat.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2022-03-21",
-          "text": "during ritual one brother went around roasting all the pledges and for my part he just asked me if I was from Cleveland like 7 times"
+          "sender": "Ronan",
+          "date": "2024-12-11",
+          "text": "We were talking about how pretending to be cats on the playground was a universal thing for those who read those books"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-12-11",
+          "text": "I was like did yall run around the playground on all 4s in elementary school too"
         },
         {
           "sender": "Nathan",
-          "date": "2022-03-21",
-          "text": "And as a response when it was my turn to speak I said “shout out to Ohio, get bent”"
+          "date": "2024-12-11",
+          "text": "My mom caught me doing it at home one time in and knew I was larping warriors so embarrassing lol"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2024-12-11",
+          "text": "I ain’t ever larp as a wild cat"
         }
       ]
     },
     {
-      "id": "ben-accounting-counting-jim-sr-friend-silence",
+      "id": "ronan-tp-goku-hyperbolic-chamber",
       "kind": "single",
-      "category": "Professional introductions",
-      "title": "What Was Your Major Again?",
-      "prompt": "Jim Sr.'s friend couldn't hear Ben say ‘accounting’ and asked him to repeat it. What did Ben say that sent the conversation straight into silence?",
+      "category": "Bathroom power scaling",
+      "title": "The Training Arc Continues",
+      "prompt": "After an overly ambitious toilet-paper wipe, Ronan compared himself to which kind of training session?",
       "options": [
-        "COUNTING",
-        "Financial wizardry",
-        "Mostly spreadsheets and vibes"
+        "Goku in the hyperbolic chamber, increasing his limits",
+        "Rocky punching frozen meat in a freezer",
+        "Naruto learning to walk on water"
       ],
       "answer": [
         0
       ],
-      "explanation": "After Ben's joke and the silence, the friend asked what his major was again. Ben called it an NPC interaction for both of them.",
+      "explanation": "Jimmy questioned the ‘by accident’ part. Ronan defended himself with a second important disclosure: he was a baller, not a folder.",
       "receipts": [
         {
-          "sender": "Ben",
-          "date": "2023-01-15",
-          "text": "My one-on-one brief interaction with jim sr’s friend:\nMe: hey how’s it going\nFriend: good good what’s your major?\nMe: accounting *noisy at moment i say it*\nFriend: sorry what was that?\nMe: COUNTING (HAHAHSHAHAHAHSHSDYHSHSDHSKSNXJ)\nBoth of us: *silence*\nMe: yeah it’s fun…\nFriend: sorry what’s your major?\n*Interaction ends"
+          "sender": "Ronan",
+          "date": "2024-11-22",
+          "text": "Just put TP so far up my butt by accident"
         },
         {
-          "sender": "Ben",
-          "date": "2023-01-15",
-          "text": "Such an npc interaction for both parties involved 😂😂😂"
+          "sender": "Ronan",
+          "date": "2024-11-22",
+          "text": "I’m like goku in the hyperbolic chamber increasing my limits"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2024-11-22",
+          "text": "“By accident”"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-11-22",
+          "text": "It was"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-11-22",
+          "text": "I’m a baller not a folder"
+        }
+      ]
+    },
+    {
+      "id": "jacky-gta-tutorial-three-hours",
+      "kind": "single",
+      "category": "The tutor took over",
+      "title": "Show Me the Ropes",
+      "prompt": "Jacky put GTA 5 on the TV so someone could teach him GTA Online. How did that tutorial end up going?",
+      "options": [
+        "They spent the whole session creating matching characters",
+        "Jacky got bored and made food while the other guy played for three hours",
+        "The other guy refused to begin until Jacky finished the campaign"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Jacky had arranged a lesson and ended up hosting somebody else's gaming session.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2023-11-19",
+          "text": "I put up gta 5 on my laptop and connected it to the tv one time so he could show me the ropes for gta online I ended up bored and made some food and this dude was playing for 3 hours"
+        }
+      ]
+    },
+    {
+      "id": "ronan-ufc-ten-fifteen-years-algebra",
+      "kind": "single",
+      "category": "One small prerequisite",
+      "title": "Give Him a Minute",
+      "prompt": "Ronan thought he could beat some lower-level UFC fighters after studying their fights. What condition in his claim made Nathan compare it to knowing Algebra 2 if someone taught it to him?",
+      "options": [
+        "He would need to choose the opponent's entrance music",
+        "He would need Jimmy to call out the game plan from ringside",
+        "He would need ten to fifteen years of training and conditioning"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Ronan had included a fairly substantial preparation period. Jacky distilled the argument to ‘If I wuz good then I be good.’",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2025-03-27",
+          "text": "I think if i had 10-15 years of training and the conditioning for it could beat some of the lower level guys in the ufc right now just off watching them fight"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-03-27",
+          "text": "Bro said if I had 10-15 years of training"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-03-27",
+          "text": "I’d know algebra 2 if it was taught to me ass statement"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-03-27",
+          "text": "If I wuz good then I be good"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-dad-one-piece-whatever-this-is",
+      "kind": "single",
+      "category": "Parental reviews",
+      "title": "Enjoy Your… Whatever This Is",
+      "prompt": "Jimmy recalled his dad walking in while he and a friend watched a One Piece movie. What was his dad's contribution to the watch party?",
+      "options": [
+        "Looking confused, saying ‘enjoy your… whatever this is,’ and leaving",
+        "Sitting down and asking when the next episode started",
+        "Asking them to restart because he'd missed the opening"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Other dads were getting anime reviews in; Jimmy's dad declined even to identify the genre before exiting.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2022-04-21",
+          "text": "My dad came down while me and le quock were watching a one piece movie and he just looked confused and left after saying “enjoy your… whatever this is”"
+        }
+      ]
+    },
+    {
+      "id": "nico-aura-reaction-question-penalty",
+      "kind": "single",
+      "category": "The reaction economy",
+      "title": "Please Do Not Question It",
+      "prompt": "Nico assigned aura values to the chat's reactions, including a growth formula for extra hearts. Which reaction carried his biggest fixed penalty?",
+      "options": [
+        "A dislike, worth minus 40 aura",
+        "A question reaction, worth minus 1,000 aura",
+        "A mocking laugh, worth minus 100 aura"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "A question mark could wipe out five emphasizes. Nico had published an entire reaction economy just as Zach was discovering he could react with any emoji.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2024-07-01",
+          "text": "Love reaction: +25 aura/heart with a growth of (1/10)x^2 per extra heart\n\nLike reaction: 0, very neutral. Usually used to confirming something\n\nDislike reaction: -40 aura/ dislike \n\nHaha reaction: goes both way. If you are being made fun of -100/laugh. If people are laughing cuz it’s funny then it’s +70/laugh\n\nEmphasize reaction: +200 aura/emphasize\n\nQuestion reaction: -1000 aura"
+        },
+        {
+          "sender": "Zach",
+          "date": "2024-07-01",
+          "text": "Can react with any emoji lol"
+        }
+      ]
+    },
+    {
+      "id": "charlie-party-invitation-zero-convincing",
+      "kind": "single",
+      "category": "Your host is right there",
+      "title": "The Appeal Was Brief",
+      "prompt": "Jimmy recalled Sean arriving at a party Charlie had invited him to, then being stopped at the door. Sean pointed out that Charlie was right there. How did Charlie handle the appeal?",
+      "options": [
+        "Told Sean to go around back and try a different entrance",
+        "Started introducing Sean to everyone at the door",
+        "Immediately said sorry, they said Sean couldn't come in"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The invitation came from Charlie. The defense of that invitation did not.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2025-03-23",
+          "text": "and Sean’s like “bro Charlie’s right there” and with 0 convincing Charlie was like sorry bro they said you couldn’t come in"
+        }
+      ]
+    },
+    {
+      "id": "nathan-jimmy-mobile-game-crown-afk-power",
+      "kind": "single",
+      "category": "A contested championship",
+      "title": "Show Us Your Power Level",
+      "prompt": "Nathan challenged Jimmy's mobile-game supremacy with DragonVale, a Clash Royale tournament and his Transformers ranking. How did Jacky answer that résumé?",
+      "options": [
+        "Asked whether Nathan had 600 million power in AFK Arena",
+        "Asked to see Jimmy and Nathan settle it in Fruit Ninja",
+        "Suggested the title should go to whoever had the oldest phone"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Nathan brought three separate credentials. Jacky introduced a fourth game and a very specific power requirement.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2024-07-12",
+          "text": "Everyone says Jimmy is the best at mobile games but does himmy have 672 dragonvale Dragons? Did Jimmy win the cedar point clash royale tournament? No he didn’t even get a single win I got 5. Is he top 16% ranked globally in transformers tactical arena? Nuh uh!"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2024-07-12",
+          "text": "Do you have 600 million power in afk arena tho"
         }
       ]
     }
