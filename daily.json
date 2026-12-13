@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "edition": 37,
+  "date": "2026-12-13",
+  "edition": 38,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,312 +9,322 @@
   },
   "questions": [
     {
-      "id": "jimmy-esports-smash-one-visit",
+      "id": "nathan-homelessness-backpacking-urban-tools",
       "kind": "single",
-      "category": "A brief professional career",
-      "title": "Undefeated, Then Gone",
-      "prompt": "Jimmy said his dad spent two years encouraging him to try esports for the money. What happened when he finally went to an open Smash event?",
+      "category": "An exciting new outdoor activity",
+      "title": "We May Already Have This",
+      "prompt": "Nathan pitched trying two days of ‘camping homelessness’ with minimal money and a backpack full of mankind's best tools. What did Jimmy point out he'd basically described?",
       "options": [
-        "He beat every esports Smash player there, then left",
-        "He signed up as a coach without entering a match",
-        "He won one match and immediately asked about his salary"
+        "A European backpacking trip",
+        "An unpaid internship",
+        "A festival where nobody bought camping tickets"
       ],
       "answer": [
         0
       ],
-      "explanation": "According to Jimmy, he showed up, beat everyone and left. His other scouting observation was that he was the only one wearing deodorant.",
+      "explanation": "Nathan agreed it sounded exactly like backpacking, just adjusted for urban living. His working title had been ‘the sleep on the ground for two days challenge.’",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2023-07-12",
-          "text": "My dad bugged me for like 2 years of college to do esports cuz you can make money off it so I went to an open smash thing whooped every esports smash player then left"
+          "sender": "Nathan",
+          "date": "2023-11-16",
+          "text": "Y’all ever just wanted to try out being homeless for like 2 days, like not even regular homelessness where u addicted to drugs and have no money, more just like camping homelessness where u have all the most op tools mankind has ever invented in yur backpack and minimal money"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-11-16",
+          "text": "Did I just describe something else or?"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-11-16",
+          "text": "The sleep on the ground for two days challenge"
         },
         {
           "sender": "Jimmy",
-          "date": "2023-07-12",
-          "text": "I had to be the only mf in there wearing deodorant"
+          "date": "2023-11-16",
+          "text": "Sounds like backpacking in Europe lowkey"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-11-16",
+          "text": "Yeah it sounds exactly like backpacking but more adjusted for urban living"
         }
       ]
     },
     {
-      "id": "ben-undercover-cops-halloween-clothes",
+      "id": "jimmy-lebron-family-chat-dad-veto",
       "kind": "single",
-      "category": "Costume design",
-      "title": "How Undercover Are We Talking?",
-      "prompt": "Jimmy announced that Sean and his roommate would be undercover cops for Halloween. What problem did Ben immediately spot with the costume?",
+      "category": "Household leadership",
+      "title": "The King Has Been Removed",
+      "prompt": "Jimmy made a LeBron picture the family group-chat photo. How did his dad respond?",
       "options": [
-        "They would need two more people to play uniformed backup",
-        "Undercover cops would just be wearing normal clothes",
-        "Nobody would let them into a party with fake handcuffs"
+        "Changed his own contact name to Coach",
+        "Changed the picture and announced LeBron wasn't in charge of the house",
+        "Asked Jimmy to use a Cavaliers picture instead"
       ],
       "answer": [
         1
       ],
-      "explanation": "Jimmy had asked the same thing. The solution was apparently to wear a costume but make badges and stuff.",
+      "explanation": "His dad added a second jab: ‘he’s barely ever in his own.’ Jimmy's response was outrage at the disrespect to Lebonbon.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2022-10-13",
-          "text": "This is gonna be funny as hell Sean and his roommate are dressing as undercover cops for Halloween"
+          "date": "2024-04-04",
+          "text": "I made the lebron pic the family group chat pic and my dad changed it and goes “lebron is not in charge of this house, he’s barely ever in his own”"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2024-04-04",
+          "text": "How dare he disrespect Lebonbon"
+        }
+      ]
+    },
+    {
+      "id": "jacky-wordle-copy-erase-before-green",
+      "kind": "single",
+      "category": "One guess, technically",
+      "title": "Delete the Struggle",
+      "prompt": "While everyone else was posting Wordle attempts, Jacky admitted he didn't even know the word. How had he been producing his results?",
+      "options": [
+        "Asking everyone for their first guess, then using the most popular one",
+        "Playing yesterday's puzzle again until he got it immediately",
+        "Copying Jimmy's result and deleting every row before the all-green one"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Nathan was spending eight minutes on a fourth guess. Jacky had found a much faster editing workflow.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2024-03-20",
+          "text": "I don’t even know what the wordle is"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2024-03-20",
+          "text": "The past few days I just copy paste jimmy’s wordle and erase the lines before the all green"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-03-20",
+          "text": "I sat on that fourth guess forever cuz I knew I had it"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-03-20",
+          "text": "By forever I mean about 8 mins"
+        }
+      ]
+    },
+    {
+      "id": "ronan-pencil-bag-golf-ball-zyns",
+      "kind": "single",
+      "category": "Back-to-school supplies",
+      "title": "Ready for Anything Else",
+      "prompt": "Ronan reached into his bag looking for a pencil. What did his inventory actually contain?",
+      "options": [
+        "A golf ball, ChapStick and Zyns",
+        "A bottle opener, two forks and a Pokémon card",
+        "A charger, dice and one loose LEGO minifigure"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "He didn't even know why he had the golf ball. His best explanation was ‘Prob found it.’",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2024-04-01",
+          "text": "Just looked for a pencil in my bag and all i have is a golf ball chap stik and zyns 😂"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-04-01",
+          "text": "Idek why i got a golf ball in my shit"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-04-01",
+          "text": "Prob found it"
+        }
+      ]
+    },
+    {
+      "id": "charlie-bar-app-understaffing-not-our-problem",
+      "kind": "single",
+      "category": "Customer success",
+      "title": "Outside the Scope",
+      "prompt": "Charlie's class pitched an app showing bar wait times and specials. Someone asked whether showing a long line could hurt an understaffed bar. How did he defend the product?",
+      "options": [
+        "Promised the app's team would cover shifts at busy bars",
+        "Told them their problem wasn't his team's problem",
+        "Proposed hiding every wait time above twenty minutes"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Nico wished he could have witnessed the pitch. Jacky wanted to know whether Charlie had recorded it.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2023-11-14",
+          "text": "We’re presenting this fictitious app that has wait lines and specials for bars and someone asked what if the bar is understaffed and long wait lines deter people from going I responded ur problem isn’t our problem"
+        },
+        {
+          "sender": "Nico",
+          "date": "2023-11-14",
+          "text": "I really wish I could witness that in person"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2023-11-14",
+          "text": "Charlie did u record it"
+        }
+      ]
+    },
+    {
+      "id": "ben-jim-sr-cooler-secret-cong",
+      "kind": "single",
+      "category": "A different host",
+      "title": "Is Your Dad Home?",
+      "prompt": "The group floated hanging out at Jimmy's without Jimmy. How did Ben propose making the visit happen?",
+      "options": [
+        "Book Jim Sr. as the mystery guest at a fake family reunion",
+        "Ask Jimmy to deliver a cooler and leave it at the door",
+        "Show up with a cooler of IPAs and ask to hang with Jim Sr., without telling Jimmy"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Charlie immediately nominated it as an April Fools plan. The cooler was for a cong whose usual point of contact would be kept out of the loop.",
+      "receipts": [
+        {
+          "sender": "Jonathan",
+          "date": "2022-07-13",
+          "text": "Go to Jimmy’s without him to hang with Jim sr"
         },
         {
           "sender": "Ben",
-          "date": "2022-10-13",
-          "text": "If they’re undercover, wouldn’t the costume just be wearing normal clothing 😐"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2022-10-13",
-          "text": "No they’re gonna wear a costume but make badges and stuff"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2022-10-13",
-          "text": "I asked the same thing"
-        }
-      ]
-    },
-    {
-      "id": "nathan-warriors-cat-larp-mom",
-      "kind": "single",
-      "category": "The books got immersive",
-      "title": "Caught in Character",
-      "prompt": "Ronan called running around on all fours a universal playground experience for Warriors readers. What did Nathan admit his mom had caught him doing?",
-      "options": [
-        "Naming every neighborhood cat after a Warriors character",
-        "Holding a clan meeting with stuffed animals",
-        "LARPing Warriors at home"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Nathan's mom recognized the source material. Charlie, meanwhile, insisted he had never LARPed as a wild cat.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2024-12-11",
-          "text": "We were talking about how pretending to be cats on the playground was a universal thing for those who read those books"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-12-11",
-          "text": "I was like did yall run around the playground on all 4s in elementary school too"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-12-11",
-          "text": "My mom caught me doing it at home one time in and knew I was larping warriors so embarrassing lol"
+          "date": "2022-07-13",
+          "text": "What if everyone went to jimmy’s with a cooler of ipas and asked to hang with jim sr without telling jimmy"
         },
         {
           "sender": "Charlie",
-          "date": "2024-12-11",
-          "text": "I ain’t ever larp as a wild cat"
+          "date": "2022-07-13",
+          "text": "If we’re in town with him during April fools we gotta try"
         }
       ]
     },
     {
-      "id": "ronan-tp-goku-hyperbolic-chamber",
+      "id": "nico-intern-food-email-four-hundred-recipients",
       "kind": "single",
-      "category": "Bathroom power scaling",
-      "title": "The Training Arc Continues",
-      "prompt": "After an overly ambitious toilet-paper wipe, Ronan compared himself to which kind of training session?",
+      "category": "Please select your lunch",
+      "title": "Reply All, Feed All",
+      "prompt": "Nico's fellow interns convinced him there was one more step to getting the free food at work. What was he seconds away from doing?",
       "options": [
-        "Goku in the hyperbolic chamber, increasing his limits",
-        "Rocky punching frozen meat in a freezer",
-        "Naruto learning to walk on water"
+        "Sending his food preference to an email thread with about 400 people",
+        "Calling the caterer and reading out everyone's order",
+        "Signing up to collect lunch from every floor himself"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jimmy questioned the ‘by accident’ part. Ronan defended himself with a second important disclosure: he was a baller, not a folder.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2024-11-22",
-          "text": "Just put TP so far up my butt by accident"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-11-22",
-          "text": "I’m like goku in the hyperbolic chamber increasing my limits"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-11-22",
-          "text": "“By accident”"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-11-22",
-          "text": "It was"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-11-22",
-          "text": "I’m a baller not a folder"
-        }
-      ]
-    },
-    {
-      "id": "jacky-gta-tutorial-three-hours",
-      "kind": "single",
-      "category": "The tutor took over",
-      "title": "Show Me the Ropes",
-      "prompt": "Jacky put GTA 5 on the TV so someone could teach him GTA Online. How did that tutorial end up going?",
-      "options": [
-        "They spent the whole session creating matching characters",
-        "Jacky got bored and made food while the other guy played for three hours",
-        "The other guy refused to begin until Jacky finished the campaign"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Jacky had arranged a lesson and ended up hosting somebody else's gaming session.",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2023-11-19",
-          "text": "I put up gta 5 on my laptop and connected it to the tv one time so he could show me the ropes for gta online I ended up bored and made some food and this dude was playing for 3 hours"
-        }
-      ]
-    },
-    {
-      "id": "ronan-ufc-ten-fifteen-years-algebra",
-      "kind": "single",
-      "category": "One small prerequisite",
-      "title": "Give Him a Minute",
-      "prompt": "Ronan thought he could beat some lower-level UFC fighters after studying their fights. What condition in his claim made Nathan compare it to knowing Algebra 2 if someone taught it to him?",
-      "options": [
-        "He would need to choose the opponent's entrance music",
-        "He would need Jimmy to call out the game plan from ringside",
-        "He would need ten to fifteen years of training and conditioning"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Ronan had included a fairly substantial preparation period. Jacky distilled the argument to ‘If I wuz good then I be good.’",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2025-03-27",
-          "text": "I think if i had 10-15 years of training and the conditioning for it could beat some of the lower level guys in the ufc right now just off watching them fight"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2025-03-27",
-          "text": "Bro said if I had 10-15 years of training"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2025-03-27",
-          "text": "I’d know algebra 2 if it was taught to me ass statement"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-03-27",
-          "text": "If I wuz good then I be good"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-dad-one-piece-whatever-this-is",
-      "kind": "single",
-      "category": "Parental reviews",
-      "title": "Enjoy Your… Whatever This Is",
-      "prompt": "Jimmy recalled his dad walking in while he and a friend watched a One Piece movie. What was his dad's contribution to the watch party?",
-      "options": [
-        "Looking confused, saying ‘enjoy your… whatever this is,’ and leaving",
-        "Sitting down and asking when the next episode started",
-        "Asking them to restart because he'd missed the opening"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Other dads were getting anime reviews in; Jimmy's dad declined even to identify the genre before exiting.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2022-04-21",
-          "text": "My dad came down while me and le quock were watching a one piece movie and he just looked confused and left after saying “enjoy your… whatever this is”"
-        }
-      ]
-    },
-    {
-      "id": "nico-aura-reaction-question-penalty",
-      "kind": "single",
-      "category": "The reaction economy",
-      "title": "Please Do Not Question It",
-      "prompt": "Nico assigned aura values to the chat's reactions, including a growth formula for extra hearts. Which reaction carried his biggest fixed penalty?",
-      "options": [
-        "A dislike, worth minus 40 aura",
-        "A question reaction, worth minus 1,000 aura",
-        "A mocking laugh, worth minus 100 aura"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "A question mark could wipe out five emphasizes. Nico had published an entire reaction economy just as Zach was discovering he could react with any emoji.",
+      "explanation": "The other interns had told him he needed to reply with what he wanted. He caught the prank before the whole mailing list got his order.",
       "receipts": [
         {
           "sender": "Nico",
-          "date": "2024-07-01",
-          "text": "Love reaction: +25 aura/heart with a growth of (1/10)x^2 per extra heart\n\nLike reaction: 0, very neutral. Usually used to confirming something\n\nDislike reaction: -40 aura/ dislike \n\nHaha reaction: goes both way. If you are being made fun of -100/laugh. If people are laughing cuz it’s funny then it’s +70/laugh\n\nEmphasize reaction: +200 aura/emphasize\n\nQuestion reaction: -1000 aura"
+          "date": "2022-08-03",
+          "text": "So we are having free food today for work and all the interns gaslit me into thinking I had to reply to an email about what food I wanted and I was .2 secodns away to replying to an email with like 400 people"
         },
         {
-          "sender": "Zach",
-          "date": "2024-07-01",
-          "text": "Can react with any emoji lol"
+          "sender": "Charlie",
+          "date": "2022-08-03",
+          "text": "Omg that’s hilarious"
         }
       ]
     },
     {
-      "id": "charlie-party-invitation-zero-convincing",
+      "id": "zach-car-warranty-scam-car-question",
       "kind": "single",
-      "category": "Your host is right there",
-      "title": "The Appeal Was Brief",
-      "prompt": "Jimmy recalled Sean arriving at a party Charlie had invited him to, then being stopped at the door. Sean pointed out that Charlie was right there. How did Charlie handle the appeal?",
+      "category": "One qualifying question",
+      "title": "Tell Me About My Car",
+      "prompt": "Zach recalled recognizing a fake car-warranty call immediately. What question made the caller hang up?",
       "options": [
-        "Told Sean to go around back and try a different entrance",
-        "Started introducing Sean to everyone at the door",
-        "Immediately said sorry, they said Sean couldn't come in"
+        "Whether the warranty covered a bicycle",
+        "What kind of car he drove",
+        "Whether they could explain the check-engine light over the phone"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The warranty experts apparently couldn't identify the thing they were warranting. Nathan remembered Zach telling the story before.",
+      "receipts": [
+        {
+          "sender": "Zach",
+          "date": "2025-02-06",
+          "text": "Told this story before but I got a scam call once about my car warranty and I knew right away it was fake and I asked them what kind of car I drive and they hung up lol"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-02-06",
+          "text": "That’s op I remember u saying that"
+        }
+      ]
+    },
+    {
+      "id": "dimitri-cleveland-documentary-vhs-marketplace",
+      "kind": "single",
+      "category": "Physical media for the lore",
+      "title": "The Archive Was on Tape",
+      "prompt": "Dimitri urged everyone to watch the ‘deep Cleveland lore’ documentary he'd uploaded. How had he obtained the copy for the group?",
+      "options": [
+        "Recorded a late-night local TV broadcast on his phone",
+        "Asked a library to play it over a video call",
+        "Bought a VHS on Facebook Marketplace and converted it"
       ],
       "answer": [
         2
       ],
-      "explanation": "The invitation came from Charlie. The defense of that invitation did not.",
+      "explanation": "D's lore-sharing pipeline included locating an actual tape and converting it before telling everyone to watch.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2025-03-23",
-          "text": "and Sean’s like “bro Charlie’s right there” and with 0 convincing Charlie was like sorry bro they said you couldn’t come in"
+          "sender": "Dimitri",
+          "date": "2022-11-14",
+          "text": "Fax and y’all also gotta watch the documentary I uploaded deep cleveland lore I bought the VHS tape off fb market place it and converted it"
         }
       ]
     },
     {
-      "id": "nathan-jimmy-mobile-game-crown-afk-power",
+      "id": "jacky-laat-baseball-nathan-sneeze-plot-armor",
       "kind": "single",
-      "category": "A contested championship",
-      "title": "Show Us Your Power Level",
-      "prompt": "Nathan challenged Jimmy's mobile-game supremacy with DragonVale, a Clash Royale tournament and his Transformers ranking. How did Jacky answer that résumé?",
+      "category": "Transport safety review",
+      "title": "Please Don't Sneeze Near It",
+      "prompt": "Jacky contrasted durable LAAT transports in games with their fragility on screen. What did he say could accidentally make one explode?",
       "options": [
-        "Asked whether Nathan had 600 million power in AFK Arena",
-        "Asked to see Jimmy and Nathan settle it in Fruit Ninja",
-        "Suggested the title should go to whoever had the oldest phone"
+        "A baseball hitting it",
+        "A passenger opening the door during takeoff",
+        "A clone dropping his helmet in the aisle"
       ],
       "answer": [
         0
       ],
-      "explanation": "Nathan brought three separate credentials. Jacky introduced a fourth game and a very specific power requirement.",
+      "explanation": "Nathan lowered the threshold further: sneeze on one too hard and there go twenty soldiers and two pilots. The chat's proposed countermeasure was plot armor.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2024-07-12",
-          "text": "Everyone says Jimmy is the best at mobile games but does himmy have 672 dragonvale Dragons? Did Jimmy win the cedar point clash royale tournament? No he didn’t even get a single win I got 5. Is he top 16% ranked globally in transformers tactical arena? Nuh uh!"
+          "sender": "Jacky",
+          "date": "2023-01-04",
+          "text": "It’s very funny every game out there besides the og battlefront 1 has LAAT to very very durable since they’re usually the teams big transport ship but in the shows and movies you could throw a baseball at one by accident and it’ll blow up"
         },
         {
-          "sender": "Jacky",
-          "date": "2024-07-12",
-          "text": "Do you have 600 million power in afk arena tho"
+          "sender": "Nathan",
+          "date": "2023-01-04",
+          "text": "You could fucking sneeze on one too hard and there goes 20 soldiers and 2 pilots"
+        },
+        {
+          "sender": "Jonathan",
+          "date": "2023-01-04",
+          "text": "Plot armor is so hax"
         }
       ]
     }
