@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "edition": 38,
+  "date": "2026-12-14",
+  "edition": 39,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,322 +9,287 @@
   },
   "questions": [
     {
-      "id": "nathan-homelessness-backpacking-urban-tools",
+      "id": "nathan-minecraft-skeleton-stolen-gear-five-kills",
       "kind": "single",
-      "category": "An exciting new outdoor activity",
-      "title": "We May Already Have This",
-      "prompt": "Nathan pitched trying two days of ‘camping homelessness’ with minimal money and a backpack full of mankind's best tools. What did Jimmy point out he'd basically described?",
+      "category": "Your equipment has a new owner",
+      "title": "The Skeleton Got an Upgrade",
+      "prompt": "Nathan described repeatedly dying in Xbox Minecraft. How did one skeleton turn Nathan's losses into an even worse problem?",
       "options": [
-        "A European backpacking trip",
-        "An unpaid internship",
-        "A festival where nobody bought camping tickets"
+        "It put on his armor, picked up his sword and killed him five times",
+        "It blocked his house entrance with a pile of his own tools",
+        "It led every other skeleton to the chest where he kept spare gear"
       ],
       "answer": [
         0
       ],
-      "explanation": "Nathan agreed it sounded exactly like backpacking, just adjusted for urban living. His working title had been ‘the sleep on the ground for two days challenge.’",
+      "explanation": "Nathan wasn't even trying to fight it. He thought it eventually walked away or respawned, with his equipment situation considerably worse.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2023-11-16",
-          "text": "Y’all ever just wanted to try out being homeless for like 2 days, like not even regular homelessness where u addicted to drugs and have no money, more just like camping homelessness where u have all the most op tools mankind has ever invented in yur backpack and minimal money"
+          "date": "2024-09-02",
+          "text": "No I just mean I lost a lot of building materials and tools and armor I just kept dying over and over again"
         },
         {
           "sender": "Nathan",
-          "date": "2023-11-16",
-          "text": "Did I just describe something else or?"
+          "date": "2024-09-02",
+          "text": "The enemies r easier to kill on Xbox but between less op controls and an absurd amount of mob spawns every 5 seconds Xbox Minecraft is kinda harder lmao"
         },
         {
           "sender": "Nathan",
-          "date": "2023-11-16",
-          "text": "The sleep on the ground for two days challenge"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2023-11-16",
-          "text": "Sounds like backpacking in Europe lowkey"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2023-11-16",
-          "text": "Yeah it sounds exactly like backpacking but more adjusted for urban living"
+          "date": "2024-09-02",
+          "text": "Damn skeleton put on my entire suit of armor, pick up my sword, killed me 5 times while I wasn’t even trying to kill him, and then he either walked away of respawned"
         }
       ]
     },
     {
-      "id": "jimmy-lebron-family-chat-dad-veto",
+      "id": "jimmy-old-guy-bench-add-twenty-five",
       "kind": "single",
-      "category": "Household leadership",
-      "title": "The King Has Been Removed",
-      "prompt": "Jimmy made a LeBron picture the family group-chat photo. How did his dad respond?",
+      "category": "Grown-man strength",
+      "title": "Put It On, Actually",
+      "prompt": "Jimmy recalled an older man benching 195 at the rec who asked for help with a 25-pound plate. Jimmy offered to take it off. What did the man actually want?",
       "options": [
-        "Changed his own contact name to Coach",
-        "Changed the picture and announced LeBron wasn't in charge of the house",
-        "Asked Jimmy to use a Cavaliers picture instead"
+        "The plate moved underneath the bench so his feet could reach it",
+        "Another 25 put on each side",
+        "Jimmy to use the plate for his own warm-up"
       ],
       "answer": [
         1
       ],
-      "explanation": "His dad added a second jab: ‘he’s barely ever in his own.’ Jimmy's response was outrage at the disrespect to Lebonbon.",
+      "explanation": "The man Jimmy estimated was about seventy was asking to go heavier. Jimmy had interpreted the request in the opposite direction.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2024-04-04",
-          "text": "I made the lebron pic the family group chat pic and my dad changed it and goes “lebron is not in charge of this house, he’s barely ever in his own”"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-04-04",
-          "text": "How dare he disrespect Lebonbon"
+          "date": "2023-06-26",
+          "text": "One time I was at the Miami rec and this dude who had to be 70 was benching 195 and he asked if I could take a 25 and I was like sure want me to take it off and he said no could you put another on each side"
         }
       ]
     },
     {
-      "id": "jacky-wordle-copy-erase-before-green",
+      "id": "nico-zach-fake-party-no-phones-bathroom",
       "kind": "single",
-      "category": "One guess, technically",
-      "title": "Delete the Struggle",
-      "prompt": "While everyone else was posting Wordle attempts, Jacky admitted he didn't even know the word. How had he been producing his results?",
+      "category": "The childhood exclusion investigation",
+      "title": "Then How Are You Texting?",
+      "prompt": "Nico recalled trying to disprove Zach's fake sixth-grade party story. Zach said the parents wouldn't let kids use their phones, so he couldn't send a photo. How did he explain still being able to text Nico?",
       "options": [
-        "Asking everyone for their first guess, then using the most popular one",
-        "Playing yesterday's puzzle again until he got it immediately",
-        "Copying Jimmy's result and deleting every row before the all-green one"
+        "He was borrowing the host's computer",
+        "His phone was hidden inside a cereal box",
+        "He was in the bathroom"
       ],
       "answer": [
         2
       ],
-      "explanation": "Nathan was spending eight minutes on a fourth guess. Jacky had found a much faster editing workflow.",
+      "explanation": "Nico said he knew the story was fake and still got determined to prove it. Zach's explanation had a bathroom exception to the phone ban.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2024-03-20",
-          "text": "I don’t even know what the wordle is"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2024-03-20",
-          "text": "The past few days I just copy paste jimmy’s wordle and erase the lines before the all green"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-03-20",
-          "text": "I sat on that fourth guess forever cuz I knew I had it"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-03-20",
-          "text": "By forever I mean about 8 mins"
-        }
-      ]
-    },
-    {
-      "id": "ronan-pencil-bag-golf-ball-zyns",
-      "kind": "single",
-      "category": "Back-to-school supplies",
-      "title": "Ready for Anything Else",
-      "prompt": "Ronan reached into his bag looking for a pencil. What did his inventory actually contain?",
-      "options": [
-        "A golf ball, ChapStick and Zyns",
-        "A bottle opener, two forks and a Pokémon card",
-        "A charger, dice and one loose LEGO minifigure"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "He didn't even know why he had the golf ball. His best explanation was ‘Prob found it.’",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2024-04-01",
-          "text": "Just looked for a pencil in my bag and all i have is a golf ball chap stik and zyns 😂"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-04-01",
-          "text": "Idek why i got a golf ball in my shit"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-04-01",
-          "text": "Prob found it"
-        }
-      ]
-    },
-    {
-      "id": "charlie-bar-app-understaffing-not-our-problem",
-      "kind": "single",
-      "category": "Customer success",
-      "title": "Outside the Scope",
-      "prompt": "Charlie's class pitched an app showing bar wait times and specials. Someone asked whether showing a long line could hurt an understaffed bar. How did he defend the product?",
-      "options": [
-        "Promised the app's team would cover shifts at busy bars",
-        "Told them their problem wasn't his team's problem",
-        "Proposed hiding every wait time above twenty minutes"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Nico wished he could have witnessed the pitch. Jacky wanted to know whether Charlie had recorded it.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2023-11-14",
-          "text": "We’re presenting this fictitious app that has wait lines and specials for bars and someone asked what if the bar is understaffed and long wait lines deter people from going I responded ur problem isn’t our problem"
+          "sender": "Nico",
+          "date": "2025-02-25",
+          "text": "I knew it was fake but instead of jsut being like yeah whatever I got so mad and was doing every possible thing to prove that he was lying"
         },
         {
           "sender": "Nico",
-          "date": "2023-11-14",
-          "text": "I really wish I could witness that in person"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2023-11-14",
-          "text": "Charlie did u record it"
+          "date": "2025-02-25",
+          "text": "I have a clear memory of me asking you to take a picture for proof but you said the parents there didn’t allow any of the kids to go on their phone so I asked how are you texting and u said you were in the bathroom"
         }
       ]
     },
     {
-      "id": "ben-jim-sr-cooler-secret-cong",
+      "id": "nico-dad-fairmount-drink-bike-repeat",
       "kind": "single",
-      "category": "A different host",
-      "title": "Is Your Dad Home?",
-      "prompt": "The group floated hanging out at Jimmy's without Jimmy. How did Ben propose making the visit happen?",
+      "category": "The tour keeps returning to one stop",
+      "title": "But If You Want a Drink…",
+      "prompt": "Nico narrated his dad passing The Fairmount during a tour, repeatedly floating the idea of stopping for a drink. What had his dad initially said he needed to do instead?",
       "options": [
-        "Book Jim Sr. as the mystery guest at a fake family reunion",
-        "Ask Jimmy to deliver a cooler and leave it at the door",
-        "Show up with a cooler of IPAs and ask to hang with Jim Sr., without telling Jimmy"
+        "Ride the bike that day",
+        "Get home before a delivery arrived",
+        "Meet someone at a different restaurant"
       ],
       "answer": [
-        2
+        0
       ],
-      "explanation": "Charlie immediately nominated it as an April Fools plan. The cooler was for a cong whose usual point of contact would be kept out of the loop.",
+      "explanation": "The bike plan survived about as long as it took to say ‘But if you guys want a drink we should go.’ More drink suggestions followed.",
       "receipts": [
         {
-          "sender": "Jonathan",
-          "date": "2022-07-13",
-          "text": "Go to Jimmy’s without him to hang with Jim sr"
+          "sender": "Nico",
+          "date": "2024-03-11",
+          "text": "“We should pass by and grab a drink. No I shouldn’t I need to ride the bike today”\n“But if you guys want a drink we should go”\n“We should get a drink sometime here”\n“Do you guys want a drink?”"
+        },
+        {
+          "sender": "Nico",
+          "date": "2024-03-11",
+          "text": "Bro really wants to go to the Fairmont"
+        }
+      ]
+    },
+    {
+      "id": "ben-china-city-takeout-jacky-delivery-plan",
+      "kind": "single",
+      "category": "Delivery with an ulterior motive",
+      "title": "We'll Take Delivery",
+      "prompt": "Ben praised China City over Pearl, then proposed that the group start ordering its takeout. What extra benefit did he have in mind?",
+      "options": [
+        "They could ask for the group chat's own item on the menu",
+        "They could make Jacky drive all the way out to deliver it",
+        "They could collect the orders and hold a blind taste test"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Ben's restaurant recommendation became a plan to summon Jacky through the takeout order.",
+      "receipts": [
+        {
+          "sender": "Ben",
+          "date": "2022-12-27",
+          "text": "Good memories w pearl but that place was such a fucking ripoff lmao"
         },
         {
           "sender": "Ben",
-          "date": "2022-07-13",
-          "text": "What if everyone went to jimmy’s with a cooler of ipas and asked to hang with jim sr without telling jimmy"
+          "date": "2022-12-27",
+          "text": "China city W always 💯"
         },
         {
-          "sender": "Charlie",
-          "date": "2022-07-13",
-          "text": "If we’re in town with him during April fools we gotta try"
+          "sender": "Ben",
+          "date": "2022-12-27",
+          "text": "We should start ordering china city takeout and making jacky drive all the way"
         }
       ]
     },
     {
-      "id": "nico-intern-food-email-four-hundred-recipients",
+      "id": "jacky-brother-skyrim-lasers-ufo",
       "kind": "single",
-      "category": "Please select your lunch",
-      "title": "Reply All, Feed All",
-      "prompt": "Nico's fellow interns convinced him there was one more step to getting the free food at work. What was he seconds away from doing?",
+      "category": "The apprentice has moved on",
+      "title": "That's Not One of My Strats",
+      "prompt": "Jacky's little brother had once been amazed by the Skyrim tricks Jacky taught him. What did Jacky find his brother doing when he came home from school later?",
       "options": [
-        "Sending his food preference to an email thread with about 400 people",
-        "Calling the caterer and reading out everyone's order",
-        "Signing up to collect lunch from every floor himself"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "The other interns had told him he needed to reply with what he wanted. He caught the prank before the whole mailing list got his order.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2022-08-03",
-          "text": "So we are having free food today for work and all the interns gaslit me into thinking I had to reply to an email about what food I wanted and I was .2 secodns away to replying to an email with like 400 people"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2022-08-03",
-          "text": "Omg that’s hilarious"
-        }
-      ]
-    },
-    {
-      "id": "zach-car-warranty-scam-car-question",
-      "kind": "single",
-      "category": "One qualifying question",
-      "title": "Tell Me About My Car",
-      "prompt": "Zach recalled recognizing a fake car-warranty call immediately. What question made the caller hang up?",
-      "options": [
-        "Whether the warranty covered a bicycle",
-        "What kind of car he drove",
-        "Whether they could explain the check-engine light over the phone"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The warranty experts apparently couldn't identify the thing they were warranting. Nathan remembered Zach telling the story before.",
-      "receipts": [
-        {
-          "sender": "Zach",
-          "date": "2025-02-06",
-          "text": "Told this story before but I got a scam call once about my car warranty and I knew right away it was fake and I asked them what kind of car I drive and they hung up lol"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2025-02-06",
-          "text": "That’s op I remember u saying that"
-        }
-      ]
-    },
-    {
-      "id": "dimitri-cleveland-documentary-vhs-marketplace",
-      "kind": "single",
-      "category": "Physical media for the lore",
-      "title": "The Archive Was on Tape",
-      "prompt": "Dimitri urged everyone to watch the ‘deep Cleveland lore’ documentary he'd uploaded. How had he obtained the copy for the group?",
-      "options": [
-        "Recorded a late-night local TV broadcast on his phone",
-        "Asked a library to play it over a video call",
-        "Bought a VHS on Facebook Marketplace and converted it"
+        "Running a shop that sold every stolen item back to its owner",
+        "Playing the whole game without leaving the first town",
+        "Shooting laser beams from his ass and abducting women in a UFO"
       ],
       "answer": [
         2
       ],
-      "explanation": "D's lore-sharing pipeline included locating an actual tape and converting it before telling everyone to watch.",
+      "explanation": "Jacky said his brother was now way ahead of him. The cool strategies had acquired a somewhat different scope.",
       "receipts": [
         {
-          "sender": "Dimitri",
-          "date": "2022-11-14",
-          "text": "Fax and y’all also gotta watch the documentary I uploaded deep cleveland lore I bought the VHS tape off fb market place it and converted it"
+          "sender": "Jacky",
+          "date": "2022-04-18",
+          "text": "My little brother is way ahead of me now it’s funny cuz when I introduced him to Skyrim he was mind blown over the cool strats I knew and then I came back home from school and he’s shooting laser beams from his ass and abducting women in a ufo"
         }
       ]
     },
     {
-      "id": "jacky-laat-baseball-nathan-sneeze-plot-armor",
+      "id": "charlie-vr-alternate-mugger-victim-experiment",
       "kind": "single",
-      "category": "Transport safety review",
-      "title": "Please Don't Sneeze Near It",
-      "prompt": "Jacky contrasted durable LAAT transports in games with their fragility on screen. What did he say could accidentally make one explode?",
+      "category": "Peer-reviewed street tactics",
+      "title": "Everyone Gets a Turn",
+      "prompt": "In a debate about mugging tactics, Charlie proposed an experiment if everyone had a VR headset. What would the group do?",
       "options": [
-        "A baseball hitting it",
-        "A passenger opening the door during takeoff",
-        "A clone dropping his helmet in the aisle"
+        "Take turns mugging and being mugged to test which strategies worked",
+        "Build one enormous city and see who could hide in it longest",
+        "Watch action scenes together and vote on the most realistic escape"
       ],
       "answer": [
         0
       ],
-      "explanation": "Nathan lowered the threshold further: sneeze on one too hard and there go twenty soldiers and two pilots. The chat's proposed countermeasure was plot armor.",
+      "explanation": "Charlie's solution was to give everyone both roles in the experiment. The chat then wandered into ‘charge gun run knife.’",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2023-01-04",
-          "text": "It’s very funny every game out there besides the og battlefront 1 has LAAT to very very durable since they’re usually the teams big transport ship but in the shows and movies you could throw a baseball at one by accident and it’ll blow up"
+          "sender": "Charlie",
+          "date": "2023-05-22",
+          "text": "If everyone had a vr headset, I’d recommend we all take turns mugging and being mugged and see which strategy works"
         },
+        {
+          "sender": "Ben",
+          "date": "2023-05-22",
+          "text": "Charge gun run knife"
+        }
+      ]
+    },
+    {
+      "id": "ronan-anagrams-jimmy-excuse-not-nathan",
+      "kind": "single",
+      "category": "Protect the explanation",
+      "title": "I Like This Opponent",
+      "prompt": "Nathan offered to play Ronan in Anagrams while Ronan was complaining about Jimmy's strategy. Why did Ronan want to keep playing Jimmy instead?",
+      "options": [
+        "He had already promised to finish a best-of-ten match",
+        "He wanted to keep complaining; a fair loss would leave him without a justification",
+        "He was trying to teach Jimmy all the shortest words first"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Ronan said he was having fun. The complaints were part of the arrangement, and a different opponent threatened the setup.",
+      "receipts": [
         {
           "sender": "Nathan",
-          "date": "2023-01-04",
-          "text": "You could fucking sneeze on one too hard and there goes 20 soldiers and 2 pilots"
+          "date": "2025-02-15",
+          "text": "I will beat yur ass in anagrams"
         },
         {
-          "sender": "Jonathan",
-          "date": "2023-01-04",
-          "text": "Plot armor is so hax"
+          "sender": "Ronan",
+          "date": "2025-02-15",
+          "text": "I’m not playing you in anagrams i want to keep playing against jimmy and complaining about his strategy"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-02-15",
+          "text": "I’m having fun"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-02-15",
+          "text": "Cause if i lose fair and square than how am i supposed to justify my loss"
+        }
+      ]
+    },
+    {
+      "id": "nathan-bathroom-smoke-spit-target-swap",
+      "kind": "single",
+      "category": "Two actions, two destinations",
+      "title": "The Targets Were Reversed",
+      "prompt": "Nathan reported mixing up two actions while smoking in his bathroom. What went where?",
+      "options": [
+        "He knocked his drink into the sink and ash into his drink",
+        "He blew smoke into the window screen and spat onto the floor",
+        "He blew smoke into the toilet and spat into the window screen"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "He had intended exactly the reverse. Both actions happened; the destinations needed work.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-04-06",
+          "text": "Ew bruh I’m smoking in my bathroom and I accidentally blew smoke into the toilet and spit into my window screen instead of Vice versa"
+        }
+      ]
+    },
+    {
+      "id": "ronan-five-year-parents-glass-misunderstanding",
+      "kind": "single",
+      "category": "A long-running diplomatic incident",
+      "title": "Five Years Over One Glass",
+      "prompt": "Ronan said he'd spent about five years thinking Jonathan's parents despised him. What incident had he built that belief around?",
+      "options": [
+        "Breaking a random drinking glass at their house",
+        "Calling the family dog by the wrong name all evening",
+        "Turning up for a cong on the wrong weekend"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "His follow-up assessment was much shorter than the five-year theory: ‘Probably didn’t gaf.’",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2025-02-25",
+          "text": "I thought jonathans parents despised me for like 5 years because i broke some random drinking glass when i went to their house"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-02-25",
+          "text": "Probably didn’t gaf"
         }
       ]
     }
