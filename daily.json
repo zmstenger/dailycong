@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "edition": 39,
+  "date": "2026-12-15",
+  "edition": 40,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,287 +9,287 @@
   },
   "questions": [
     {
-      "id": "nathan-minecraft-skeleton-stolen-gear-five-kills",
+      "id": "zach-siri-resuming-lore-playlist",
       "kind": "single",
-      "category": "Your equipment has a new owner",
-      "title": "The Skeleton Got an Upgrade",
-      "prompt": "Nathan described repeatedly dying in Xbox Minecraft. How did one skeleton turn Nathan's losses into an even worse problem?",
+      "category": "The narration is automatic",
+      "title": "Lore Has Resumed",
+      "prompt": "Zach stopped for gas and got an unexpectedly Noodle-sounding announcement from Siri when he started driving again. Why did it say ‘resuming lore’?",
       "options": [
-        "It put on his armor, picked up his sword and killed him five times",
-        "It blocked his house entrance with a pile of his own tools",
-        "It led every other skeleton to the chest where he kept spare gear"
+        "His music playlist was named ‘lore’",
+        "He had renamed his car's Bluetooth connection ‘lore’",
+        "He had asked Siri to read the group chat aloud"
       ],
       "answer": [
         0
       ],
-      "explanation": "Nathan wasn't even trying to fight it. He thought it eventually walked away or respawned, with his equipment situation considerably worse.",
+      "explanation": "The playlist name did all the work. Siri had become the narrator of the lore session.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2024-09-02",
-          "text": "No I just mean I lost a lot of building materials and tools and armor I just kept dying over and over again"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-09-02",
-          "text": "The enemies r easier to kill on Xbox but between less op controls and an absurd amount of mob spawns every 5 seconds Xbox Minecraft is kinda harder lmao"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-09-02",
-          "text": "Damn skeleton put on my entire suit of armor, pick up my sword, killed me 5 times while I wasn’t even trying to kill him, and then he either walked away of respawned"
+          "sender": "Zach",
+          "date": "2024-05-12",
+          "text": "I’m dead one of my playlists name is “lore” and I just stopped for gas and when I started driving again Siri announces “resuming lore” and it was so op"
         }
       ]
     },
     {
-      "id": "jimmy-old-guy-bench-add-twenty-five",
+      "id": "nathan-catan-no-smoking-sign-scoreboard",
       "kind": "single",
-      "category": "Grown-man strength",
-      "title": "Put It On, Actually",
-      "prompt": "Jimmy recalled an older man benching 195 at the rec who asked for help with a 25-pound plate. Jimmy offered to take it off. What did the man actually want?",
+      "category": "The official record",
+      "title": "Please Use the Back",
+      "prompt": "Nathan described the roommates' running Catan record after 25 tracked games. Where were they keeping the win totals?",
       "options": [
-        "The plate moved underneath the bench so his feet could reach it",
-        "Another 25 put on each side",
-        "Jimmy to use the plate for his own warm-up"
+        "On the side of the cereal box they used as a trophy",
+        "On the back of a No Smoking sign",
+        "In a spreadsheet titled ‘Household Expenses’"
       ],
       "answer": [
         1
       ],
-      "explanation": "The man Jimmy estimated was about seventy was asking to go heavier. Jimmy had interpreted the request in the opposite direction.",
+      "explanation": "The sign had acquired a second job as the all-time Catan record. Nathan was consulting it to assess how rare a threepeat really was.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2025-03-27",
+          "text": "The three of us specifically have played 25 games of catan where we kept track of wins on the back on a no smoking sign max has, and I swear a threepeat has happened maybe once"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-03-27",
+          "text": "So this is craz op to hit it right out the get go as soon as we start playing for the first time in months"
+        }
+      ]
+    },
+    {
+      "id": "charlie-switch-controllers-extremely-optional",
+      "kind": "single",
+      "category": "No pressure whatsoever",
+      "title": "Entirely Your Decision, However…",
+      "prompt": "Dimitri asked whether he should bring Switch controllers. How did Charlie manage the request?",
+      "options": [
+        "Sent him a formal checklist of exactly which controllers to bring",
+        "Said no because the group would vote on games after he arrived",
+        "Said it was his choice, said he should, and repeatedly said he didn't have to"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "D called the reply polite. Nico then supplied a much clearer answer: yes, and bring the Switch too.",
+      "receipts": [
+        {
+          "sender": "Dimitri",
+          "date": "2022-06-11",
+          "text": "Sorry conging with Marc Should I bring switch controllers?"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-06-11",
+          "text": "I didn’t bring my switch"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2022-06-11",
+          "text": "You can if you but it’s up to you but you totally don’t have to I think you should but the decision is yours however i would but still your choice"
+        },
+        {
+          "sender": "Nico",
+          "date": "2022-06-11",
+          "text": "Yes and can you bring ur switch as well"
+        },
+        {
+          "sender": "Dimitri",
+          "date": "2022-06-11",
+          "text": "How polite Charlie"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-improv-volunteer-nearly-asleep",
+      "kind": "single",
+      "category": "Audience participation",
+      "title": "A Very Low-Energy Guest",
+      "prompt": "To console Nathan after a rough stand-up attempt, Jimmy recalled volunteering to join an improv stage. How did his own contribution go?",
+      "options": [
+        "He almost fell asleep in front of the audience",
+        "He kept asking the performers when they would start the actual show",
+        "He spent the whole routine introducing himself to each performer"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Jimmy said he was more drunk than he'd realized and had kind of ruined the routine. His attempt at consolation came with its own cautionary performance.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2023-06-26",
-          "text": "One time I was at the Miami rec and this dude who had to be 70 was benching 195 and he asked if I could take a 25 and I was like sure want me to take it off and he said no could you put another on each side"
-        }
-      ]
-    },
-    {
-      "id": "nico-zach-fake-party-no-phones-bathroom",
-      "kind": "single",
-      "category": "The childhood exclusion investigation",
-      "title": "Then How Are You Texting?",
-      "prompt": "Nico recalled trying to disprove Zach's fake sixth-grade party story. Zach said the parents wouldn't let kids use their phones, so he couldn't send a photo. How did he explain still being able to text Nico?",
-      "options": [
-        "He was borrowing the host's computer",
-        "His phone was hidden inside a cereal box",
-        "He was in the bathroom"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Nico said he knew the story was fake and still got determined to prove it. Zach's explanation had a bathroom exception to the phone ban.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2025-02-25",
-          "text": "I knew it was fake but instead of jsut being like yeah whatever I got so mad and was doing every possible thing to prove that he was lying"
+          "date": "2022-11-07",
+          "text": "If it makes you feel better one time I volunteered to go up on the improv stage"
         },
         {
-          "sender": "Nico",
-          "date": "2025-02-25",
-          "text": "I have a clear memory of me asking you to take a picture for proof but you said the parents there didn’t allow any of the kids to go on their phone so I asked how are you texting and u said you were in the bathroom"
+          "sender": "Jimmy",
+          "date": "2022-11-07",
+          "text": "I was more drunk than I thought and almost fell asleep in front of the audience I kinda ruined their whole routine"
         }
       ]
     },
     {
-      "id": "nico-dad-fairmount-drink-bike-repeat",
+      "id": "zach-gym-yeah-bitch-guy-between-sets",
       "kind": "single",
-      "category": "The tour keeps returning to one stop",
-      "title": "But If You Want a Drink…",
-      "prompt": "Nico narrated his dad passing The Fairmount during a tour, repeatedly floating the idea of stopping for a drink. What had his dad initially said he needed to do instead?",
+      "category": "The gym has a sound cue",
+      "title": "Quiet Until the Bar Moves",
+      "prompt": "Zach and his friend Sam had a nickname for a usually quiet guy in a black hoodie at the gym. What happened when the guy started benching?",
       "options": [
-        "Ride the bike that day",
-        "Get home before a delivery arrived",
-        "Meet someone at a different restaurant"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "The bike plan survived about as long as it took to say ‘But if you guys want a drink we should go.’ More drink suggestions followed.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2024-03-11",
-          "text": "“We should pass by and grab a drink. No I shouldn’t I need to ride the bike today”\n“But if you guys want a drink we should go”\n“We should get a drink sometime here”\n“Do you guys want a drink?”"
-        },
-        {
-          "sender": "Nico",
-          "date": "2024-03-11",
-          "text": "Bro really wants to go to the Fairmont"
-        }
-      ]
-    },
-    {
-      "id": "ben-china-city-takeout-jacky-delivery-plan",
-      "kind": "single",
-      "category": "Delivery with an ulterior motive",
-      "title": "We'll Take Delivery",
-      "prompt": "Ben praised China City over Pearl, then proposed that the group start ordering its takeout. What extra benefit did he have in mind?",
-      "options": [
-        "They could ask for the group chat's own item on the menu",
-        "They could make Jacky drive all the way out to deliver it",
-        "They could collect the orders and hold a blind taste test"
+        "He counted every rep in a different cartoon voice",
+        "He started yelling ‘YEAH BITCH’ at the bar",
+        "He announced the weight like a boxing ring introduction"
       ],
       "answer": [
         1
       ],
-      "explanation": "Ben's restaurant recommendation became a plan to summon Jacky through the takeout order.",
+      "explanation": "Zach said the guy and his companion could be completely silent until he started lifting. ‘Yeah bitch guy’ became the identifying label.",
       "receipts": [
         {
-          "sender": "Ben",
-          "date": "2022-12-27",
-          "text": "Good memories w pearl but that place was such a fucking ripoff lmao"
+          "sender": "Zach",
+          "date": "2024-01-29",
+          "text": "there this dude I see all the time in back hoodie and one time saw him benching like 2 plates which is hax but he kept yelling YEAH BITCH in the most gym bro voice ever as he was tryna get the bar up and I burst out laughing and now sam and I j refer to him as yeah bitch guy"
         },
         {
-          "sender": "Ben",
-          "date": "2022-12-27",
-          "text": "China city W always 💯"
-        },
-        {
-          "sender": "Ben",
-          "date": "2022-12-27",
-          "text": "We should start ordering china city takeout and making jacky drive all the way"
+          "sender": "Zach",
+          "date": "2024-01-29",
+          "text": "him and whoever he’s with will be completely silent til he starts lifting lol"
         }
       ]
     },
     {
-      "id": "jacky-brother-skyrim-lasers-ufo",
+      "id": "jacky-gc-conflict-energy-without-phone",
       "kind": "single",
-      "category": "The apprentice has moved on",
-      "title": "That's Not One of My Strats",
-      "prompt": "Jacky's little brother had once been amazed by the Skyrim tricks Jacky taught him. What did Jacky find his brother doing when he came home from school later?",
+      "category": "A renewable source of motivation",
+      "title": "Keep the Feeling, Lose the Scrolling",
+      "prompt": "During a long chat argument, Jacky said one part of group-chat conflict could make him unstoppable every day. What did he want to keep, and what did he want to lose?",
       "options": [
-        "Running a shop that sold every stolen item back to its owner",
-        "Playing the whole game without leaving the first town",
-        "Shooting laser beams from his ass and abducting women in a UFO"
+        "Keep writing long replies, lose the ability for anyone to react",
+        "Keep choosing debate topics, lose the requirement to read anyone else's messages",
+        "Keep the feeling of the conflict, lose being glued to his phone"
       ],
       "answer": [
         2
       ],
-      "explanation": "Jacky said his brother was now way ahead of him. The cool strategies had acquired a somewhat different scope.",
+      "explanation": "The argument apparently produced useful energy. Extracting it without the screen time was the missing feature.",
       "receipts": [
         {
           "sender": "Jacky",
-          "date": "2022-04-18",
-          "text": "My little brother is way ahead of me now it’s funny cuz when I introduced him to Skyrim he was mind blown over the cool strats I knew and then I came back home from school and he’s shooting laser beams from his ass and abducting women in a ufo"
+          "date": "2025-03-08",
+          "text": "I wish I could have the feeling of gc conflict everyday except the being glued to phone part I would be unstoppable"
         }
       ]
     },
     {
-      "id": "charlie-vr-alternate-mugger-victim-experiment",
+      "id": "ronan-chat-gauntlet-airport-pokemon",
       "kind": "single",
-      "category": "Peer-reviewed street tactics",
-      "title": "Everyone Gets a Turn",
-      "prompt": "In a debate about mugging tactics, Charlie proposed an experiment if everyone had a VR headset. What would the group do?",
+      "category": "Multitasking under fire",
+      "title": "Meanwhile, at the Airport",
+      "prompt": "In the same argument where the chat said Ronan was running a gauntlet, what did he announce he was doing at the airport?",
       "options": [
-        "Take turns mugging and being mugged to test which strategies worked",
-        "Build one enormous city and see who could hide in it longest",
-        "Watch action scenes together and vote on the most realistic escape"
+        "Catching lots of Pokémon",
+        "Writing a list of everyone who owed him an apology",
+        "Trying to get the airport Wi-Fi to load a debate stream"
       ],
       "answer": [
         0
       ],
-      "explanation": "Charlie's solution was to give everyone both roles in the experiment. The chat then wandered into ‘charge gun run knife.’",
+      "explanation": "The group was discussing the argument from every angle. Ronan also had Pokémon to catch.",
       "receipts": [
         {
-          "sender": "Charlie",
-          "date": "2023-05-22",
-          "text": "If everyone had a vr headset, I’d recommend we all take turns mugging and being mugged and see which strategy works"
+          "sender": "Ronan",
+          "date": "2025-03-08",
+          "text": "I’m in the airport"
         },
         {
-          "sender": "Ben",
-          "date": "2023-05-22",
-          "text": "Charge gun run knife"
+          "sender": "Jacky",
+          "date": "2025-03-08",
+          "text": "Ronan running da gauntlet rn"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-03-08",
+          "text": "I’m catching so many pokemon at the airport"
         }
       ]
     },
     {
-      "id": "ronan-anagrams-jimmy-excuse-not-nathan",
+      "id": "ben-bathroom-trash-three-bags-compaction",
       "kind": "single",
-      "category": "Protect the explanation",
-      "title": "I Like This Opponent",
-      "prompt": "Nathan offered to play Ronan in Anagrams while Ronan was complaining about Jimmy's strategy. Why did Ronan want to keep playing Jimmy instead?",
+      "category": "A failed cleaning strike",
+      "title": "The Can Had More in It",
+      "prompt": "Ben stopped taking out the shared bathroom trash to see what would happen. When he finally gave up weeks later, why did one can require three garbage bags to empty?",
       "options": [
-        "He had already promised to finish a best-of-ten match",
-        "He wanted to keep complaining; a fair loss would leave him without a justification",
-        "He was trying to teach Jimmy all the shortest words first"
+        "Someone had put two smaller trash cans inside it",
+        "Everyone had kept crushing the contents farther down",
+        "The can had split open and scattered trash across three rooms"
       ],
       "answer": [
         1
       ],
-      "explanation": "Ronan said he was having fun. The complaints were part of the arrangement, and a different opponent threatened the setup.",
+      "explanation": "The trash hadn't been leaving. It had been getting compacted. Ben's attempt to stop doing the chore ended with a larger version of the chore.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2025-02-15",
-          "text": "I will beat yur ass in anagrams"
+          "sender": "Ben",
+          "date": "2022-04-17",
+          "text": "I was the only one taking out bathroom trash for two months so i just stopped a couple weeks ago and i finally gave up and took it out today and it literally took 3 garbage bags to empty the can cuz they j kept crushing everything downwards"
         },
         {
-          "sender": "Ronan",
-          "date": "2025-02-15",
-          "text": "I’m not playing you in anagrams i want to keep playing against jimmy and complaining about his strategy"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-02-15",
-          "text": "I’m having fun"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-02-15",
-          "text": "Cause if i lose fair and square than how am i supposed to justify my loss"
+          "sender": "Ben",
+          "date": "2022-04-17",
+          "text": "They being my neighbors"
         }
       ]
     },
     {
-      "id": "nathan-bathroom-smoke-spit-target-swap",
+      "id": "nathan-movie-memory-erasure-billion-company",
       "kind": "single",
-      "category": "Two actions, two destinations",
-      "title": "The Targets Were Reversed",
-      "prompt": "Nathan reported mixing up two actions while smoking in his bathroom. What went where?",
+      "category": "An entirely new first viewing",
+      "title": "Your First Watch, Again",
+      "prompt": "Nathan pitched a company he thought could make a billion dollars from movie fans. What would it do?",
       "options": [
-        "He knocked his drink into the sink and ash into his drink",
-        "He blew smoke into the window screen and spat onto the floor",
-        "He blew smoke into the toilet and spat into the window screen"
+        "Build a streaming service that only showed unfinished director's cuts",
+        "Send actors to recreate the movie in your living room",
+        "Erase your memory of a movie so you could watch it for the first time again"
       ],
       "answer": [
         2
       ],
-      "explanation": "He had intended exactly the reverse. Both actions happened; the destinations needed work.",
+      "explanation": "The product was another first viewing. Nathan's pitch skipped straight from wanting that feeling back to a billion-dollar company.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2022-04-06",
-          "text": "Ew bruh I’m smoking in my bathroom and I accidentally blew smoke into the toilet and spit into my window screen instead of Vice versa"
+          "date": "2022-07-11",
+          "text": "Gonna make a billion dollars creating a company that erases yur memories of a movie so u can watch it for the first time again"
         }
       ]
     },
     {
-      "id": "ronan-five-year-parents-glass-misunderstanding",
+      "id": "jimmy-two-noodle-houses-gibby-roommate",
       "kind": "single",
-      "category": "A long-running diplomatic incident",
-      "title": "Five Years Over One Glass",
-      "prompt": "Ronan said he'd spent about five years thinking Jonathan's parents despised him. What incident had he built that belief around?",
+      "category": "An unexpected housemate",
+      "title": "One More Name on the Lease",
+      "prompt": "Jimmy dreamed that Noodle was split between two houses next door to each other. Who else inexplicably lived in the house with Jimmy, Nico, Jonathan and Jacky?",
       "options": [
-        "Breaking a random drinking glass at their house",
-        "Calling the family dog by the wrong name all evening",
-        "Turning up for a cong on the wrong weekend"
+        "Gibby from iCarly",
+        "Michael Scott from The Office",
+        "Shaggy from Scooby-Doo"
       ],
       "answer": [
         0
       ],
-      "explanation": "His follow-up assessment was much shorter than the five-year theory: ‘Probably didn’t gaf.’",
+      "explanation": "The two-house arrangement already had the whole group sorted. Jimmy's dream still found room for Gibby.",
       "receipts": [
         {
-          "sender": "Ronan",
-          "date": "2025-02-25",
-          "text": "I thought jonathans parents despised me for like 5 years because i broke some random drinking glass when i went to their house"
+          "sender": "Jimmy",
+          "date": "2024-06-15",
+          "text": "In my dream for some reason me Nico Jonathan and Jacky had one house"
         },
         {
-          "sender": "Ronan",
-          "date": "2025-02-25",
-          "text": "Probably didn’t gaf"
+          "sender": "Jimmy",
+          "date": "2024-06-15",
+          "text": "And for some reason Gibby from Icarly lived in the first house too"
         }
       ]
     }
