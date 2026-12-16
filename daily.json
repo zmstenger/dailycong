@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "edition": 40,
+  "date": "2026-12-16",
+  "edition": 41,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,287 +9,302 @@
   },
   "questions": [
     {
-      "id": "zach-siri-resuming-lore-playlist",
+      "id": "nathan-skyrim-fireball-corpse-three-hundred-metres",
       "kind": "single",
-      "category": "The narration is automatic",
-      "title": "Lore Has Resumed",
-      "prompt": "Zach stopped for gas and got an unexpectedly Noodle-sounding announcement from Siri when he started driving again. Why did it say ‘resuming lore’?",
+      "category": "The quest item has relocated",
+      "title": "Check Farther East",
+      "prompt": "Nathan thought he'd broken a Skyrim quest because the corpse holding the staff he needed had vanished. Where had it actually gone?",
       "options": [
-        "His music playlist was named ‘lore’",
-        "He had renamed his car's Bluetooth connection ‘lore’",
-        "He had asked Siri to read the group chat aloud"
+        "About 300 metres east, after his fireball sent it flying",
+        "Back to the dungeon entrance with all the other defeated enemies",
+        "Into his inventory, listed as a miscellaneous item"
       ],
       "answer": [
         0
       ],
-      "explanation": "The playlist name did all the work. Siri had become the narrator of the lore session.",
+      "explanation": "The enemy hadn't simply disappeared. Nathan's own attack had moved the search area a considerable distance.",
       "receipts": [
         {
-          "sender": "Zach",
-          "date": "2024-05-12",
-          "text": "I’m dead one of my playlists name is “lore” and I just stopped for gas and when I started driving again Siri announces “resuming lore” and it was so op"
+          "sender": "Nathan",
+          "date": "2022-04-19",
+          "text": "I thought I broke skyrim because the corpse of the enemy with a staff I need for quest dissapears but turns out he just flew like 300m East of where I killed him cuz I shot him with fireball stans"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2022-04-19",
+          "text": "Staff"
         }
       ]
     },
     {
-      "id": "nathan-catan-no-smoking-sign-scoreboard",
+      "id": "nathan-harry-potter-troll-bedtime-points",
       "kind": "single",
-      "category": "The official record",
-      "title": "Please Use the Back",
-      "prompt": "Nathan described the roommates' running Catan record after 25 tracked games. Where were they keeping the win totals?",
+      "category": "School priorities",
+      "title": "The Bedtime Rule Is Serious",
+      "prompt": "During a Harry Potter marathon discussion, what imbalance in the house-points system did Nathan complain about?",
       "options": [
-        "On the side of the cereal box they used as a trophy",
-        "On the back of a No Smoking sign",
-        "In a spreadsheet titled ‘Household Expenses’"
+        "Winning at Quidditch counted less than turning up for breakfast",
+        "Defeating a cave troll earned far less than being out of bed could lose",
+        "Getting a question wrong cost more than destroying a classroom"
       ],
       "answer": [
         1
       ],
-      "explanation": "The sign had acquired a second job as the all-time Catan record. Nathan was consulting it to assess how rare a threepeat really was.",
+      "explanation": "His version of the exchange rate was five points for defeating a troll, minus150 for being up during ‘sleepy time.’",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2025-03-27",
-          "text": "The three of us specifically have played 25 games of catan where we kept track of wins on the back on a no smoking sign max has, and I swear a threepeat has happened maybe once"
+          "date": "2024-11-27",
+          "text": "HP marathon op"
         },
         {
           "sender": "Nathan",
-          "date": "2025-03-27",
-          "text": "So this is craz op to hit it right out the get go as soon as we start playing for the first time in months"
+          "date": "2024-11-27",
+          "text": "Defeat a fucking cave troll? Nice +5 points, out of bed during sleepy time? Wtaf bruh -150 points"
         }
       ]
     },
     {
-      "id": "charlie-switch-controllers-extremely-optional",
+      "id": "nico-lego-burglary-finish-build",
       "kind": "single",
-      "category": "No pressure whatsoever",
-      "title": "Entirely Your Decision, However…",
-      "prompt": "Dimitri asked whether he should bring Switch controllers. How did Charlie manage the request?",
+      "category": "An unwelcome helping hand",
+      "title": "The Burglar Will Finish It",
+      "prompt": "While Nathan was talking about a long LEGO build, Nico announced a plan to break into his house. What was he threatening to do there?",
       "options": [
-        "Sent him a formal checklist of exactly which controllers to bring",
-        "Said no because the group would vote on games after he arrived",
-        "Said it was his choice, said he should, and repeatedly said he didn't have to"
+        "Replace every minifigure with a LEGO skeleton",
+        "Hide the last bag of pieces inside another set's box",
+        "Finish building the set himself"
       ],
       "answer": [
         2
       ],
-      "explanation": "D called the reply polite. Nico then supplied a much clearer answer: yes, and bring the Switch too.",
+      "explanation": "Nathan's answer was ‘No.’ Nico's reply was ‘Yes.’ Taking over the build was the entire threat.",
       "receipts": [
         {
-          "sender": "Dimitri",
-          "date": "2022-06-11",
-          "text": "Sorry conging with Marc Should I bring switch controllers?"
+          "sender": "Nico",
+          "date": "2022-12-28",
+          "text": "I’m gonna break into your house and finish building your Lego set"
         },
         {
-          "sender": "Jimmy",
-          "date": "2022-06-11",
-          "text": "I didn’t bring my switch"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2022-06-11",
-          "text": "You can if you but it’s up to you but you totally don’t have to I think you should but the decision is yours however i would but still your choice"
+          "sender": "Nathan",
+          "date": "2022-12-28",
+          "text": "No"
         },
         {
           "sender": "Nico",
-          "date": "2022-06-11",
-          "text": "Yes and can you bring ur switch as well"
-        },
+          "date": "2022-12-28",
+          "text": "Yes"
+        }
+      ]
+    },
+    {
+      "id": "ben-tax-service-ten-years-prison",
+      "kind": "single",
+      "category": "Terms and conditions apply",
+      "title": "I'll Handle Your Taxes",
+      "prompt": "Ben offered to do the group's taxes. What outcome did his sales pitch promise?",
+      "options": [
+        "They get ten years in prison; he gets all their money",
+        "They get paid in LEGO; he keeps every instruction booklet",
+        "They get a refund only if he wins the next Catan game"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Ben's offer was impressively direct about who would benefit from the arrangement.",
+      "receipts": [
+        {
+          "sender": "Ben",
+          "date": "2023-08-09",
+          "text": "I’ll do yalls taxes u just get 10 years in prison and i got all your money"
+        }
+      ]
+    },
+    {
+      "id": "dimitri-jimmy-group-project-npc-definition",
+      "kind": "single",
+      "category": "Please define NPC",
+      "title": "An NPC Would Have Finished It",
+      "prompt": "Dimitri suggested Nico call an unhelpful group-project partner an NPC. Why did Jimmy object to that diagnosis?",
+      "options": [
+        "The partner had already sent too many messages to qualify",
+        "An NPC would do their part with zero communication",
+        "An NPC would offer three different ways to finish the project"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "D's proposed confrontation was to ask why the partner was an NPC. Jimmy's NPC would at least have delivered the work.",
+      "receipts": [
         {
           "sender": "Dimitri",
-          "date": "2022-06-11",
-          "text": "How polite Charlie"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-improv-volunteer-nearly-asleep",
-      "kind": "single",
-      "category": "Audience participation",
-      "title": "A Very Low-Energy Guest",
-      "prompt": "To console Nathan after a rough stand-up attempt, Jimmy recalled volunteering to join an improv stage. How did his own contribution go?",
-      "options": [
-        "He almost fell asleep in front of the audience",
-        "He kept asking the performers when they would start the actual show",
-        "He spent the whole routine introducing himself to each performer"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Jimmy said he was more drunk than he'd realized and had kind of ruined the routine. His attempt at consolation came with its own cautionary performance.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2022-11-07",
-          "text": "If it makes you feel better one time I volunteered to go up on the improv stage"
+          "date": "2023-03-09",
+          "text": "U should call him an NPC for not doing a group project and ask him why he’s an NPC"
         },
         {
           "sender": "Jimmy",
-          "date": "2022-11-07",
-          "text": "I was more drunk than I thought and almost fell asleep in front of the audience I kinda ruined their whole routine"
+          "date": "2023-03-09",
+          "text": "Nah an NPC would just do their part with 0 communication"
         }
       ]
     },
     {
-      "id": "zach-gym-yeah-bitch-guy-between-sets",
+      "id": "charlie-twitter-monetize-nathan-being-mad",
       "kind": "single",
-      "category": "The gym has a sound cue",
-      "title": "Quiet Until the Bar Moves",
-      "prompt": "Zach and his friend Sam had a nickname for a usually quiet guy in a black hoodie at the gym. What happened when the guy started benching?",
+      "category": "Engagement has value",
+      "title": "This Argument Could Be Paying",
+      "prompt": "Nathan objected to Charlie treating animated movie material as AI-generated. What silver lining did Charlie say he'd have if the argument were on Twitter?",
       "options": [
-        "He counted every rep in a different cartoon voice",
-        "He started yelling ‘YEAH BITCH’ at the bar",
-        "He announced the weight like a boxing ring introduction"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Zach said the guy and his companion could be completely silent until he started lifting. ‘Yeah bitch guy’ became the identifying label.",
-      "receipts": [
-        {
-          "sender": "Zach",
-          "date": "2024-01-29",
-          "text": "there this dude I see all the time in back hoodie and one time saw him benching like 2 plates which is hax but he kept yelling YEAH BITCH in the most gym bro voice ever as he was tryna get the bar up and I burst out laughing and now sam and I j refer to him as yeah bitch guy"
-        },
-        {
-          "sender": "Zach",
-          "date": "2024-01-29",
-          "text": "him and whoever he’s with will be completely silent til he starts lifting lol"
-        }
-      ]
-    },
-    {
-      "id": "jacky-gc-conflict-energy-without-phone",
-      "kind": "single",
-      "category": "A renewable source of motivation",
-      "title": "Keep the Feeling, Lose the Scrolling",
-      "prompt": "During a long chat argument, Jacky said one part of group-chat conflict could make him unstoppable every day. What did he want to keep, and what did he want to lose?",
-      "options": [
-        "Keep writing long replies, lose the ability for anyone to react",
-        "Keep choosing debate topics, lose the requirement to read anyone else's messages",
-        "Keep the feeling of the conflict, lose being glued to his phone"
+        "He could make a poll and let everyone else settle it",
+        "He could mute the entire topic for a month",
+        "He could get money for Nathan being mad at him"
       ],
       "answer": [
         2
       ],
-      "explanation": "The argument apparently produced useful energy. Extracting it without the screen time was the missing feature.",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2025-03-08",
-          "text": "I wish I could have the feeling of gc conflict everyday except the being glued to phone part I would be unstoppable"
-        }
-      ]
-    },
-    {
-      "id": "ronan-chat-gauntlet-airport-pokemon",
-      "kind": "single",
-      "category": "Multitasking under fire",
-      "title": "Meanwhile, at the Airport",
-      "prompt": "In the same argument where the chat said Ronan was running a gauntlet, what did he announce he was doing at the airport?",
-      "options": [
-        "Catching lots of Pokémon",
-        "Writing a list of everyone who owed him an apology",
-        "Trying to get the airport Wi-Fi to load a debate stream"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "The group was discussing the argument from every angle. Ronan also had Pokémon to catch.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2025-03-08",
-          "text": "I’m in the airport"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-03-08",
-          "text": "Ronan running da gauntlet rn"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-03-08",
-          "text": "I’m catching so many pokemon at the airport"
-        }
-      ]
-    },
-    {
-      "id": "ben-bathroom-trash-three-bags-compaction",
-      "kind": "single",
-      "category": "A failed cleaning strike",
-      "title": "The Can Had More in It",
-      "prompt": "Ben stopped taking out the shared bathroom trash to see what would happen. When he finally gave up weeks later, why did one can require three garbage bags to empty?",
-      "options": [
-        "Someone had put two smaller trash cans inside it",
-        "Everyone had kept crushing the contents farther down",
-        "The can had split open and scattered trash across three rooms"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The trash hadn't been leaving. It had been getting compacted. Ben's attempt to stop doing the chore ended with a larger version of the chore.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2022-04-17",
-          "text": "I was the only one taking out bathroom trash for two months so i just stopped a couple weeks ago and i finally gave up and took it out today and it literally took 3 garbage bags to empty the can cuz they j kept crushing everything downwards"
-        },
-        {
-          "sender": "Ben",
-          "date": "2022-04-17",
-          "text": "They being my neighbors"
-        }
-      ]
-    },
-    {
-      "id": "nathan-movie-memory-erasure-billion-company",
-      "kind": "single",
-      "category": "An entirely new first viewing",
-      "title": "Your First Watch, Again",
-      "prompt": "Nathan pitched a company he thought could make a billion dollars from movie fans. What would it do?",
-      "options": [
-        "Build a streaming service that only showed unfinished director's cuts",
-        "Send actors to recreate the movie in your living room",
-        "Erase your memory of a movie so you could watch it for the first time again"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The product was another first viewing. Nathan's pitch skipped straight from wanting that feeling back to a billion-dollar company.",
+      "explanation": "The correction was arriving in the wrong place to generate revenue for Charlie.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2022-07-11",
-          "text": "Gonna make a billion dollars creating a company that erases yur memories of a movie so u can watch it for the first time again"
+          "date": "2023-07-14",
+          "text": "Charlie not everything in the fucking pkanet is ai generated there’s been decades of dc animated movie"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2023-07-14",
+          "text": "If we were on Twitter I’d get some money for you being mad at me rn"
         }
       ]
     },
     {
-      "id": "jimmy-two-noodle-houses-gibby-roommate",
+      "id": "jacky-project-submitted-instructions-not-product",
       "kind": "single",
-      "category": "An unexpected housemate",
-      "title": "One More Name on the Lease",
-      "prompt": "Jimmy dreamed that Noodle was split between two houses next door to each other. Who else inexplicably lived in the house with Jimmy, Nico, Jonathan and Jacky?",
+      "category": "The deliverable was nearby",
+      "title": "Here's What I Was Supposed to Do",
+      "prompt": "Jacky listed a disastrous week of skipped work and unfinished animation. What did he submit for one project instead of the finished product?",
       "options": [
-        "Gibby from iCarly",
-        "Michael Scott from The Office",
-        "Shaggy from Scooby-Doo"
+        "The instruction file",
+        "A recording of himself reading the assignment aloud",
+        "A screenshot of the empty submission page"
       ],
       "answer": [
         0
       ],
-      "explanation": "The two-house arrangement already had the whole group sorted. Jimmy's dream still found room for Gibby.",
+      "explanation": "Nico called it an unfortunate series of events. Jacky's own diagnosis was ‘The consequences of my actions.’",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2023-11-21",
+          "text": "This week went crazy I decided to not do a lab worth 8% of my grade, submit the instruction file for a project rather than the finished product itself, spent all night trying to rig a character and not finish, only to be reminded I missed a whole ass quiz cuz of me grinding"
+        },
+        {
+          "sender": "Nico",
+          "date": "2023-11-21",
+          "text": "Bruuuuh that is so ass such an unfortunate series of events Fr"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2023-11-21",
+          "text": "The consequences of my actions"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-maam-extra-chicken-jacky-mama",
+      "kind": "single",
+      "category": "The customer-service dialogue tree",
+      "title": "Manners Came with Chicken",
+      "prompt": "Jimmy said ‘thank you maam’ while getting his Boppus order. What happened next?",
+      "options": [
+        "The worker asked him to repeat the whole order more politely",
+        "She said nobody had called her maam and gave him lots of extra chicken",
+        "The person behind him started calling everyone in line maam"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Jacky imagined calling her ‘mama’ instead and getting a police escort out. Charlie suggested he go into comedy.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2024-06-15",
-          "text": "In my dream for some reason me Nico Jonathan and Jacky had one house"
+          "date": "2024-07-12",
+          "text": "I said “thank you maam” to the lady making my Boppus order and she said “nobody’s ever called me maam” and she gave me so much extra chicken"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2024-07-12",
+          "text": "I woulda called her mama and had police escort me out the establishment"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2024-07-12",
+          "text": "Jacky u ought to go into comedy"
+        }
+      ]
+    },
+    {
+      "id": "zach-everclear-mini-spray-bottle-bar-budget",
+      "kind": "single",
+      "category": "A very specific packing list",
+      "title": "The Mini Bottle Had a Job",
+      "prompt": "In Zach's proposed bar-budget scheme, what did he want to bring in a mini spray bottle?",
+      "options": [
+        "Lime juice, so nobody would need to order mixers",
+        "Mouthwash, to reset the taste between different drinks",
+        "Everclear, to make the drinks stronger"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Zach introduced the tiny spray bottle as his ‘genius idea’ for saving money at bars.",
+      "receipts": [
+        {
+          "sender": "Zach",
+          "date": "2022-08-15",
+          "text": "Genius idea. Bring a mini spray bottle of Everclear to bars to make ur drinks stronger save money"
+        }
+      ]
+    },
+    {
+      "id": "charlie-movie-repeat-record-emails-crypto",
+      "kind": "single",
+      "category": "The record doesn't require attention",
+      "title": "The Movie Can Stay On",
+      "prompt": "The chat discussed someone repeatedly watching a movie to get a world record. How did Charlie suggest making use of all that time in the theater?",
+      "options": [
+        "Do emails or trade crypto while the movie played",
+        "Start selling snacks to the other people in the screening",
+        "Write a new ending for the movie after every viewing"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Nathan was working out the cost and near-three-viewings-a-day schedule. Charlie had already converted the cinema into a workspace.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-04-19",
+          "text": "That’s seeing it like almost 3x a day every day"
         },
         {
           "sender": "Jimmy",
-          "date": "2024-06-15",
-          "text": "And for some reason Gibby from Icarly lived in the first house too"
+          "date": "2022-04-19",
+          "text": "I mean he got a world record I guess😂"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2022-04-19",
+          "text": "Mustve dropped like $2000 on that"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2022-04-19",
+          "text": "Pretty cheap world record"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2022-04-19",
+          "text": "Just do emails or trade crypto while the movie is playing don’t even have to pay attention"
         }
       ]
     }
