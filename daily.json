@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "edition": 41,
+  "date": "2026-12-17",
+  "edition": 42,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,302 +9,327 @@
   },
   "questions": [
     {
-      "id": "nathan-skyrim-fireball-corpse-three-hundred-metres",
+      "id": "ben-wax-honey-toast-explanation",
       "kind": "single",
-      "category": "The quest item has relocated",
-      "title": "Check Farther East",
-      "prompt": "Nathan thought he'd broken a Skyrim quest because the corpse holding the staff he needed had vanished. Where had it actually gone?",
+      "category": "Breakfast clarification",
+      "title": "That Wasn't Honey",
+      "prompt": "After Zach described giving Ben a dab, what explanation did Ben jokingly offer for the confusion?",
       "options": [
-        "About 300 metres east, after his fireball sent it flying",
-        "Back to the dungeon entrance with all the other defeated enemies",
-        "Into his inventory, listed as a miscellaneous item"
+        "Zach hadn't told him it was wax, so he'd spread it on toast like honey",
+        "He'd mistaken the nectar collector for a very small coffee machine",
+        "He thought the second round was supposed to go in his cereal"
       ],
       "answer": [
         0
       ],
-      "explanation": "The enemy hadn't simply disappeared. Nathan's own attack had moved the search area a considerable distance.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2022-04-19",
-          "text": "I thought I broke skyrim because the corpse of the enemy with a staff I need for quest dissapears but turns out he just flew like 300m East of where I killed him cuz I shot him with fireball stans"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2022-04-19",
-          "text": "Staff"
-        }
-      ]
-    },
-    {
-      "id": "nathan-harry-potter-troll-bedtime-points",
-      "kind": "single",
-      "category": "School priorities",
-      "title": "The Bedtime Rule Is Serious",
-      "prompt": "During a Harry Potter marathon discussion, what imbalance in the house-points system did Nathan complain about?",
-      "options": [
-        "Winning at Quidditch counted less than turning up for breakfast",
-        "Defeating a cave troll earned far less than being out of bed could lose",
-        "Getting a question wrong cost more than destroying a classroom"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "His version of the exchange rate was five points for defeating a troll, minus150 for being up during ‘sleepy time.’",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-11-27",
-          "text": "HP marathon op"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-11-27",
-          "text": "Defeat a fucking cave troll? Nice +5 points, out of bed during sleepy time? Wtaf bruh -150 points"
-        }
-      ]
-    },
-    {
-      "id": "nico-lego-burglary-finish-build",
-      "kind": "single",
-      "category": "An unwelcome helping hand",
-      "title": "The Burglar Will Finish It",
-      "prompt": "While Nathan was talking about a long LEGO build, Nico announced a plan to break into his house. What was he threatening to do there?",
-      "options": [
-        "Replace every minifigure with a LEGO skeleton",
-        "Hide the last bag of pieces inside another set's box",
-        "Finish building the set himself"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Nathan's answer was ‘No.’ Nico's reply was ‘Yes.’ Taking over the build was the entire threat.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2022-12-28",
-          "text": "I’m gonna break into your house and finish building your Lego set"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2022-12-28",
-          "text": "No"
-        },
-        {
-          "sender": "Nico",
-          "date": "2022-12-28",
-          "text": "Yes"
-        }
-      ]
-    },
-    {
-      "id": "ben-tax-service-ten-years-prison",
-      "kind": "single",
-      "category": "Terms and conditions apply",
-      "title": "I'll Handle Your Taxes",
-      "prompt": "Ben offered to do the group's taxes. What outcome did his sales pitch promise?",
-      "options": [
-        "They get ten years in prison; he gets all their money",
-        "They get paid in LEGO; he keeps every instruction booklet",
-        "They get a refund only if he wins the next Catan game"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Ben's offer was impressively direct about who would benefit from the arrangement.",
+      "explanation": "Ronan said it was believable. Ben immediately wanted to know which part he meant: Zach's account or the toast explanation.",
       "receipts": [
         {
           "sender": "Ben",
-          "date": "2023-08-09",
-          "text": "I’ll do yalls taxes u just get 10 years in prison and i got all your money"
+          "date": "2022-05-07",
+          "text": "Zach bitch ass never told me it was wax not honey spread that shit on a piece of toast"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2022-05-07",
+          "text": "Honestly that’s believable"
+        },
+        {
+          "sender": "Ben",
+          "date": "2022-05-07",
+          "text": "Which part what zach said or me 😂😂😂😂"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2022-05-07",
+          "text": "What zach said"
         }
       ]
     },
     {
-      "id": "dimitri-jimmy-group-project-npc-definition",
+      "id": "jacky-essay-free-thinker-citations",
       "kind": "single",
-      "category": "Please define NPC",
-      "title": "An NPC Would Have Finished It",
-      "prompt": "Dimitri suggested Nico call an unhelpful group-project partner an NPC. Why did Jimmy object to that diagnosis?",
+      "category": "The bibliography fights back",
+      "title": "Stop Stealing My Ideas",
+      "prompt": "During a discussion about essay sources and citation makers, what strategy did Jacky propose?",
       "options": [
-        "The partner had already sent too many messages to qualify",
-        "An NPC would do their part with zero communication",
-        "An NPC would offer three different ways to finish the project"
+        "Cite the teacher's own lectures so they would have to agree",
+        "Tell the English teacher to be a free thinker and stop stealing his ideas",
+        "Submit the bibliography first and make the essay match it later"
       ],
       "answer": [
         1
       ],
-      "explanation": "D's proposed confrontation was to ask why the partner was an NPC. Jimmy's NPC would at least have delivered the work.",
-      "receipts": [
-        {
-          "sender": "Dimitri",
-          "date": "2023-03-09",
-          "text": "U should call him an NPC for not doing a group project and ask him why he’s an NPC"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2023-03-09",
-          "text": "Nah an NPC would just do their part with 0 communication"
-        }
-      ]
-    },
-    {
-      "id": "charlie-twitter-monetize-nathan-being-mad",
-      "kind": "single",
-      "category": "Engagement has value",
-      "title": "This Argument Could Be Paying",
-      "prompt": "Nathan objected to Charlie treating animated movie material as AI-generated. What silver lining did Charlie say he'd have if the argument were on Twitter?",
-      "options": [
-        "He could make a poll and let everyone else settle it",
-        "He could mute the entire topic for a month",
-        "He could get money for Nathan being mad at him"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The correction was arriving in the wrong place to generate revenue for Charlie.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2023-07-14",
-          "text": "Charlie not everything in the fucking pkanet is ai generated there’s been decades of dc animated movie"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2023-07-14",
-          "text": "If we were on Twitter I’d get some money for you being mad at me rn"
-        }
-      ]
-    },
-    {
-      "id": "jacky-project-submitted-instructions-not-product",
-      "kind": "single",
-      "category": "The deliverable was nearby",
-      "title": "Here's What I Was Supposed to Do",
-      "prompt": "Jacky listed a disastrous week of skipped work and unfinished animation. What did he submit for one project instead of the finished product?",
-      "options": [
-        "The instruction file",
-        "A recording of himself reading the assignment aloud",
-        "A screenshot of the empty submission page"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nico called it an unfortunate series of events. Jacky's own diagnosis was ‘The consequences of my actions.’",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2023-11-21",
-          "text": "This week went crazy I decided to not do a lab worth 8% of my grade, submit the instruction file for a project rather than the finished product itself, spent all night trying to rig a character and not finish, only to be reminded I missed a whole ass quiz cuz of me grinding"
-        },
-        {
-          "sender": "Nico",
-          "date": "2023-11-21",
-          "text": "Bruuuuh that is so ass such an unfortunate series of events Fr"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2023-11-21",
-          "text": "The consequences of my actions"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-maam-extra-chicken-jacky-mama",
-      "kind": "single",
-      "category": "The customer-service dialogue tree",
-      "title": "Manners Came with Chicken",
-      "prompt": "Jimmy said ‘thank you maam’ while getting his Boppus order. What happened next?",
-      "options": [
-        "The worker asked him to repeat the whole order more politely",
-        "She said nobody had called her maam and gave him lots of extra chicken",
-        "The person behind him started calling everyone in line maam"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Jacky imagined calling her ‘mama’ instead and getting a police escort out. Charlie suggested he go into comedy.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2024-07-12",
-          "text": "I said “thank you maam” to the lady making my Boppus order and she said “nobody’s ever called me maam” and she gave me so much extra chicken"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2024-07-12",
-          "text": "I woulda called her mama and had police escort me out the establishment"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2024-07-12",
-          "text": "Jacky u ought to go into comedy"
-        }
-      ]
-    },
-    {
-      "id": "zach-everclear-mini-spray-bottle-bar-budget",
-      "kind": "single",
-      "category": "A very specific packing list",
-      "title": "The Mini Bottle Had a Job",
-      "prompt": "In Zach's proposed bar-budget scheme, what did he want to bring in a mini spray bottle?",
-      "options": [
-        "Lime juice, so nobody would need to order mixers",
-        "Mouthwash, to reset the taste between different drinks",
-        "Everclear, to make the drinks stronger"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Zach introduced the tiny spray bottle as his ‘genius idea’ for saving money at bars.",
+      "explanation": "Zach had just declared ‘Source is me’ and ‘I made it all up.’ Jacky took academic independence one step further.",
       "receipts": [
         {
           "sender": "Zach",
-          "date": "2022-08-15",
-          "text": "Genius idea. Bring a mini spray bottle of Everclear to bars to make ur drinks stronger save money"
+          "date": "2023-12-13",
+          "text": "Source is me"
+        },
+        {
+          "sender": "Zach",
+          "date": "2023-12-13",
+          "text": "I made it all up"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2023-12-13",
+          "text": "The strat is your essay just telling your English teacher to be a free thinker and stop stealing my ideas"
         }
       ]
     },
     {
-      "id": "charlie-movie-repeat-record-emails-crypto",
+      "id": "nico-core-congers-departure-grace-period",
       "kind": "single",
-      "category": "The record doesn't require attention",
-      "title": "The Movie Can Stay On",
-      "prompt": "The chat discussed someone repeatedly watching a movie to get a world record. How did Charlie suggest making use of all that time in the theater?",
+      "category": "Membership administration",
+      "title": "One Day of Mercy",
+      "prompt": "According to Nico's explanation of Core Congers membership, what happens after someone leaves town?",
       "options": [
-        "Do emails or trade crypto while the movie played",
-        "Start selling snacks to the other people in the screening",
-        "Write a new ending for the movie after every viewing"
+        "They stay in until they miss three consecutive invitations",
+        "They have to appoint a local member to speak on their behalf",
+        "They get about a day's grace until someone remembers and excommunicates them"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Dimitri asked whether Core Congers was still active. Nico answered with the admission and removal policy.",
+      "receipts": [
+        {
+          "sender": "Dimitri",
+          "date": "2025-03-28",
+          "text": "Is core congers still active"
+        },
+        {
+          "sender": "Nico",
+          "date": "2025-03-28",
+          "text": "Yes"
+        },
+        {
+          "sender": "Nico",
+          "date": "2025-03-28",
+          "text": "Then there’s usually a 1 day grace period after you leave until someone remembers you aren’t in town anymore then you get excommunicated"
+        }
+      ]
+    },
+    {
+      "id": "ben-nathan-norway-fahrenheit-confusion",
+      "kind": "single",
+      "category": "International units incident",
+      "title": "Where Is It 113 Degrees?",
+      "prompt": "Nathan was freezing in the Norwegian mountains and said it was about 45°. What did Ben say that made the situation worse?",
+      "options": [
+        "He told Nathan to use Fahrenheit, then realized it really was that cold",
+        "He asked whether the mountain had air conditioning",
+        "He suggested Nathan take off the blanket to cool down"
       ],
       "answer": [
         0
       ],
-      "explanation": "Nathan was working out the cost and near-three-viewings-a-day schedule. Charlie had already converted the cinema into a workspace.",
+      "explanation": "Ben's ‘Talk fahrenheit’ got an immediate reality check. Nathan later asked where in Norway it was ever 113°F.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2022-04-19",
-          "text": "That’s seeing it like almost 3x a day every day"
+          "date": "2023-07-18",
+          "text": "It’s like 45° out here we been standing for well over an hour"
         },
         {
-          "sender": "Jimmy",
-          "date": "2022-04-19",
-          "text": "I mean he got a world record I guess😂"
+          "sender": "Ben",
+          "date": "2023-07-18",
+          "text": "Talk fahrenheit"
+        },
+        {
+          "sender": "Ben",
+          "date": "2023-07-18",
+          "text": "Oh wait is it that cold??"
         },
         {
           "sender": "Nathan",
-          "date": "2022-04-19",
-          "text": "Mustve dropped like $2000 on that"
+          "date": "2023-07-18",
+          "text": "WHERE IN NORWAY IS IT EVER 113° FAHRENHEIT"
+        }
+      ]
+    },
+    {
+      "id": "jacky-middle-school-blow-up-cutoff",
+      "kind": "single",
+      "category": "Let Him Finish the Quote",
+      "title": "The Second Half Would Help",
+      "prompt": "Nathan recalled Jacky quoting ‘my main goal is to blow up and then act like I don't know nobody’ in middle school. Where did the teacher cut him off?",
+      "options": [
+        "After ‘act like,’ assuming he was refusing to participate",
+        "Right after ‘my main goal is to blow up’",
+        "After the full quote, to ask who he was pretending not to know"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The line's second half never got its chance to clarify the first half.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2024-09-03",
+          "text": "Jacky in middle school all over again"
         },
         {
-          "sender": "Charlie",
-          "date": "2022-04-19",
-          "text": "Pretty cheap world record"
-        },
+          "sender": "Nathan",
+          "date": "2024-09-03",
+          "text": "TLDR he was quoting my main goal is to blow up and then act like I don’t know nobody and teacher cut him off after he said my main goal is to blow up"
+        }
+      ]
+    },
+    {
+      "id": "charlie-linkedin-groupchat-repeated-escape",
+      "kind": "single",
+      "category": "Networking Against His Will",
+      "title": "The Exit Was a Hint",
+      "prompt": "Why did Charlie have to explicitly tell the group to stop adding him to a LinkedIn group chat?",
+      "options": [
+        "It kept tagging his employer in every message",
+        "Someone had made him the group's permanent moderator",
+        "He'd already left several times and that hadn't gotten the message across"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Charlie thought repeatedly leaving would be message enough. Apparently the networking required a written refusal.",
+      "receipts": [
         {
           "sender": "Charlie",
-          "date": "2022-04-19",
-          "text": "Just do emails or trade crypto while the movie is playing don’t even have to pay attention"
+          "date": "2024-10-16",
+          "text": "You think me leaving that LinkedIn Gc several times would be message enough so let me reiterate, stop adding me."
+        }
+      ]
+    },
+    {
+      "id": "dimitri-antitechnology-noodle-bot-exception",
+      "kind": "single",
+      "category": "One Exception for the Cong",
+      "title": "The Revolution Can Wait",
+      "prompt": "While predicting an anti-technology revolution if AI got too powerful, what use for AI did Dimitri suddenly decide would be good?",
+      "options": [
+        "A Noodle bot that could text for everyone",
+        "A machine that would automatically argue against new technology",
+        "A robot that would confiscate everyone's phone during cong"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The discussion went from an anti-technology revolution to outsourcing the group chat in a few messages.",
+      "receipts": [
+        {
+          "sender": "Dimitri",
+          "date": "2023-01-19",
+          "text": "There will probably be a anti technology revolution if ai gets too powerful"
+        },
+        {
+          "sender": "Dimitri",
+          "date": "2023-01-19",
+          "text": "Now that I’m thinking about it tho it would be good to have a noodle ai bot that texts for us"
+        }
+      ]
+    },
+    {
+      "id": "ronan-plunger-only-store-endorsement",
+      "kind": "single",
+      "category": "A Five-Dollar Victory",
+      "title": "They Have Everything",
+      "prompt": "What made Ronan laugh about telling a cashier ‘this the best store yall got everything’?",
+      "options": [
+        "The cashier had just told him the store was closing permanently",
+        "He was delivering this glowing review while buying only a plunger",
+        "He'd walked in for snacks and accidentally bought the display shelf"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Finding the plunger had felt like a massive victory. Then Ronan considered how the enthusiastic endorsement looked from the other side of the counter.",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2024-12-04",
+          "text": "5 dollars for a plunger lowkey a steal no?"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-12-04",
+          "text": "Such a fat dub 😂"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-12-04",
+          "text": "Shit had me talking to the cashier like mann this the best store yall got everything!"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-12-04",
+          "text": "Saying that while buying only a plunger is crazy lowkey"
+        }
+      ]
+    },
+    {
+      "id": "nathan-dan-mutant-mobs-car-monologue",
+      "kind": "single",
+      "category": "The Road Trip Has Other Topics",
+      "title": "Never Recovered",
+      "prompt": "What did Dan say during the long drive that Nathan described as devastating?",
+      "options": [
+        "He'd already completed the Minecraft mod Nathan was explaining",
+        "The mod sounded good, but Nathan had explained it in the wrong order",
+        "‘hey Nathan can we talk about something else’ during the mutant-mobs explanation"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Nathan was explaining every detail of the Minecraft mod. Dan requested a different subject. Nathan's follow-up: ‘Never recovered from that.’",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-06-13",
+          "text": "Can’t stop thinking about this time me and Dan were on a long drive together and I was explaining every detail of the mutant mobs Minecraft mod  to him and he said “hey Nathan can we talk about something else”"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2022-06-13",
+          "text": "Never recovered from that"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2022-06-13",
+          "text": "Devastating"
+        }
+      ]
+    },
+    {
+      "id": "nico-titanium-automation-before-chest-day",
+      "kind": "single",
+      "category": "Finish the Industrial Revolution First",
+      "title": "Chest Day Has a Dependency",
+      "prompt": "After explaining a whole Minecraft production chain for titanium and a trip to Luna, what did Nico say he'd do once the titanium was fully automated?",
+      "options": [
+        "Go hit chest, play Black Out Days and pretend he was in a TikTok edit",
+        "Start charging the server for rocket rides and hire a receptionist",
+        "Build a second moon base so he could finally take a day off"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Jimmy wasn't reading all that. Nathan's response to the production chain was that Nico couldn't just solo the Industrial Revolution.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2025-01-05",
+          "text": "Once I have titanium fully automated then I will go to the gym and hit chest while listening to Black Out Days by Phantogram and pretend I am in a tik tok edit"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2025-01-05",
+          "text": "I’m not reading that"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-01-05",
+          "text": "Bro you can’t just solo the Industrial Revolution! 🤬🤬🤬\nNico rn:"
         }
       ]
     }
