@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "edition": 42,
+  "date": "2026-12-18",
+  "edition": 43,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,327 +9,277 @@
   },
   "questions": [
     {
-      "id": "ben-wax-honey-toast-explanation",
+      "id": "charlie-family-god-of-war-save-files",
       "kind": "single",
-      "category": "Breakfast clarification",
-      "title": "That Wasn't Honey",
-      "prompt": "After Zach described giving Ben a dab, what explanation did Ben jokingly offer for the confusion?",
+      "category": "Family Game Night",
+      "title": "Everyone Gets a Fresh Start",
+      "prompt": "Charlie shared that he used to play God of War with his family on PS3. What had he accidentally done to their progress?",
       "options": [
-        "Zach hadn't told him it was wax, so he'd spread it on toast like honey",
-        "He'd mistaken the nectar collector for a very small coffee machine",
-        "He thought the second round was supposed to go in his cereal"
+        "Erased their save files",
+        "Finished the final boss while everyone else was out",
+        "Changed the language and couldn't change it back"
       ],
       "answer": [
         0
       ],
-      "explanation": "Ronan said it was believable. Ben immediately wanted to know which part he meant: Zach's account or the toast explanation.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2022-05-07",
-          "text": "Zach bitch ass never told me it was wax not honey spread that shit on a piece of toast"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2022-05-07",
-          "text": "Honestly that’s believable"
-        },
-        {
-          "sender": "Ben",
-          "date": "2022-05-07",
-          "text": "Which part what zach said or me 😂😂😂😂"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2022-05-07",
-          "text": "What zach said"
-        }
-      ]
-    },
-    {
-      "id": "jacky-essay-free-thinker-citations",
-      "kind": "single",
-      "category": "The bibliography fights back",
-      "title": "Stop Stealing My Ideas",
-      "prompt": "During a discussion about essay sources and citation makers, what strategy did Jacky propose?",
-      "options": [
-        "Cite the teacher's own lectures so they would have to agree",
-        "Tell the English teacher to be a free thinker and stop stealing his ideas",
-        "Submit the bibliography first and make the essay match it later"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Zach had just declared ‘Source is me’ and ‘I made it all up.’ Jacky took academic independence one step further.",
-      "receipts": [
-        {
-          "sender": "Zach",
-          "date": "2023-12-13",
-          "text": "Source is me"
-        },
-        {
-          "sender": "Zach",
-          "date": "2023-12-13",
-          "text": "I made it all up"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2023-12-13",
-          "text": "The strat is your essay just telling your English teacher to be a free thinker and stop stealing my ideas"
-        }
-      ]
-    },
-    {
-      "id": "nico-core-congers-departure-grace-period",
-      "kind": "single",
-      "category": "Membership administration",
-      "title": "One Day of Mercy",
-      "prompt": "According to Nico's explanation of Core Congers membership, what happens after someone leaves town?",
-      "options": [
-        "They stay in until they miss three consecutive invitations",
-        "They have to appoint a local member to speak on their behalf",
-        "They get about a day's grace until someone remembers and excommunicates them"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Dimitri asked whether Core Congers was still active. Nico answered with the admission and removal policy.",
-      "receipts": [
-        {
-          "sender": "Dimitri",
-          "date": "2025-03-28",
-          "text": "Is core congers still active"
-        },
-        {
-          "sender": "Nico",
-          "date": "2025-03-28",
-          "text": "Yes"
-        },
-        {
-          "sender": "Nico",
-          "date": "2025-03-28",
-          "text": "Then there’s usually a 1 day grace period after you leave until someone remembers you aren’t in town anymore then you get excommunicated"
-        }
-      ]
-    },
-    {
-      "id": "ben-nathan-norway-fahrenheit-confusion",
-      "kind": "single",
-      "category": "International units incident",
-      "title": "Where Is It 113 Degrees?",
-      "prompt": "Nathan was freezing in the Norwegian mountains and said it was about 45°. What did Ben say that made the situation worse?",
-      "options": [
-        "He told Nathan to use Fahrenheit, then realized it really was that cold",
-        "He asked whether the mountain had air conditioning",
-        "He suggested Nathan take off the blanket to cool down"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Ben's ‘Talk fahrenheit’ got an immediate reality check. Nathan later asked where in Norway it was ever 113°F.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2023-07-18",
-          "text": "It’s like 45° out here we been standing for well over an hour"
-        },
-        {
-          "sender": "Ben",
-          "date": "2023-07-18",
-          "text": "Talk fahrenheit"
-        },
-        {
-          "sender": "Ben",
-          "date": "2023-07-18",
-          "text": "Oh wait is it that cold??"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2023-07-18",
-          "text": "WHERE IN NORWAY IS IT EVER 113° FAHRENHEIT"
-        }
-      ]
-    },
-    {
-      "id": "jacky-middle-school-blow-up-cutoff",
-      "kind": "single",
-      "category": "Let Him Finish the Quote",
-      "title": "The Second Half Would Help",
-      "prompt": "Nathan recalled Jacky quoting ‘my main goal is to blow up and then act like I don't know nobody’ in middle school. Where did the teacher cut him off?",
-      "options": [
-        "After ‘act like,’ assuming he was refusing to participate",
-        "Right after ‘my main goal is to blow up’",
-        "After the full quote, to ask who he was pretending not to know"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The line's second half never got its chance to clarify the first half.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-09-03",
-          "text": "Jacky in middle school all over again"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-09-03",
-          "text": "TLDR he was quoting my main goal is to blow up and then act like I don’t know nobody and teacher cut him off after he said my main goal is to blow up"
-        }
-      ]
-    },
-    {
-      "id": "charlie-linkedin-groupchat-repeated-escape",
-      "kind": "single",
-      "category": "Networking Against His Will",
-      "title": "The Exit Was a Hint",
-      "prompt": "Why did Charlie have to explicitly tell the group to stop adding him to a LinkedIn group chat?",
-      "options": [
-        "It kept tagging his employer in every message",
-        "Someone had made him the group's permanent moderator",
-        "He'd already left several times and that hadn't gotten the message across"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Charlie thought repeatedly leaving would be message enough. Apparently the networking required a written refusal.",
+      "explanation": "The family gaming memory came with a complete progress reset, courtesy of Charlie.",
       "receipts": [
         {
           "sender": "Charlie",
-          "date": "2024-10-16",
-          "text": "You think me leaving that LinkedIn Gc several times would be message enough so let me reiterate, stop adding me."
+          "date": "2023-09-09",
+          "text": "Lore tid bit I use to play god of war with my family on ps3 and I accidentally erased our save files"
         }
       ]
     },
     {
-      "id": "dimitri-antitechnology-noodle-bot-exception",
+      "id": "ronan-doordash-chair-shoes-tree-limit",
       "kind": "single",
-      "category": "One Exception for the Cong",
-      "title": "The Revolution Can Wait",
-      "prompt": "While predicting an anti-technology revolution if AI got too powerful, what use for AI did Dimitri suddenly decide would be good?",
+      "category": "Delivery Standards",
+      "title": "A Tree Is Where He Draws the Line",
+      "prompt": "Ronan thought DoorDashing a Christmas tree was insane. What had he already DoorDashed himself?",
       "options": [
-        "A Noodle bot that could text for everyone",
-        "A machine that would automatically argue against new technology",
-        "A robot that would confiscate everyone's phone during cong"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "The discussion went from an anti-technology revolution to outsourcing the group chat in a few messages.",
-      "receipts": [
-        {
-          "sender": "Dimitri",
-          "date": "2023-01-19",
-          "text": "There will probably be a anti technology revolution if ai gets too powerful"
-        },
-        {
-          "sender": "Dimitri",
-          "date": "2023-01-19",
-          "text": "Now that I’m thinking about it tho it would be good to have a noodle ai bot that texts for us"
-        }
-      ]
-    },
-    {
-      "id": "ronan-plunger-only-store-endorsement",
-      "kind": "single",
-      "category": "A Five-Dollar Victory",
-      "title": "They Have Everything",
-      "prompt": "What made Ronan laugh about telling a cashier ‘this the best store yall got everything’?",
-      "options": [
-        "The cashier had just told him the store was closing permanently",
-        "He was delivering this glowing review while buying only a plunger",
-        "He'd walked in for snacks and accidentally bought the display shelf"
+        "A desk lamp and a bag of potting soil",
+        "A small office chair and a pair of shoes",
+        "A vacuum cleaner and a folding table"
       ],
       "answer": [
         1
       ],
-      "explanation": "Finding the plunger had felt like a massive victory. Then Ronan considered how the enthusiastic endorsement looked from the other side of the counter.",
+      "explanation": "Furniture and footwear were within the established rules. A Christmas tree was apparently a different level.",
       "receipts": [
         {
           "sender": "Ronan",
-          "date": "2024-12-04",
-          "text": "5 dollars for a plunger lowkey a steal no?"
+          "date": "2024-12-11",
+          "text": "You can doordash a christmas tree in boston"
         },
         {
           "sender": "Ronan",
-          "date": "2024-12-04",
-          "text": "Such a fat dub 😂"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-12-04",
-          "text": "Shit had me talking to the cashier like mann this the best store yall got everything!"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-12-04",
-          "text": "Saying that while buying only a plunger is crazy lowkey"
+          "date": "2024-12-11",
+          "text": "I’ve doordashed a small office chair and a pair of shoes but a christmas tree is insane 😭"
         }
       ]
     },
     {
-      "id": "nathan-dan-mutant-mobs-car-monologue",
+      "id": "zach-belongings-scavenger-hunt",
       "kind": "single",
-      "category": "The Road Trip Has Other Topics",
-      "title": "Never Recovered",
-      "prompt": "What did Dan say during the long drive that Nathan described as devastating?",
+      "category": "Cong Logistics",
+      "title": "Some Assembly Required",
+      "prompt": "Zach got home with almost none of what he'd left with: Tyler had his backpack, Nico had his clothes, and Jon had his bike and speaker. What did Charlie call this?",
       "options": [
-        "He'd already completed the Minecraft mod Nathan was explaining",
-        "The mod sounded good, but Nathan had explained it in the wrong order",
-        "‘hey Nathan can we talk about something else’ during the mutant-mobs explanation"
+        "A successful trial run for moving day",
+        "A new form of equipment rental",
+        "Making a scavenger hunt for himself"
       ],
       "answer": [
         2
       ],
-      "explanation": "Nathan was explaining every detail of the Minecraft mod. Dan requested a different subject. Nathan's follow-up: ‘Never recovered from that.’",
+      "explanation": "Zach's summary was ‘Fucking scattered.’ Charlie supplied the activity name.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2022-06-13",
-          "text": "Can’t stop thinking about this time me and Dan were on a long drive together and I was explaining every detail of the mutant mobs Minecraft mod  to him and he said “hey Nathan can we talk about something else”"
+          "sender": "Zach",
+          "date": "2023-07-05",
+          "text": "Lol I came home last night with basically none of the things I left the house with yesterday 😂😂\nTyler has my backpack, nico has my clothes, Jon has my bike and speaker 😂😂😂😂"
         },
         {
-          "sender": "Nathan",
-          "date": "2022-06-13",
-          "text": "Never recovered from that"
+          "sender": "Zach",
+          "date": "2023-07-05",
+          "text": "Fucking scattered"
         },
         {
-          "sender": "Jacky",
-          "date": "2022-06-13",
-          "text": "Devastating"
+          "sender": "Charlie",
+          "date": "2023-07-05",
+          "text": "Making a scavenger hunt for yourself"
         }
       ]
     },
     {
-      "id": "nico-titanium-automation-before-chest-day",
+      "id": "jimmy-cousins-what-is-dvd",
       "kind": "single",
-      "category": "Finish the Industrial Revolution First",
-      "title": "Chest Day Has a Dependency",
-      "prompt": "After explaining a whole Minecraft production chain for titanium and a trip to Luna, what did Nico say he'd do once the titanium was fully automated?",
+      "category": "Ancient Media",
+      "title": "Explain the Disc",
+      "prompt": "Jimmy told his baby cousins he used to ask for games or DVDs for Christmas. What response made him feel old?",
       "options": [
-        "Go hit chest, play Black Out Days and pretend he was in a TikTok edit",
-        "Start charging the server for rocket rides and hire a receptionist",
-        "Build a second moon base so he could finally take a day off"
+        "They asked what a DVD was",
+        "They asked why he didn't just get the games delivered digitally",
+        "They wanted to know whether DVDs needed batteries"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jimmy wasn't reading all that. Nathan's response to the production chain was that Nico couldn't just solo the Industrial Revolution.",
+      "explanation": "He was explaining asking for SpongeBob DVDs before streaming. The conversation needed to go back another step.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2025-01-05",
-          "text": "Once I have titanium fully automated then I will go to the gym and hit chest while listening to Black Out Days by Phantogram and pretend I am in a tik tok edit"
+          "sender": "Jimmy",
+          "date": "2024-12-31",
+          "text": "Explaining to my baby cousins that we used to ask for dvds of SpongeBob cuz streaming wasn’t a thing made me feel so old"
         },
         {
           "sender": "Jimmy",
-          "date": "2025-01-05",
-          "text": "I’m not reading that"
+          "date": "2024-12-31",
+          "text": "They were like “what’d you ask for for Christmas as a kid” and I said “games or dvds most times” and they like what’s a dvd"
+        }
+      ]
+    },
+    {
+      "id": "jacky-little-brother-cooking-lesson",
+      "kind": "single",
+      "category": "The Entire Tutorial",
+      "title": "He Has Given You the Tools",
+      "prompt": "Jacky asked his little brother to teach him how to cook. What instruction did he receive?",
+      "options": [
+        "‘Read the back of the box’",
+        "‘bruh just cook’",
+        "‘Watch me once and then you're on your own’"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The requested cooking lesson was delivered in three words.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2022-12-22",
+          "text": "I asked my little brother to teach me how to cook and this dude said bruh just cook 💀💀💀"
+        }
+      ]
+    },
+    {
+      "id": "ben-dads-grind-poop-pictures",
+      "kind": "single",
+      "category": "Generational Progress",
+      "title": "They Built This for Us",
+      "prompt": "Ben compared what the Noodle dads were doing at their age with what the group was doing. What was the group's contribution to the next generation?",
+      "options": [
+        "Building a detailed ranking of every local gas station",
+        "Training for an increasingly theoretical group marathon",
+        "Procrastinating and sending each other poop pictures"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The dads were grinding to build a better life. Zach's reply to the current situation: ‘That's the better life they saw for us.’",
+      "receipts": [
+        {
+          "sender": "Ben",
+          "date": "2022-09-28",
+          "text": "Op how all noodle dads at our age were grinding to make a better life for themselves and their eventual children and we be procrastinating and sending poop pics to each other"
+        },
+        {
+          "sender": "Zach",
+          "date": "2022-09-28",
+          "text": "That’s the better life they saw for us"
+        }
+      ]
+    },
+    {
+      "id": "nathan-fnaf-nightmare-trailer-sleep",
+      "kind": "single",
+      "category": "Leave Them Asleep",
+      "title": "The Staff Accommodation",
+      "prompt": "In Nathan's FNAF-like nightmare, what did he discover when he went outside?",
+      "options": [
+        "A trailer where the animatronics were sleeping, until too much noise woke one",
+        "A second pizzeria where all the animatronics had ordinary day jobs",
+        "A parking lot where the animatronics were arguing over whose turn it was to drive"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Outside wasn't the escape route. The animatronics had a trailer, and disturbing them ended badly.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-04-26",
+          "text": "I had a nightmare Abd it was like playing a fnaf gabe but when I went outside I saw a trailer that the animatronics were sleeping in but u made too much noise and one of them came after me Abd killed me"
         },
         {
           "sender": "Nathan",
-          "date": "2025-01-05",
-          "text": "Bro you can’t just solo the Industrial Revolution! 🤬🤬🤬\nNico rn:"
+          "date": "2022-04-26",
+          "text": "End part was honestly weird as fuck"
+        }
+      ]
+    },
+    {
+      "id": "nico-lookup-minecraft-youtubers",
+      "kind": "single",
+      "category": "Search Results Need Lore",
+      "title": "Close Enough, Apparently",
+      "prompt": "Nico posted a lookup response that couldn't find specific information about him in prominent sources. What did it offer instead?",
+      "options": [
+        "A list of unrelated people who had won regional cooking competitions",
+        "References to people associated with gaming communities, such as Minecraft YouTubers",
+        "A suggestion that he was probably a fictional character from an old forum"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Nico followed the unhelpful lookup with ‘Hybrid MC💯💯.’",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2024-12-05",
+          "text": "However, there are several references to individuals named Nico associated with various online communities, particularly in gaming and content creation, like Minecraft YouTubers."
+        },
+        {
+          "sender": "Nico",
+          "date": "2024-12-05",
+          "text": "Hybrid MC💯💯"
+        }
+      ]
+    },
+    {
+      "id": "dimitri-ai-game-of-thrones-compression",
+      "kind": "single",
+      "category": "The Watchlist Is Too Long",
+      "title": "Fix the Runtime",
+      "prompt": "What job did Dimitri want AI to do because he didn't want to watch all eight seasons of Game of Thrones?",
+      "options": [
+        "Replace every political discussion with a diagram and a narrator",
+        "Make a version that followed only the dragons",
+        "Cut the show down to about two or three seasons"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The viewing commitment was the problem. Dimitri's proposed solution was to outsource a much shorter edit.",
+      "receipts": [
+        {
+          "sender": "Dimitri",
+          "date": "2025-02-04",
+          "text": "Bruh ai needs to cut down game of thrones into like 2-3 seasons I just don’t wanna watch all 8"
+        }
+      ]
+    },
+    {
+      "id": "jacky-weekend-bathroom-preparation",
+      "kind": "single",
+      "category": "Weekend Preparation",
+      "title": "He Is Saving Something Up",
+      "prompt": "How did Jacky propose preparing for the weekend so he could ‘destroy one of your bathrooms again’?",
+      "options": [
+        "Hold in his poop from Friday until they left on Sunday",
+        "Eat only the spiciest food on every menu they visited",
+        "Bring his own plunger and announce himself as the plumbing inspector"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Jimmy immediately tried to redirect the plan away from his own bathroom. Jacky's closing line was ‘All my cloggas in miamiiii!!!!!’",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2024-03-06",
+          "text": "If I hold in my poop on Friday, then by the time we leave on Sunday I can destroy one of your bathrooms again"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2024-03-06",
+          "text": "If you do make sure its cam and Ethan’s not me and Andrews"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2024-03-06",
+          "text": "All my cloggas in miamiiii!!!!!"
         }
       ]
     }
