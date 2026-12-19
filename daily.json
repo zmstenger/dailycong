@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "edition": 43,
+  "date": "2026-12-19",
+  "edition": 44,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,277 +9,247 @@
   },
   "questions": [
     {
-      "id": "charlie-family-god-of-war-save-files",
+      "id": "nathan-furniture-pickup-foosball-challenge",
       "kind": "single",
-      "category": "Family Game Night",
-      "title": "Everyone Gets a Fresh Start",
-      "prompt": "Charlie shared that he used to play God of War with his family on PS3. What had he accidentally done to their progress?",
+      "category": "An Unexpected Side Quest",
+      "title": "The Table Was Staying",
+      "prompt": "According to Nathan, a guy who came to collect furniture spotted his foosball table and said he could beat him. How did Nathan say that challenge went?",
       "options": [
-        "Erased their save files",
-        "Finished the final boss while everyone else was out",
-        "Changed the language and couldn't change it back"
+        "Nathan destroyed him",
+        "They kept tying until the other movers demanded they leave",
+        "Nathan lost and tried to add the table to the pickup"
       ],
       "answer": [
         0
       ],
-      "explanation": "The family gaming memory came with a complete progress reset, courtesy of Charlie.",
+      "explanation": "The furniture visit acquired a competitive side quest. Nathan described it as a ‘Fun interaction fr.’",
       "receipts": [
         {
-          "sender": "Charlie",
-          "date": "2023-09-09",
-          "text": "Lore tid bit I use to play god of war with my family on ps3 and I accidentally erased our save files"
+          "sender": "Nathan",
+          "date": "2024-06-28",
+          "text": "Then they saw my fuzbol table and one guy thought he could whoop my ass so I destroyed him"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-06-28",
+          "text": "Fun interaction fr"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-06-28",
+          "text": "Then they saw my fuzbol table and said I’ll whoop yur ass"
         }
       ]
     },
     {
-      "id": "ronan-doordash-chair-shoes-tree-limit",
+      "id": "jimmy-nico-assigned-seats-failed-containment",
       "kind": "single",
-      "category": "Delivery Standards",
-      "title": "A Tree Is Where He Draws the Line",
-      "prompt": "Ronan thought DoorDashing a Christmas tree was insane. What had he already DoorDashed himself?",
+      "category": "Classroom Containment",
+      "title": "Excellent Seating Plan",
+      "prompt": "Jimmy remembered Mr. Cotton using assigned seats because their group was too loud. What detail undermined the plan?",
       "options": [
-        "A desk lamp and a bag of potting soil",
-        "A small office chair and a pair of shoes",
-        "A vacuum cleaner and a folding table"
+        "He put the entire group in the same back row",
+        "He put Jimmy and Nico next to each other",
+        "He let Jimmy choose where everyone else would sit"
       ],
       "answer": [
         1
       ],
-      "explanation": "Furniture and footwear were within the established rules. A Christmas tree was apparently a different level.",
+      "explanation": "The group got a seating chart. Jimmy and Nico still got each other.",
       "receipts": [
         {
-          "sender": "Ronan",
-          "date": "2024-12-11",
-          "text": "You can doordash a christmas tree in boston"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-12-11",
-          "text": "I’ve doordashed a small office chair and a pair of shoes but a christmas tree is insane 😭"
+          "sender": "Jimmy",
+          "date": "2024-10-13",
+          "text": "I just remember when our group was loud and Audrey friend group so cotton gave us assigned seats but bro put me and nico next to each other"
         }
       ]
     },
     {
-      "id": "zach-belongings-scavenger-hunt",
+      "id": "jacky-dream-band-no-instrument",
       "kind": "single",
-      "category": "Cong Logistics",
-      "title": "Some Assembly Required",
-      "prompt": "Zach got home with almost none of what he'd left with: Tyler had his backpack, Nico had his clothes, and Jon had his bike and speaker. What did Charlie call this?",
+      "category": "Check Your Equipment",
+      "title": "Ready for the Concert",
+      "prompt": "In Jacky's dream, he agreed to play with his old high-school band. What problem did he realize he'd overlooked?",
       "options": [
-        "A successful trial run for moving day",
-        "A new form of equipment rental",
-        "Making a scavenger hunt for himself"
+        "He'd practiced the wrong school's fight song",
+        "The concert was starting before his last class ended",
+        "He didn't own a horn anymore"
       ],
       "answer": [
         2
       ],
-      "explanation": "Zach's summary was ‘Fucking scattered.’ Charlie supplied the activity name.",
-      "receipts": [
-        {
-          "sender": "Zach",
-          "date": "2023-07-05",
-          "text": "Lol I came home last night with basically none of the things I left the house with yesterday 😂😂\nTyler has my backpack, nico has my clothes, Jon has my bike and speaker 😂😂😂😂"
-        },
-        {
-          "sender": "Zach",
-          "date": "2023-07-05",
-          "text": "Fucking scattered"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2023-07-05",
-          "text": "Making a scavenger hunt for yourself"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-cousins-what-is-dvd",
-      "kind": "single",
-      "category": "Ancient Media",
-      "title": "Explain the Disc",
-      "prompt": "Jimmy told his baby cousins he used to ask for games or DVDs for Christmas. What response made him feel old?",
-      "options": [
-        "They asked what a DVD was",
-        "They asked why he didn't just get the games delivered digitally",
-        "They wanted to know whether DVDs needed batteries"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "He was explaining asking for SpongeBob DVDs before streaming. The conversation needed to go back another step.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2024-12-31",
-          "text": "Explaining to my baby cousins that we used to ask for dvds of SpongeBob cuz streaming wasn’t a thing made me feel so old"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-12-31",
-          "text": "They were like “what’d you ask for for Christmas as a kid” and I said “games or dvds most times” and they like what’s a dvd"
-        }
-      ]
-    },
-    {
-      "id": "jacky-little-brother-cooking-lesson",
-      "kind": "single",
-      "category": "The Entire Tutorial",
-      "title": "He Has Given You the Tools",
-      "prompt": "Jacky asked his little brother to teach him how to cook. What instruction did he receive?",
-      "options": [
-        "‘Read the back of the box’",
-        "‘bruh just cook’",
-        "‘Watch me once and then you're on your own’"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The requested cooking lesson was delivered in three words.",
+      "explanation": "He'd accepted the gig before checking whether he still possessed the instrument required to do it.",
       "receipts": [
         {
           "sender": "Jacky",
-          "date": "2022-12-22",
-          "text": "I asked my little brother to teach me how to cook and this dude said bruh just cook 💀💀💀"
+          "date": "2022-12-29",
+          "text": "In my most recent dream I agreed to play with the high school band with Mr pocaro and then I realized I physically couldn’t because I don’t have a horn anymore"
         }
       ]
     },
     {
-      "id": "ben-dads-grind-poop-pictures",
+      "id": "nico-pee-drop-nostril-trajectory",
       "kind": "single",
-      "category": "Generational Progress",
-      "title": "They Built This for Us",
-      "prompt": "Ben compared what the Noodle dads were doing at their age with what the group was doing. What was the group's contribution to the next generation?",
+      "category": "Unfortunate Ballistics",
+      "title": "That Is Not the Landing Zone",
+      "prompt": "Nico said he was shaking off the last drips after peeing when one drop ‘rocket launched.’ Where did it land?",
       "options": [
-        "Building a detailed ranking of every local gas station",
-        "Training for an increasingly theoretical group marathon",
-        "Procrastinating and sending each other poop pictures"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The dads were grinding to build a better life. Zach's reply to the current situation: ‘That's the better life they saw for us.’",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2022-09-28",
-          "text": "Op how all noodle dads at our age were grinding to make a better life for themselves and their eventual children and we be procrastinating and sending poop pics to each other"
-        },
-        {
-          "sender": "Zach",
-          "date": "2022-09-28",
-          "text": "That’s the better life they saw for us"
-        }
-      ]
-    },
-    {
-      "id": "nathan-fnaf-nightmare-trailer-sleep",
-      "kind": "single",
-      "category": "Leave Them Asleep",
-      "title": "The Staff Accommodation",
-      "prompt": "In Nathan's FNAF-like nightmare, what did he discover when he went outside?",
-      "options": [
-        "A trailer where the animatronics were sleeping, until too much noise woke one",
-        "A second pizzeria where all the animatronics had ordinary day jobs",
-        "A parking lot where the animatronics were arguing over whose turn it was to drive"
+        "In his nostril",
+        "Inside his shirt collar",
+        "On the ceiling above the toilet"
       ],
       "answer": [
         0
       ],
-      "explanation": "Outside wasn't the escape route. The animatronics had a trailer, and disturbing them ended badly.",
+      "explanation": "Nico reported a trajectory that the normal bathroom routine really shouldn't involve.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2022-04-26",
-          "text": "I had a nightmare Abd it was like playing a fnaf gabe but when I went outside I saw a trailer that the animatronics were sleeping in but u made too much noise and one of them came after me Abd killed me"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2022-04-26",
-          "text": "End part was honestly weird as fuck"
+          "sender": "Nico",
+          "date": "2024-03-21",
+          "text": "I just went pee and I was shaking my cock to get the excess drips off and one drop rocket launched into my nostril"
         }
       ]
     },
     {
-      "id": "nico-lookup-minecraft-youtubers",
+      "id": "zach-weed-mix-pizza-app-manager-demo",
       "kind": "single",
-      "category": "Search Results Need Lore",
-      "title": "Close Enough, Apparently",
-      "prompt": "Nico posted a lookup response that couldn't find specific information about him in prominent sources. What did it offer instead?",
+      "category": "The Demo Version",
+      "title": "Same App, Different Ingredients",
+      "prompt": "Zach said he was making an app for weed mixes. What did he say it became when he showed it to his manager?",
       "options": [
-        "A list of unrelated people who had won regional cooking competitions",
-        "References to people associated with gaming communities, such as Minecraft YouTubers",
-        "A suggestion that he was probably a fictional character from an old forum"
+        "A recipe organizer for protein shakes",
+        "A pizza-ordering app",
+        "A coffee subscription calculator"
       ],
       "answer": [
         1
       ],
-      "explanation": "Nico followed the unhelpful lookup with ‘Hybrid MC💯💯.’",
+      "explanation": "The manager-facing version had a different set of toppings.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2024-12-05",
-          "text": "However, there are several references to individuals named Nico associated with various online communities, particularly in gaming and content creation, like Minecraft YouTubers."
-        },
-        {
-          "sender": "Nico",
-          "date": "2024-12-05",
-          "text": "Hybrid MC💯💯"
+          "sender": "Zach",
+          "date": "2022-04-04",
+          "text": "Making an app for making weed mixes but when I show it to my manager I just change it into pizza order making app😂😂"
         }
       ]
     },
     {
-      "id": "dimitri-ai-game-of-thrones-compression",
+      "id": "ben-football-no-communication-rule",
       "kind": "single",
-      "category": "The Watchlist Is Too Long",
-      "title": "Fix the Runtime",
-      "prompt": "What job did Dimitri want AI to do because he didn't want to watch all eight seasons of Game of Thrones?",
+      "category": "A New Rule for the League",
+      "title": "No Talking in the Huddle",
+      "prompt": "During a discussion about football's planned routes and play-calling, what rule did Ben think would make the game chaotic and entertaining?",
       "options": [
-        "Replace every political discussion with a diagram and a narrator",
-        "Make a version that followed only the dragons",
-        "Cut the show down to about two or three seasons"
+        "Nobody could be told what position they were playing",
+        "Every player had to announce their next move to the other team",
+        "No one was allowed to communicate"
       ],
       "answer": [
         2
       ],
-      "explanation": "The viewing commitment was the problem. Dimitri's proposed solution was to outsource a much shorter edit.",
+      "explanation": "The discussion was about getting a team to work as one moving thing. Ben proposed removing the communication entirely.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-04-28",
+          "text": "The whole team has to work as one moving thing and the quarterback and coach r like the play callers at the helm of that thing"
+        },
+        {
+          "sender": "Ben",
+          "date": "2022-04-28",
+          "text": "Lowkey football would be so chaotic and entertaining if no one was allowed to communicate"
+        }
+      ]
+    },
+    {
+      "id": "ronan-argument-one-hand-lat-pull-credential",
+      "kind": "single",
+      "category": "Debate Credentials",
+      "title": "Consider the Counterargument",
+      "prompt": "What did Ronan ask people to remember every time they argued with him?",
+      "options": [
+        "He could lat-pull 200 for five reps with one hand",
+        "He'd never lost a debate immediately after a leg workout",
+        "He could finish the argument before his next set started"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Ronan introduced a very specific gym credential into the debate process.",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2023-05-25",
+          "text": "Everytime someone argues with me remember i can lat pull 200 for 5 with one hand"
+        }
+      ]
+    },
+    {
+      "id": "charlie-mail-notifications-mark-all-read",
+      "kind": "single",
+      "category": "Inbox Maintenance",
+      "title": "A Small Backlog",
+      "prompt": "Charlie discovered that marking mail as read on his phone also cleared the linked Gmail account. How big was the backlog he decided to clear?",
+      "options": [
+        "About 800 notifications, all from one group project",
+        "About 32,000 notifications, making his phone struggle for ten minutes",
+        "About 120 notifications, which returned as soon as he opened Gmail"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "This wasn't a quick swipe away. Charlie described his phone laboring through the mass mark-as-read operation.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2024-09-16",
+          "text": "Side note, did u know if u mark as read in the mail app, ur associated gmail account also gets marked as read, I just removed the 32k notifications after my phone wanted to kill itself for 10 mins trying to mark read everything"
+        }
+      ]
+    },
+    {
+      "id": "dimitri-bug-kill-carcass-confirmation",
+      "kind": "single",
+      "category": "Verify the Elimination",
+      "title": "He Needs Confirmation",
+      "prompt": "Why did Dimitri say he hated killing a bug and then being unable to find it?",
+      "options": [
+        "He wanted to identify the species before cleaning up",
+        "He needed to show someone it hadn't been a piece of lint",
+        "He wanted to see the carcass and confirm the kill"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "A disappearing bug didn't count as a satisfying result. Dimitri wanted the confirmed kill.",
       "receipts": [
         {
           "sender": "Dimitri",
-          "date": "2025-02-04",
-          "text": "Bruh ai needs to cut down game of thrones into like 2-3 seasons I just don’t wanna watch all 8"
+          "date": "2024-10-21",
+          "text": "Bruh I hate when you kill a bug and then u can’t find the carcass like I’m tryna see the confirmed kill"
         }
       ]
     },
     {
-      "id": "jacky-weekend-bathroom-preparation",
+      "id": "nico-otto-fed-status-loop",
       "kind": "single",
-      "category": "Weekend Preparation",
-      "title": "He Is Saving Something Up",
-      "prompt": "How did Jacky propose preparing for the weekend so he could ‘destroy one of your bathrooms again’?",
+      "category": "The Status Update Didn't Land",
+      "title": "Has Anyone Fed Otto?",
+      "prompt": "In Nico's written reenactment, he said ‘ok’ to feeding Otto and then ‘I just did.’ What happened next?",
       "options": [
-        "Hold in his poop from Friday until they left on Sunday",
-        "Eat only the spiciest food on every menu they visited",
-        "Bring his own plunger and announce himself as the plumbing inspector"
+        "The family kept asking whether anyone had fed Otto",
+        "Someone accused him of feeding the wrong dog",
+        "Otto immediately carried the full bowl into another room"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jimmy immediately tried to redirect the plan away from his own bathroom. Jacky's closing line was ‘All my cloggas in miamiiii!!!!!’",
+      "explanation": "Nico's completed-task report never seemed to update the household's version of events.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2024-03-06",
-          "text": "If I hold in my poop on Friday, then by the time we leave on Sunday I can destroy one of your bathrooms again"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-03-06",
-          "text": "If you do make sure its cam and Ethan’s not me and Andrews"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2024-03-06",
-          "text": "All my cloggas in miamiiii!!!!!"
+          "sender": "Nico",
+          "date": "2023-01-05",
+          "text": "Emilio: “someone feed Otto”\nMe: “ok”\nEmilio: “someone feed Otto”\nMe: “I just did”\nEmilio: “did someone feed Otto”\nKathy: “did anyone feed Otto”"
         }
       ]
     }
