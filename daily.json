@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "edition": 44,
+  "date": "2026-12-20",
+  "edition": 45,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,247 +9,287 @@
   },
   "questions": [
     {
-      "id": "nathan-furniture-pickup-foosball-challenge",
+      "id": "nathan-piranha-whale-megalodon-battle-plan",
       "kind": "single",
-      "category": "An Unexpected Side Quest",
-      "title": "The Table Was Staying",
-      "prompt": "According to Nathan, a guy who came to collect furniture spotted his foosball table and said he could beat him. How did Nathan say that challenge went?",
+      "category": "Napoleon of the Aquarium",
+      "title": "Focus the Orcas",
+      "prompt": "During the animal battle debate, Jacky asked what Nathan would do about killer whales. What was Nathan's tactical response?",
       "options": [
-        "Nathan destroyed him",
-        "They kept tying until the other movers demanded they leave",
-        "Nathan lost and tried to add the table to the pickup"
+        "Focus the orcas with the megalodon",
+        "Keep the piranhas in reserve until the whales got tired",
+        "Have the whale swallow the megalodon first"
       ],
       "answer": [
         0
       ],
-      "explanation": "The furniture visit acquired a competitive side quest. Nathan described it as a ‘Fun interaction fr.’",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-06-28",
-          "text": "Then they saw my fuzbol table and one guy thought he could whoop my ass so I destroyed him"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-06-28",
-          "text": "Fun interaction fr"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-06-28",
-          "text": "Then they saw my fuzbol table and said I’ll whoop yur ass"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-nico-assigned-seats-failed-containment",
-      "kind": "single",
-      "category": "Classroom Containment",
-      "title": "Excellent Seating Plan",
-      "prompt": "Jimmy remembered Mr. Cotton using assigned seats because their group was too loud. What detail undermined the plan?",
-      "options": [
-        "He put the entire group in the same back row",
-        "He put Jimmy and Nico next to each other",
-        "He let Jimmy choose where everyone else would sit"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The group got a seating chart. Jimmy and Nico still got each other.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2024-10-13",
-          "text": "I just remember when our group was loud and Audrey friend group so cotton gave us assigned seats but bro put me and nico next to each other"
-        }
-      ]
-    },
-    {
-      "id": "jacky-dream-band-no-instrument",
-      "kind": "single",
-      "category": "Check Your Equipment",
-      "title": "Ready for the Concert",
-      "prompt": "In Jacky's dream, he agreed to play with his old high-school band. What problem did he realize he'd overlooked?",
-      "options": [
-        "He'd practiced the wrong school's fight song",
-        "The concert was starting before his last class ended",
-        "He didn't own a horn anymore"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "He'd accepted the gig before checking whether he still possessed the instrument required to do it.",
+      "explanation": "Ronan had to remind him that he was supposed to pick the best one. This wasn't a Napoleon-style battle with an entire army.",
       "receipts": [
         {
           "sender": "Jacky",
-          "date": "2022-12-29",
-          "text": "In my most recent dream I agreed to play with the high school band with Mr pocaro and then I realized I physically couldn’t because I don’t have a horn anymore"
-        }
-      ]
-    },
-    {
-      "id": "nico-pee-drop-nostril-trajectory",
-      "kind": "single",
-      "category": "Unfortunate Ballistics",
-      "title": "That Is Not the Landing Zone",
-      "prompt": "Nico said he was shaking off the last drips after peeing when one drop ‘rocket launched.’ Where did it land?",
-      "options": [
-        "In his nostril",
-        "Inside his shirt collar",
-        "On the ceiling above the toilet"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nico reported a trajectory that the normal bathroom routine really shouldn't involve.",
-      "receipts": [
+          "date": "2024-08-17",
+          "text": "If killer whales are involved the piranhas ain’t doing shit"
+        },
         {
-          "sender": "Nico",
-          "date": "2024-03-21",
-          "text": "I just went pee and I was shaking my cock to get the excess drips off and one drop rocket launched into my nostril"
+          "sender": "Nathan",
+          "date": "2024-08-17",
+          "text": "Ok so I will focus the orcas with the megalodon"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-08-17",
+          "text": "Bro i think ur supposed to pick one that’s the best this aint some napoleon ahh battle"
         }
       ]
     },
     {
-      "id": "zach-weed-mix-pizza-app-manager-demo",
+      "id": "jimmy-elsa-unzipped-coat-cookie",
       "kind": "single",
-      "category": "The Demo Version",
-      "title": "Same App, Different Ingredients",
-      "prompt": "Zach said he was making an app for weed mixes. What did he say it became when he showed it to his manager?",
+      "category": "The Pocket Wasn't Secure",
+      "title": "She Found the Emergency Snack",
+      "prompt": "What did Elsa manage to get out of Jimmy's winter coat while he was at work?",
       "options": [
-        "A recipe organizer for protein shakes",
-        "A pizza-ordering app",
-        "A coffee subscription calculator"
+        "A sandwich wrapped inside a spare pair of gloves",
+        "A cookie in a Ziploc bag, after unzipping the chest pocket",
+        "A bag of chips he'd hidden in the inside lining"
       ],
       "answer": [
         1
       ],
-      "explanation": "The manager-facing version had a different set of toppings.",
+      "explanation": "Jimmy had forgotten the cookie was in there. Elsa found it, opened the pocket and ate it.",
       "receipts": [
         {
-          "sender": "Zach",
-          "date": "2022-04-04",
-          "text": "Making an app for making weed mixes but when I show it to my manager I just change it into pizza order making app😂😂"
+          "sender": "Jimmy",
+          "date": "2025-03-29",
+          "text": "When I was at work Elsa took my winter coat and unzipped the chest pocket on it and took out a cookie in a ziploc bag (I forgot it was in there) and ate it"
         }
       ]
     },
     {
-      "id": "ben-football-no-communication-rule",
+      "id": "nico-steelers-metal-not-theft",
       "kind": "single",
-      "category": "A New Rule for the League",
-      "title": "No Talking in the Huddle",
-      "prompt": "During a discussion about football's planned routes and play-calling, what rule did Ben think would make the game chaotic and entertaining?",
+      "category": "A Longstanding Misunderstanding",
+      "title": "Different Kind of Taking",
+      "prompt": "What did Nico finally realize about the name ‘Steelers’?",
       "options": [
-        "Nobody could be told what position they were playing",
-        "Every player had to announce their next move to the other team",
-        "No one was allowed to communicate"
+        "It referred to a train company, rather than the players' uniforms",
+        "It was the owner's surname, rather than a type of job",
+        "It meant steel the metal, not steal as in taking something"
       ],
       "answer": [
         2
       ],
-      "explanation": "The discussion was about getting a team to work as one moving thing. Ben proposed removing the communication entirely.",
+      "explanation": "Jimmy pointed out that Pittsburgh did have another team whose name referenced stealing. Nico had assigned that idea to the wrong sport.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2022-04-28",
-          "text": "The whole team has to work as one moving thing and the quarterback and coach r like the play callers at the helm of that thing"
+          "sender": "Nico",
+          "date": "2024-09-11",
+          "text": "It took 22 years for me to realized Steelers mean steel like the metal not steal as in take something"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2024-09-11",
+          "text": "Funny enough Nico Pittsburgh does have a team that’s a reference to stealing"
+        }
+      ]
+    },
+    {
+      "id": "ben-jimmy-contact-reconstruction-counterplan",
+      "kind": "single",
+      "category": "Contact Management",
+      "title": "A Different Phone Project",
+      "prompt": "Jimmy wanted to delete everyone's contact names and work out who was who. What competing project did Ben propose?",
+      "options": [
+        "Take everyone's phones and block Jimmy on all of them",
+        "Rename every contact Jimmy so the puzzle would be impossible",
+        "Give Jimmy a different nickname on each person's phone"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Jimmy proposed a recognition challenge. Ben proposed removing the need for anyone to recognize Jimmy at all.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2022-11-10",
+          "text": "I kinda wanna remove my contacts for everyone in chat and piece together who’s who"
         },
         {
           "sender": "Ben",
-          "date": "2022-04-28",
-          "text": "Lowkey football would be so chaotic and entertaining if no one was allowed to communicate"
+          "date": "2022-11-10",
+          "text": "I kinda wanna steal everyone’s phones, block jimmy’s number on them, remove his contact and remove him from chat"
         }
       ]
     },
     {
-      "id": "ronan-argument-one-hand-lat-pull-credential",
+      "id": "dimitri-professor-own-readings-promotion",
       "kind": "single",
-      "category": "Debate Credentials",
-      "title": "Consider the Counterargument",
-      "prompt": "What did Ronan ask people to remember every time they argued with him?",
+      "category": "Assigned Promotion",
+      "title": "The Author Is Available for Questions",
+      "prompt": "While grinding a final, why did Dimitri say his professor was promoting himself too much?",
       "options": [
-        "He could lat-pull 200 for five reps with one hand",
-        "He'd never lost a debate immediately after a leg workout",
-        "He could finish the argument before his next set started"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Ronan introduced a very specific gym credential into the debate process.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2023-05-25",
-          "text": "Everytime someone argues with me remember i can lat pull 200 for 5 with one hand"
-        }
-      ]
-    },
-    {
-      "id": "charlie-mail-notifications-mark-all-read",
-      "kind": "single",
-      "category": "Inbox Maintenance",
-      "title": "A Small Backlog",
-      "prompt": "Charlie discovered that marking mail as read on his phone also cleared the linked Gmail account. How big was the backlog he decided to clear?",
-      "options": [
-        "About 800 notifications, all from one group project",
-        "About 32,000 notifications, making his phone struggle for ten minutes",
-        "About 120 notifications, which returned as soon as he opened Gmail"
+        "Every essay prompt included a link to the professor's podcast",
+        "Most of the readings he had to use were written by the professor",
+        "The bibliography had to start with a review of the professor's latest book"
       ],
       "answer": [
         1
       ],
-      "explanation": "This wasn't a quick swipe away. Charlie described his phone laboring through the mass mark-as-read operation.",
+      "explanation": "Dimitri estimated that about eighty percent of the required essay readings came from the professor himself.",
       "receipts": [
         {
-          "sender": "Charlie",
-          "date": "2024-09-16",
-          "text": "Side note, did u know if u mark as read in the mail app, ur associated gmail account also gets marked as read, I just removed the 32k notifications after my phone wanted to kill itself for 10 mins trying to mark read everything"
+          "sender": "Dimitri",
+          "date": "2022-12-17",
+          "text": "Grinding a final rn lol"
+        },
+        {
+          "sender": "Dimitri",
+          "date": "2022-12-17",
+          "text": "Like 80 % of the readings I have to use in the essays are from the prof lol he promoting himself too much"
         }
       ]
     },
     {
-      "id": "dimitri-bug-kill-carcass-confirmation",
+      "id": "charlie-jimmy-random-meme-control-test",
       "kind": "single",
-      "category": "Verify the Elimination",
-      "title": "He Needs Confirmation",
-      "prompt": "Why did Dimitri say he hated killing a bug and then being unable to find it?",
+      "category": "Memic Research",
+      "title": "A Controlled Experiment",
+      "prompt": "How did Charlie propose finding out ‘once and for all’ whether Jimmy was funny?",
       "options": [
-        "He wanted to identify the species before cleaning up",
-        "He needed to show someone it hadn't been a piece of lint",
-        "He wanted to see the carcass and confirm the kill"
+        "Have everyone rank Jimmy's memes without seeing who sent them",
+        "Make Jimmy explain his last ten memes before anyone could react",
+        "Give Jimmy a random meme to post and see whether anyone laughed"
       ],
       "answer": [
         2
       ],
-      "explanation": "A disappearing bug didn't count as a satisfying result. Dimitri wanted the confirmed kill.",
+      "explanation": "Charlie announced research into the systematic effects of Jimmy's meme scores, then offered a remarkably conclusive interpretation of one test.",
       "receipts": [
         {
-          "sender": "Dimitri",
-          "date": "2024-10-21",
-          "text": "Bruh I hate when you kill a bug and then u can’t find the carcass like I’m tryna see the confirmed kill"
+          "sender": "Charlie",
+          "date": "2023-08-10",
+          "text": "Let’s do memic research into the systematic effects of Jimmy’s meme scores based on various subjects"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2023-08-10",
+          "text": "Someone send jimmy a random meme to send to chat and if no one laughs at it we will know once and for all jimmy is not funny"
         }
       ]
     },
     {
-      "id": "nico-otto-fed-status-loop",
+      "id": "jacky-pokemon-go-chat-hobart-takeover",
       "kind": "single",
-      "category": "The Status Update Didn't Land",
-      "title": "Has Anyone Fed Otto?",
-      "prompt": "In Nico's written reenactment, he said ‘ok’ to feeding Otto and then ‘I just did.’ What happened next?",
+      "category": "Group Chat Succession",
+      "title": "The Chat Has New Management",
+      "prompt": "What did Jacky say had happened to their Pokémon Go group chat?",
       "options": [
-        "The family kept asking whether anyone had fed Otto",
-        "Someone accused him of feeding the wrong dog",
-        "Otto immediately carried the full bowl into another room"
+        "It had slowly been usurped and turned into a Hobart Pokémon Go chat",
+        "It had become a planning chat for a gym nobody could reach",
+        "Everyone had stopped catching Pokémon and only posted egg-hatching screenshots"
       ],
       "answer": [
         0
       ],
-      "explanation": "Nico's completed-task report never seemed to update the household's version of events.",
+      "explanation": "The chat still had Pokémon Go in its purpose. The people it belonged to had gradually changed.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2023-01-05",
-          "text": "Emilio: “someone feed Otto”\nMe: “ok”\nEmilio: “someone feed Otto”\nMe: “I just did”\nEmilio: “did someone feed Otto”\nKathy: “did anyone feed Otto”"
+          "sender": "Jacky",
+          "date": "2023-04-05",
+          "text": "It’s so funny our Pokémon go gc slowly got usurped and turned into Hobart Pokémon go gc"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2023-04-05",
+          "text": "That was op"
+        }
+      ]
+    },
+    {
+      "id": "zach-office-series-finale-before-beginning",
+      "kind": "single",
+      "category": "A Novel Viewing Order",
+      "title": "Start with the Ending",
+      "prompt": "How did Zach say he first got into The Office?",
+      "options": [
+        "He watched all the cold opens before trying a full episode",
+        "He watched season nine and the finale with his parents, then started from the beginning",
+        "He watched the UK version and jumped straight to the last US season"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The finale wasn't the end of his viewing. It was what sold him on going back to episode one.",
+      "receipts": [
+        {
+          "sender": "Zach",
+          "date": "2024-08-02",
+          "text": "The first season of the office I watched actually was season 9 cuz my parents were watching it and I actually watched finale and everything fell in love with it and THEN I went back and started from beginning"
+        }
+      ]
+    },
+    {
+      "id": "nathan-always-sunny-airpods-work-call",
+      "kind": "single",
+      "category": "Check the Audio Output",
+      "title": "The Call Could Hear That",
+      "prompt": "Nathan resumed Always Sunny while studying near someone on a work call. What had he forgotten to do?",
+      "options": [
+        "Turn off the subtitles that were covering the shared screen",
+        "Pause the episode before the next meeting began",
+        "Switch his AirPods from his laptop to the phone playing the episode"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Dennis's line about ‘the entrance of a man's penis’ came out loud and clear. Nathan thought the person on the call might have heard it too.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2024-11-05",
+          "text": "I’m doing hw at Nina’s while she’s working from home and while she was on a call I resumed my always sunny in Philly episode but forgot to switch my AirPods from my laptop to my phone"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-11-05",
+          "text": "So she and maybe the person she’s on call with heard Dennis say “for the entrance of a man’s penis” loud and clear"
+        }
+      ]
+    },
+    {
+      "id": "jacky-rots-novel-rosetta-stone",
+      "kind": "single",
+      "category": "The New Civilization Needs Sources",
+      "title": "Preserve This One in Stone",
+      "prompt": "During Jacky's riff about burning the books and starting a new timeline, what did he want inscribed in stone as a Rosetta Stone for ancient texts?",
+      "options": [
+        "The Revenge of the Sith novelization",
+        "A printed transcript of the entire Noodle chat",
+        "The instruction booklet from his first Star Wars game"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Jacky was making a new constitution and mythology, but Star Wars was staying. The novelization would be the translation reference.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2025-01-24",
+          "text": "New constitution new mythology everything"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-01-24",
+          "text": "Actually we’re keeping Star Wars the new earth timeline is 144 ABY thats when I reset the timeline"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-01-24",
+          "text": "ROTS novelization will be inscribed in stone we’ll use it as reference to translate the ancient texts"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-01-24",
+          "text": "It’ll be our Rosetta Stone"
         }
       ]
     }
