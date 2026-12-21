@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "edition": 45,
+  "date": "2026-12-21",
+  "edition": 46,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,287 +9,312 @@
   },
   "questions": [
     {
-      "id": "nathan-piranha-whale-megalodon-battle-plan",
+      "id": "ben-economics-authority-without-explanation",
       "kind": "single",
-      "category": "Napoleon of the Aquarium",
-      "title": "Focus the Orcas",
-      "prompt": "During the animal battle debate, Jacky asked what Nathan would do about killer whales. What was Nathan's tactical response?",
+      "category": "Credentials Supplied",
+      "title": "You're Wrong, Though",
+      "prompt": "Ben entered the US-dollar discussion armed with an economics class and a business major. What did his rebuttal actually establish?",
       "options": [
-        "Focus the orcas with the megalodon",
-        "Keep the piranhas in reserve until the whales got tired",
-        "Have the whale swallow the megalodon first"
+        "He couldn't explain why they were wrong or what was right, but they were wrong",
+        "He had checked the exchange rate and everyone had used the wrong currency",
+        "He had the right answer saved in slides he couldn't open"
       ],
       "answer": [
         0
       ],
-      "explanation": "Ronan had to remind him that he was supposed to pick the best one. This wasn't a Napoleon-style battle with an entire army.",
+      "explanation": "The credentials were available. The explanation was not. Charlie answered ‘Ok’ and Ben followed with 🤬.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2024-08-17",
-          "text": "If killer whales are involved the piranhas ain’t doing shit"
+          "sender": "Ben",
+          "date": "2023-08-23",
+          "text": "Also whoever was having the US dollar conversation you’re wrong because I took an economics class once and am a business major and i dont know how to explain how you’re wrong and what the real answer is but you’re wrong."
         },
         {
-          "sender": "Nathan",
-          "date": "2024-08-17",
-          "text": "Ok so I will focus the orcas with the megalodon"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-08-17",
-          "text": "Bro i think ur supposed to pick one that’s the best this aint some napoleon ahh battle"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-elsa-unzipped-coat-cookie",
-      "kind": "single",
-      "category": "The Pocket Wasn't Secure",
-      "title": "She Found the Emergency Snack",
-      "prompt": "What did Elsa manage to get out of Jimmy's winter coat while he was at work?",
-      "options": [
-        "A sandwich wrapped inside a spare pair of gloves",
-        "A cookie in a Ziploc bag, after unzipping the chest pocket",
-        "A bag of chips he'd hidden in the inside lining"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Jimmy had forgotten the cookie was in there. Elsa found it, opened the pocket and ate it.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2025-03-29",
-          "text": "When I was at work Elsa took my winter coat and unzipped the chest pocket on it and took out a cookie in a ziploc bag (I forgot it was in there) and ate it"
-        }
-      ]
-    },
-    {
-      "id": "nico-steelers-metal-not-theft",
-      "kind": "single",
-      "category": "A Longstanding Misunderstanding",
-      "title": "Different Kind of Taking",
-      "prompt": "What did Nico finally realize about the name ‘Steelers’?",
-      "options": [
-        "It referred to a train company, rather than the players' uniforms",
-        "It was the owner's surname, rather than a type of job",
-        "It meant steel the metal, not steal as in taking something"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Jimmy pointed out that Pittsburgh did have another team whose name referenced stealing. Nico had assigned that idea to the wrong sport.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2024-09-11",
-          "text": "It took 22 years for me to realized Steelers mean steel like the metal not steal as in take something"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-09-11",
-          "text": "Funny enough Nico Pittsburgh does have a team that’s a reference to stealing"
-        }
-      ]
-    },
-    {
-      "id": "ben-jimmy-contact-reconstruction-counterplan",
-      "kind": "single",
-      "category": "Contact Management",
-      "title": "A Different Phone Project",
-      "prompt": "Jimmy wanted to delete everyone's contact names and work out who was who. What competing project did Ben propose?",
-      "options": [
-        "Take everyone's phones and block Jimmy on all of them",
-        "Rename every contact Jimmy so the puzzle would be impossible",
-        "Give Jimmy a different nickname on each person's phone"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Jimmy proposed a recognition challenge. Ben proposed removing the need for anyone to recognize Jimmy at all.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2022-11-10",
-          "text": "I kinda wanna remove my contacts for everyone in chat and piece together who’s who"
+          "sender": "Charlie",
+          "date": "2023-08-23",
+          "text": "Ok"
         },
         {
           "sender": "Ben",
-          "date": "2022-11-10",
-          "text": "I kinda wanna steal everyone’s phones, block jimmy’s number on them, remove his contact and remove him from chat"
+          "date": "2023-08-23",
+          "text": "🤬"
         }
       ]
     },
     {
-      "id": "dimitri-professor-own-readings-promotion",
+      "id": "nico-martian-specific-planet-realization",
       "kind": "single",
-      "category": "Assigned Promotion",
-      "title": "The Author Is Available for Questions",
-      "prompt": "While grinding a final, why did Dimitri say his professor was promoting himself too much?",
+      "category": "Alien Classification",
+      "title": "There Was a Clue in the Name",
+      "prompt": "What did a video finally make Nico realize about the word ‘Martian’?",
       "options": [
-        "Every essay prompt included a link to the professor's podcast",
-        "Most of the readings he had to use were written by the professor",
-        "The bibliography had to start with a review of the professor's latest book"
+        "It referred to any alien that looked human",
+        "It meant an alien specifically from Mars, rather than any alien",
+        "It meant a human who had moved to another planet"
       ],
       "answer": [
         1
       ],
-      "explanation": "Dimitri estimated that about eighty percent of the required essay readings came from the professor himself.",
+      "explanation": "Nico had been using a planet-specific word as the general category. Jacky's immediate response was ‘R u fr’.",
       "receipts": [
         {
-          "sender": "Dimitri",
-          "date": "2022-12-17",
-          "text": "Grinding a final rn lol"
+          "sender": "Nico",
+          "date": "2025-01-13",
+          "text": "Bruh I am actually dumb as fuck that video just made me realize that the word Martian didn’t just mean alien but it meant an alien specifically from mars"
         },
         {
-          "sender": "Dimitri",
-          "date": "2022-12-17",
-          "text": "Like 80 % of the readings I have to use in the essays are from the prof lol he promoting himself too much"
+          "sender": "Jacky",
+          "date": "2025-01-13",
+          "text": "R u fr"
         }
       ]
     },
     {
-      "id": "charlie-jimmy-random-meme-control-test",
+      "id": "nathan-mutual-trombone-copying-baritone-memory",
       "kind": "single",
-      "category": "Memic Research",
-      "title": "A Controlled Experiment",
-      "prompt": "How did Charlie propose finding out ‘once and for all’ whether Jimmy was funny?",
+      "category": "The Band Had No Original Source",
+      "title": "I Was Copying You",
+      "prompt": "Nathan relayed a trombone player's story that reminded him of Nico's baritone section. What happened when the player admitted he'd copied his neighbor all year?",
       "options": [
-        "Have everyone rank Jimmy's memes without seeing who sent them",
-        "Make Jimmy explain his last ten memes before anyone could react",
-        "Give Jimmy a random meme to post and see whether anyone laughed"
+        "The neighbor admitted he'd been reading the wrong instrument's part",
+        "The neighbor revealed he'd never learned to read music",
+        "The neighbor said he'd been copying him too"
       ],
       "answer": [
         2
       ],
-      "explanation": "Charlie announced research into the systematic effects of Jimmy's meme scores, then offered a remarkably conclusive interpretation of one test.",
+      "explanation": "A full year of reciprocal confidence. Nico's response to the band comparison was ‘Bruh I swear everyone did it’.",
       "receipts": [
         {
-          "sender": "Charlie",
-          "date": "2023-08-10",
-          "text": "Let’s do memic research into the systematic effects of Jimmy’s meme scores based on various subjects"
+          "sender": "Nathan",
+          "date": "2024-09-30",
+          "text": "Nico yesterday McKaig told me “I played trombone for a year and at the end of the year when I told the guy next to me that I was copying him the whole time he said no way I was copying you” and it reminded me of the entire baritone section with u in it in our band lol"
         },
         {
-          "sender": "Charlie",
-          "date": "2023-08-10",
-          "text": "Someone send jimmy a random meme to send to chat and if no one laughs at it we will know once and for all jimmy is not funny"
+          "sender": "Nico",
+          "date": "2024-09-30",
+          "text": "Bruh I swear everyone did it"
         }
       ]
     },
     {
-      "id": "jacky-pokemon-go-chat-hobart-takeover",
+      "id": "jimmy-costco-aj-big-justice-business-origin",
       "kind": "single",
-      "category": "Group Chat Succession",
-      "title": "The Chat Has New Management",
-      "prompt": "What did Jacky say had happened to their Pokémon Go group chat?",
+      "category": "The Warehouse Has Branched Out",
+      "title": "More Than a Filming Location",
+      "prompt": "In Jimmy's AJ and Big Justice riff, what new milestone had Costco supposedly reached?",
       "options": [
-        "It had slowly been usurped and turned into a Hobart Pokémon Go chat",
-        "It had become a planning chat for a gym nobody could reach",
-        "Everyone had stopped catching Pokémon and only posted egg-hatching screenshots"
+        "Becoming a successful business beyond just being the place those two go",
+        "Selling enough hot dogs to afford its first actual warehouse",
+        "Launching its own AJ and Big Justice line of frozen meals"
       ],
       "answer": [
         0
       ],
-      "explanation": "The chat still had Pokémon Go in its purpose. The people it belonged to had gradually changed.",
+      "explanation": "Nathan felt Costco was already pretty successful. Ronan compared Jimmy's logic to saying Travis Kelce made Taylor Swift famous.",
       "receipts": [
         {
+          "sender": "Jimmy",
+          "date": "2024-12-05",
+          "text": "Not only that but now Costco has become a successful business in its own right instead of just the place AJ and Big Justice go to"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-12-05",
+          "text": "I feel like Costco is already pretty successful 😭"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-12-05",
+          "text": "That’s like the mfs that say travis kelce made taylor swift famous"
+        }
+      ]
+    },
+    {
+      "id": "charlie-nathan-morning-human-instruction-paragraph",
+      "kind": "single",
+      "category": "Morning Instructions",
+      "title": "Before You Begin Being a Person",
+      "prompt": "What morning routine did Charlie ask Nathan if he needed just to function as a human being?",
+      "options": [
+        "A phone alarm announcing which day of the week it was",
+        "Reading a paragraph that reminded him how to do it",
+        "Calling someone in chat to approve his first decision"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Nathan answered ‘Um no?’ with three laughing emojis. Charlie had apparently imagined a daily refresher on being human.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2022-11-03",
+          "text": "Nathan when you wake up each morning do you have to read a paragraph to remember how to function as a human being"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2022-11-03",
+          "text": "Um no? 😂😂😂"
+        }
+      ]
+    },
+    {
+      "id": "jacky-proof-request-deleted-chat-storage",
+      "kind": "single",
+      "category": "The Evidence Has Been Cleared",
+      "title": "Find Your Own Proof",
+      "prompt": "When Nathan kept demanding proof during the narration argument, what obstacle did Jacky reveal to looking up the old messages?",
+      "options": [
+        "He'd saved screenshots but cropped out all the names",
+        "His chat search only returned Nathan saying ‘Proof’",
+        "He'd deleted the chat to make space on his phone"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Jacky was too lazy to dig it up, and the local archive was gone anyway. He later offered the four laughs on his message as proof enough.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2024-08-22",
+          "text": "Dude proof"
+        },
+        {
           "sender": "Jacky",
-          "date": "2023-04-05",
-          "text": "It’s so funny our Pokémon go gc slowly got usurped and turned into Hobart Pokémon go gc"
+          "date": "2024-08-22",
+          "text": "Find your own proof I’m too lazy to dig it up also bruh I deleted chat recently to make space on my phone"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2024-08-22",
+          "text": "You want proof nathan? You rly want proof my big booty ass dawg? I got 4 laughs on my message thats proof enough"
+        }
+      ]
+    },
+    {
+      "id": "nathan-seesaw-launch-followed-by-stings",
+      "kind": "single",
+      "category": "The Landing Wasn't the End",
+      "title": "A Second Phase of the Encounter",
+      "prompt": "Nathan recalled his dad catapulting him off a seesaw as a child. What happened just after he landed and sat up?",
+      "options": [
+        "He got stung four times in five seconds",
+        "The seesaw swung back and launched his shoe into a tree",
+        "His dad asked him to get back on so they could try again"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Nathan's account went from being vaulted into the air to landing on hard dirt to getting stung. He said he hated bees for a while afterward.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2024-07-26",
+          "text": "Lmaoooo I mean my dad used his weight to catapult me off a seesaw when I was like 6 and it knocked a verse best inside of it loose so after being vaulted 6 ft in the air and landing on hard dirt I sit up only to get stung 4 times in 5 seconds"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-07-26",
+          "text": "I was screaming “I’m gonna die” and shit I hated bees for a while after that"
+        }
+      ]
+    },
+    {
+      "id": "ben-imaginary-charlie-financial-advisor-ftx",
+      "kind": "single",
+      "category": "Retirement Planning with Chuckles",
+      "title": "Your Savings Are in Good Hands",
+      "prompt": "Ben imagined walking into a financial advisor's office and finding Charlie behind the desk. What investment pitch did he put in Charlie's mouth?",
+      "options": [
+        "Putting the entire retirement fund into collectible LEGO",
+        "Calling FTX a very safe investment right now",
+        "Buying every stock alphabetically so none were excluded"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Jimmy said he'd give Charlie his money off rip. Ben then supplied the reassuring FTX recommendation.",
+      "receipts": [
+        {
+          "sender": "Ben",
+          "date": "2022-12-05",
+          "text": "Imagine going in to see a financial advisor to invest your retirement savings and Charlie is sitting at the desk when you walk in the office"
         },
         {
           "sender": "Jimmy",
-          "date": "2023-04-05",
-          "text": "That was op"
-        }
-      ]
-    },
-    {
-      "id": "zach-office-series-finale-before-beginning",
-      "kind": "single",
-      "category": "A Novel Viewing Order",
-      "title": "Start with the Ending",
-      "prompt": "How did Zach say he first got into The Office?",
-      "options": [
-        "He watched all the cold opens before trying a full episode",
-        "He watched season nine and the finale with his parents, then started from the beginning",
-        "He watched the UK version and jumped straight to the last US season"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The finale wasn't the end of his viewing. It was what sold him on going back to episode one.",
-      "receipts": [
+          "date": "2022-12-05",
+          "text": "I’d just give him my money off rip"
+        },
         {
-          "sender": "Zach",
-          "date": "2024-08-02",
-          "text": "The first season of the office I watched actually was season 9 cuz my parents were watching it and I actually watched finale and everything fell in love with it and THEN I went back and started from beginning"
+          "sender": "Ben",
+          "date": "2022-12-05",
+          "text": "“Sir FTX seems like a very safe investment rn”"
         }
       ]
     },
     {
-      "id": "nathan-always-sunny-airpods-work-call",
+      "id": "ronan-typing-speed-group-chat-beefs",
       "kind": "single",
-      "category": "Check the Audio Output",
-      "title": "The Call Could Hear That",
-      "prompt": "Nathan resumed Always Sunny while studying near someone on a work call. What had he forgotten to do?",
+      "category": "Practical Training",
+      "title": "The Chat Was the Typing Course",
+      "prompt": "During the typing-test conversation, what did Ronan credit for his speed?",
       "options": [
-        "Turn off the subtitles that were covering the shared screen",
-        "Pause the episode before the next meeting began",
-        "Switch his AirPods from his laptop to the phone playing the episode"
+        "Practicing song lyrics so he could keep up with Carti",
+        "Turning autocorrect off to prepare for this exact test",
+        "Trying to get his point out before being interrupted in group-chat beefs"
       ],
       "answer": [
         2
       ],
-      "explanation": "Dennis's line about ‘the entrance of a man's penis’ came out loud and clear. Nathan thought the person on the call might have heard it too.",
+      "explanation": "The practice setting was Noodle arguments. Jacky also noted the three-second Wi-Fi delay that could make a message look like fresh instigation.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2024-11-05",
-          "text": "I’m doing hw at Nina’s while she’s working from home and while she was on a call I resumed my always sunny in Philly episode but forgot to switch my AirPods from my laptop to my phone"
+          "sender": "Nico",
+          "date": "2025-03-03",
+          "text": "POV me trying to keep up in a chat argument"
         },
         {
-          "sender": "Nathan",
-          "date": "2024-11-05",
-          "text": "So she and maybe the person she’s on call with heard Dennis say “for the entrance of a man’s penis” loud and clear"
+          "sender": "Jacky",
+          "date": "2025-03-03",
+          "text": "Don’t forget wifi delay of 3 seconds so message looks like an instigation to someone else"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-03-03",
+          "text": "Yeah honestly my speed def comes from trying to get my shit off before i get interrupted in gc beefs 😂"
         }
       ]
     },
     {
-      "id": "jacky-rots-novel-rosetta-stone",
+      "id": "jacky-noodle-rpg-jimmy-wretch-class",
       "kind": "single",
-      "category": "The New Civilization Needs Sources",
-      "title": "Preserve This One in Stone",
-      "prompt": "During Jacky's riff about burning the books and starting a new timeline, what did he want inscribed in stone as a Rosetta Stone for ancient texts?",
+      "category": "Choose Your Starting Class",
+      "title": "The Jimmy Build",
+      "prompt": "When Dimitri suggested everyone could have their own character class, what did Jacky nominate as the ‘Jimmy class’?",
       "options": [
-        "The Revenge of the Sith novelization",
-        "A printed transcript of the entire Noodle chat",
-        "The instruction booklet from his first Star Wars game"
+        "The Wretch: level-one stats across the board and starting naked",
+        "A merchant who begins rich but can't equip any weapons",
+        "A bard whose only starting ability is interrupting dialogue"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jacky was making a new constitution and mythology, but Star Wars was staying. The novelization would be the translation reference.",
+      "explanation": "Jacky borrowed the stripped-down FromSoftware starting class for the Noodle version. Nathan's review was one word: ‘Dang’.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2025-01-24",
-          "text": "New constitution new mythology everything"
+          "sender": "Dimitri",
+          "date": "2023-05-19",
+          "text": "Edited to “We would def all each be a class”"
         },
         {
           "sender": "Jacky",
-          "date": "2025-01-24",
-          "text": "Actually we’re keeping Star Wars the new earth timeline is 144 ABY thats when I reset the timeline"
+          "date": "2023-05-19",
+          "text": "In Elden ring and all the fromsoft games there are multiple starting classes with different stats there’s always a wretch class that has all level 1 stats and starts out naked if we were to do a system like that I think it would be the jimmy class"
         },
         {
-          "sender": "Jacky",
-          "date": "2025-01-24",
-          "text": "ROTS novelization will be inscribed in stone we’ll use it as reference to translate the ancient texts"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-01-24",
-          "text": "It’ll be our Rosetta Stone"
+          "sender": "Nathan",
+          "date": "2023-05-19",
+          "text": "Dang"
         }
       ]
     }
