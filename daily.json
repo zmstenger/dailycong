@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "edition": 46,
+  "date": "2026-12-22",
+  "edition": 47,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,312 +9,302 @@
   },
   "questions": [
     {
-      "id": "ben-economics-authority-without-explanation",
+      "id": "jimmy-hide-and-seek-bathroom-cover",
       "kind": "single",
-      "category": "Credentials Supplied",
-      "title": "You're Wrong, Though",
-      "prompt": "Ben entered the US-dollar discussion armed with an economics class and a business major. What did his rebuttal actually establish?",
+      "category": "The Hiding Spot Came with Plumbing",
+      "title": "Occupied Means Safe",
+      "prompt": "Jimmy needed the bathroom just as Sean started seeking in hide-and-seek. Why did Jimmy think he might be able to stay there until the game ended?",
       "options": [
-        "He couldn't explain why they were wrong or what was right, but they were wrong",
-        "He had checked the exchange rate and everyone had used the wrong currency",
-        "He had the right answer saved in slides he couldn't open"
+        "Sean passed the bathroom thinking someone else was using it",
+        "Sean had announced that bathrooms were off-limits to seekers",
+        "Jimmy had left his shoes sticking out of a different hiding spot"
       ],
       "answer": [
         0
       ],
-      "explanation": "The credentials were available. The explanation was not. Charlie answered ‘Ok’ and Ben followed with 🤬.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2023-08-23",
-          "text": "Also whoever was having the US dollar conversation you’re wrong because I took an economics class once and am a business major and i dont know how to explain how you’re wrong and what the real answer is but you’re wrong."
-        },
-        {
-          "sender": "Charlie",
-          "date": "2023-08-23",
-          "text": "Ok"
-        },
-        {
-          "sender": "Ben",
-          "date": "2023-08-23",
-          "text": "🤬"
-        }
-      ]
-    },
-    {
-      "id": "nico-martian-specific-planet-realization",
-      "kind": "single",
-      "category": "Alien Classification",
-      "title": "There Was a Clue in the Name",
-      "prompt": "What did a video finally make Nico realize about the word ‘Martian’?",
-      "options": [
-        "It referred to any alien that looked human",
-        "It meant an alien specifically from Mars, rather than any alien",
-        "It meant a human who had moved to another planet"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Nico had been using a planet-specific word as the general category. Jacky's immediate response was ‘R u fr’.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2025-01-13",
-          "text": "Bruh I am actually dumb as fuck that video just made me realize that the word Martian didn’t just mean alien but it meant an alien specifically from mars"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-01-13",
-          "text": "R u fr"
-        }
-      ]
-    },
-    {
-      "id": "nathan-mutual-trombone-copying-baritone-memory",
-      "kind": "single",
-      "category": "The Band Had No Original Source",
-      "title": "I Was Copying You",
-      "prompt": "Nathan relayed a trombone player's story that reminded him of Nico's baritone section. What happened when the player admitted he'd copied his neighbor all year?",
-      "options": [
-        "The neighbor admitted he'd been reading the wrong instrument's part",
-        "The neighbor revealed he'd never learned to read music",
-        "The neighbor said he'd been copying him too"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "A full year of reciprocal confidence. Nico's response to the band comparison was ‘Bruh I swear everyone did it’.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-09-30",
-          "text": "Nico yesterday McKaig told me “I played trombone for a year and at the end of the year when I told the guy next to me that I was copying him the whole time he said no way I was copying you” and it reminded me of the entire baritone section with u in it in our band lol"
-        },
-        {
-          "sender": "Nico",
-          "date": "2024-09-30",
-          "text": "Bruh I swear everyone did it"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-costco-aj-big-justice-business-origin",
-      "kind": "single",
-      "category": "The Warehouse Has Branched Out",
-      "title": "More Than a Filming Location",
-      "prompt": "In Jimmy's AJ and Big Justice riff, what new milestone had Costco supposedly reached?",
-      "options": [
-        "Becoming a successful business beyond just being the place those two go",
-        "Selling enough hot dogs to afford its first actual warehouse",
-        "Launching its own AJ and Big Justice line of frozen meals"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nathan felt Costco was already pretty successful. Ronan compared Jimmy's logic to saying Travis Kelce made Taylor Swift famous.",
+      "explanation": "The bathroom trip had become accidental camouflage. Jimmy asked chat whether he should just keep duking until the game was over; Ben answered ‘What’.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2024-12-05",
-          "text": "Not only that but now Costco has become a successful business in its own right instead of just the place AJ and Big Justice go to"
+          "date": "2023-07-17",
+          "text": "I had to take a dookie wookie wookie right as Sean started seeking in hide and seek but he passed the bathroom and he thinks someone else is occupying it so do I just stay in here duking until the game ends"
         },
-        {
-          "sender": "Nathan",
-          "date": "2024-12-05",
-          "text": "I feel like Costco is already pretty successful 😭"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-12-05",
-          "text": "That’s like the mfs that say travis kelce made taylor swift famous"
-        }
-      ]
-    },
-    {
-      "id": "charlie-nathan-morning-human-instruction-paragraph",
-      "kind": "single",
-      "category": "Morning Instructions",
-      "title": "Before You Begin Being a Person",
-      "prompt": "What morning routine did Charlie ask Nathan if he needed just to function as a human being?",
-      "options": [
-        "A phone alarm announcing which day of the week it was",
-        "Reading a paragraph that reminded him how to do it",
-        "Calling someone in chat to approve his first decision"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Nathan answered ‘Um no?’ with three laughing emojis. Charlie had apparently imagined a daily refresher on being human.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2022-11-03",
-          "text": "Nathan when you wake up each morning do you have to read a paragraph to remember how to function as a human being"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2022-11-03",
-          "text": "Um no? 😂😂😂"
-        }
-      ]
-    },
-    {
-      "id": "jacky-proof-request-deleted-chat-storage",
-      "kind": "single",
-      "category": "The Evidence Has Been Cleared",
-      "title": "Find Your Own Proof",
-      "prompt": "When Nathan kept demanding proof during the narration argument, what obstacle did Jacky reveal to looking up the old messages?",
-      "options": [
-        "He'd saved screenshots but cropped out all the names",
-        "His chat search only returned Nathan saying ‘Proof’",
-        "He'd deleted the chat to make space on his phone"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Jacky was too lazy to dig it up, and the local archive was gone anyway. He later offered the four laughs on his message as proof enough.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-08-22",
-          "text": "Dude proof"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2024-08-22",
-          "text": "Find your own proof I’m too lazy to dig it up also bruh I deleted chat recently to make space on my phone"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2024-08-22",
-          "text": "You want proof nathan? You rly want proof my big booty ass dawg? I got 4 laughs on my message thats proof enough"
-        }
-      ]
-    },
-    {
-      "id": "nathan-seesaw-launch-followed-by-stings",
-      "kind": "single",
-      "category": "The Landing Wasn't the End",
-      "title": "A Second Phase of the Encounter",
-      "prompt": "Nathan recalled his dad catapulting him off a seesaw as a child. What happened just after he landed and sat up?",
-      "options": [
-        "He got stung four times in five seconds",
-        "The seesaw swung back and launched his shoe into a tree",
-        "His dad asked him to get back on so they could try again"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nathan's account went from being vaulted into the air to landing on hard dirt to getting stung. He said he hated bees for a while afterward.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-07-26",
-          "text": "Lmaoooo I mean my dad used his weight to catapult me off a seesaw when I was like 6 and it knocked a verse best inside of it loose so after being vaulted 6 ft in the air and landing on hard dirt I sit up only to get stung 4 times in 5 seconds"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-07-26",
-          "text": "I was screaming “I’m gonna die” and shit I hated bees for a while after that"
-        }
-      ]
-    },
-    {
-      "id": "ben-imaginary-charlie-financial-advisor-ftx",
-      "kind": "single",
-      "category": "Retirement Planning with Chuckles",
-      "title": "Your Savings Are in Good Hands",
-      "prompt": "Ben imagined walking into a financial advisor's office and finding Charlie behind the desk. What investment pitch did he put in Charlie's mouth?",
-      "options": [
-        "Putting the entire retirement fund into collectible LEGO",
-        "Calling FTX a very safe investment right now",
-        "Buying every stock alphabetically so none were excluded"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Jimmy said he'd give Charlie his money off rip. Ben then supplied the reassuring FTX recommendation.",
-      "receipts": [
         {
           "sender": "Ben",
-          "date": "2022-12-05",
-          "text": "Imagine going in to see a financial advisor to invest your retirement savings and Charlie is sitting at the desk when you walk in the office"
+          "date": "2023-07-17",
+          "text": "What"
+        }
+      ]
+    },
+    {
+      "id": "nathan-cam-bramble-crown-olive-oil",
+      "kind": "single",
+      "category": "The Crown Wouldn't Come Off",
+      "title": "Anoint the King",
+      "prompt": "Nathan recalled Cam making a crown out of brambles and getting it hopelessly stuck in his hair. What finally had to be poured over his head?",
+      "options": [
+        "Dish soap, until the crown started foaming",
+        "Olive oil, to get the brambles out",
+        "A whole bottle of conditioner, then cold water"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The crown required an olive-oil removal operation. Nico remembered it as ‘so op’; Jimmy's response was ‘What😭’.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2024-08-06",
+          "text": "pour olive oil all over his head to take it out"
+        },
+        {
+          "sender": "Nico",
+          "date": "2024-08-06",
+          "text": "That was so op"
         },
         {
           "sender": "Jimmy",
-          "date": "2022-12-05",
-          "text": "I’d just give him my money off rip"
-        },
-        {
-          "sender": "Ben",
-          "date": "2022-12-05",
-          "text": "“Sir FTX seems like a very safe investment rn”"
+          "date": "2024-08-06",
+          "text": "What😭"
         }
       ]
     },
     {
-      "id": "ronan-typing-speed-group-chat-beefs",
+      "id": "ronan-debate-annoying-tactics-philosophy",
       "kind": "single",
-      "category": "Practical Training",
-      "title": "The Chat Was the Typing Course",
-      "prompt": "During the typing-test conversation, what did Ronan credit for his speed?",
+      "category": "The Debate Club Manifesto",
+      "title": "That's What Debate's All About",
+      "prompt": "During the Burrow-versus-Allen argument, Nathan complained that Ronan's approach made the conversation no fun. How did Ronan defend it?",
       "options": [
-        "Practicing song lyrics so he could keep up with Carti",
-        "Turning autocorrect off to prepare for this exact test",
-        "Trying to get his point out before being interrupted in group-chat beefs"
+        "He was testing whether Nathan could stay calm under a real press conference",
+        "He was playing devil's advocate and didn't actually care which quarterback was better",
+        "He knew he was right and would use every annoying argument tactic available"
       ],
       "answer": [
         2
       ],
-      "explanation": "The practice setting was Noodle arguments. Jacky also noted the three-second Wi-Fi delay that could make a message look like fresh instigation.",
+      "explanation": "Ronan didn't deny the annoying tactics. He made them the operating principle: ‘That's the idea buddy that's what debates all about’.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2025-03-03",
-          "text": "POV me trying to keep up in a chat argument"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-03-03",
-          "text": "Don’t forget wifi delay of 3 seconds so message looks like an instigation to someone else"
+          "sender": "Nathan",
+          "date": "2022-12-23",
+          "text": "It’s just not fun talking to u about this shit because of the way u approach the conversation like Jesus fuck Ben and Joey can u say more"
         },
         {
           "sender": "Ronan",
-          "date": "2025-03-03",
-          "text": "Yeah honestly my speed def comes from trying to get my shit off before i get interrupted in gc beefs 😂"
+          "date": "2022-12-23",
+          "text": "because i know i’m right and will do everything in my power to batter you with annoying argument tactics? That’s the idea buddy that’s what debates all about"
         }
       ]
     },
     {
-      "id": "jacky-noodle-rpg-jimmy-wretch-class",
+      "id": "jacky-linkedin-ronan-fourteen-years-engineering",
       "kind": "single",
-      "category": "Choose Your Starting Class",
-      "title": "The Jimmy Build",
-      "prompt": "When Dimitri suggested everyone could have their own character class, what did Jacky nominate as the ‘Jimmy class’?",
+      "category": "A Very Experienced Applicant",
+      "title": "Fourteen Years of Made-Up Experience",
+      "prompt": "After Ronan described his repetitive LinkedIn replies about US licensing and experience, what did Jacky suggest doing to him?",
       "options": [
-        "The Wretch: level-one stats across the board and starting naked",
-        "A merchant who begins rich but can't equip any weapons",
-        "A bard whose only starting ability is interrupting dialogue"
+        "Messaging him on LinkedIn while pretending to have fourteen years in structural engineering",
+        "Applying under Ronan's own name and asking him to verify the experience",
+        "Sending a résumé made entirely of screenshots from their chat arguments"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jacky borrowed the stripped-down FromSoftware starting class for the Noodle version. Nathan's review was one word: ‘Dang’.",
+      "explanation": "Ronan said he was giving the licensing-and-experience reply five hundred times a day. Jacky wanted to join the inbox with a remarkably seasoned fictional résumé.",
       "receipts": [
         {
-          "sender": "Dimitri",
-          "date": "2023-05-19",
-          "text": "Edited to “We would def all each be a class”"
+          "sender": "Ronan",
+          "date": "2024-08-20",
+          "text": "Thanks for reaching out. Do you have any in-US licensing or experience?"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-08-20",
+          "text": "500 times a day"
         },
         {
           "sender": "Jacky",
-          "date": "2023-05-19",
-          "text": "In Elden ring and all the fromsoft games there are multiple starting classes with different stats there’s always a wretch class that has all level 1 stats and starts out naked if we were to do a system like that I think it would be the jimmy class"
+          "date": "2024-08-20",
+          "text": "pretend I have 14 yoe in structural engitneering"
+        }
+      ]
+    },
+    {
+      "id": "nico-bathroom-cleaning-poop-before-after",
+      "kind": "single",
+      "category": "Can't Win",
+      "title": "The Bathroom Never Got a Break",
+      "prompt": "Why was Nico's freshly cleaned bathroom an immediate losing battle?",
+      "options": [
+        "He cleaned everything before realizing the toilet wasn't flushing",
+        "He pooped before cleaning, endured the smell throughout, then needed to poop again as soon as he finished",
+        "He cleaned the wrong bathroom and only noticed when someone used the clean one"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The first round spoiled the cleaning process. The next round was ready the moment the process ended. Nico's verdict was simply ‘Can't win’.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2023-09-17",
+          "text": "I shit in my bathroom right before I cleaned it so it smelt bad the entire time. As soon as I finished cleaning it I had to shit again"
+        },
+        {
+          "sender": "Nico",
+          "date": "2023-09-17",
+          "text": "Can’t win"
+        }
+      ]
+    },
+    {
+      "id": "ben-lysol-car-full-body-sanitizer",
+      "kind": "single",
+      "category": "The Passenger Seat Was Stocked",
+      "title": "A Full Disinfectant Routine",
+      "prompt": "In Ben's account of a woman with about twenty bottles of Lysol in her passenger seat, what did she do with the spray?",
+      "options": [
+        "Sprayed every car seat and made her passenger sit on a towel",
+        "Sprayed the outside door handles and wrapped the steering wheel",
+        "Sprayed her whole body, even using it as hand sanitizer"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Ben remembered a passenger-seat supply of roughly twenty bottles and a full-body spray-down. The hand-sanitizer use was the finishing detail.",
+      "receipts": [
+        {
+          "sender": "Ben",
+          "date": "2023-09-14",
+          "text": "she opened the passenger door and there were like 20 bottles of lysol spray this bitch sprayed her entire body down in it, even used it as hand sanitizer"
+        }
+      ]
+    },
+    {
+      "id": "charlie-wired-device-bluetooth-permission",
+      "kind": "single",
+      "category": "Wireless Permission for the Wire",
+      "title": "The Cable Wasn't Enough",
+      "prompt": "What permission had Charlie denied an app, causing the absurd result that it wouldn't recognize something connected by a wire?",
+      "options": [
+        "Bluetooth access",
+        "Camera access",
+        "Permission to send notifications"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Charlie had a wired connection. According to his complaint, refusing Bluetooth permission still stopped the app from recognizing it.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2024-10-30",
+          "text": "Bruh because I didn’t allow an application to use bluetooth, the app did not recognize something wired, omfg"
+        }
+      ]
+    },
+    {
+      "id": "nathan-falling-stairs-dark-souls-roll",
+      "kind": "single",
+      "category": "The Witness Supplied the Replay",
+      "title": "Recovered Without Breaking Stride",
+      "prompt": "Someone told Nathan they'd seen him fall down a flight of stairs. What supposedly turned the fall into a smooth recovery?",
+      "options": [
+        "He grabbed the railing, swung around and landed on the next landing",
+        "He did a perfect Dark Souls roll into the next flight and came out walking normally",
+        "He slid down on his back and stood up exactly at the bottom step"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Nathan was relaying what someone told him afterward. He didn't remember the maneuver himself, but thought the reported recovery was ‘siq’.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-09-29",
+          "text": "on Monday someone told me they saw me fall down a flight of stairs but then do a perfect dark souls roll into the next flight of stairs so that I finished the roll walking normally down those ones"
         },
         {
           "sender": "Nathan",
-          "date": "2023-05-19",
-          "text": "Dang"
+          "date": "2022-09-29",
+          "text": "Idk why I’m narrating this I just think it’s siq cuz I don’t even remember that"
+        }
+      ]
+    },
+    {
+      "id": "jacky-learn-to-fly-nuclear-penguin-lost-appeal",
+      "kind": "single",
+      "category": "Growing Out of Something Specific",
+      "title": "The Penguin Doesn't Hit Like It Used To",
+      "prompt": "Discussing Learn to Fly 3, Jacky said he wouldn't call it bad. What incredibly specific activity just didn't sound as fun to him anymore?",
+      "options": [
+        "Launching a shopping cart off a ski jump with jet engines",
+        "Teaching a polar bear to orbit Earth in a homemade satellite",
+        "Blasting a penguin to the moon with nuclear-powered rockets"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Jimmy thought the sequel had added too many things. Jacky's objection sounded more like a very particular stage of growing up.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2023-06-10",
+          "text": "Have you played learn to fly 3 jimmy"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2023-06-10",
+          "text": "It’s been years but I remember me and James trying it and they just added too many things"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2023-06-10",
+          "text": "I wouldn’t say it’s bad but I just don’t find the idea of a penguin blasting to the moon using nuclear powered rockets as fun anymore"
+        }
+      ]
+    },
+    {
+      "id": "ronan-goon-shark-ai-donation-funding-plan",
+      "kind": "single",
+      "category": "The Infrastructure Is in Place",
+      "title": "Just Missing Fifty Thousand Dollars",
+      "prompt": "Ronan said the infrastructure for Goon Shark was ready, then said he needed at least $50,000. How did he propose funding it without spending his own money?",
+      "options": [
+        "Ask for Twitter donations while presenting it as part of an AI project",
+        "Sell memberships that would unlock one shark update per month",
+        "Pitch it to an aquarium as a new educational attraction"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Nathan noted that needing fifty thousand dollars might contradict the infrastructure claim. Ronan said it would lie dormant in the ocean waiting for someone with deep pockets.",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2025-04-01",
+          "text": "The infrastructure is in place for goon shark"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-04-01",
+          "text": "I need to acquire at least 50 thousand dollars"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-04-01",
+          "text": "But i don’t want to spend money so i will beg for donations on twitter and pretend goon shark is part of some AI project"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-04-01",
+          "text": "This statement may or may not contradict the last one you made about infrastructure being in place"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-04-01",
+          "text": "So for now it lies dormant in the depths of the ocean"
         }
       ]
     }
