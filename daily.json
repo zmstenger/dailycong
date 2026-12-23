@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "edition": 47,
+  "date": "2026-12-23",
+  "edition": 48,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,302 +9,287 @@
   },
   "questions": [
     {
-      "id": "jimmy-hide-and-seek-bathroom-cover",
+      "id": "ben-party-preparation-ten-k-three-hiit-shoe",
       "kind": "single",
-      "category": "The Hiding Spot Came with Plumbing",
-      "title": "Occupied Means Safe",
-      "prompt": "Jimmy needed the bathroom just as Sean started seeking in hide-and-seek. Why did Jimmy think he might be able to stay there until the game ended?",
+      "category": "The Dress Code Is Sweat",
+      "title": "Arrive Properly Prepared",
+      "prompt": "What preparation did Ben prescribe before everyone came to Kenzie's party, so the place would smell like the inside of a shoe?",
       "options": [
-        "Sean passed the bathroom thinking someone else was using it",
-        "Sean had announced that bathrooms were off-limits to seekers",
-        "Jimmy had left his shoes sticking out of a different hiding spot"
+        "Run a 10K and do three HIIT workouts",
+        "Play a full basketball game in the clothes they were coming in",
+        "Wear their oldest gym shoes and skip changing socks"
       ],
       "answer": [
         0
       ],
-      "explanation": "The bathroom trip had become accidental camouflage. Jimmy asked chat whether he should just keep duking until the game was over; Ben answered ‘What’.",
+      "explanation": "Ben had a very specific atmosphere in mind. The pre-party workout was supposed to make the room smell worse.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2023-07-17",
-          "text": "I had to take a dookie wookie wookie right as Sean started seeking in hide and seek but he passed the bathroom and he thinks someone else is occupying it so do I just stay in here duking until the game ends"
-        },
-        {
           "sender": "Ben",
-          "date": "2023-07-17",
-          "text": "What"
+          "date": "2022-05-21",
+          "text": "Everyone run a 10k and do 3 hiit workouts bf they come to kenzie’s. I want it smelling like the inside of a shoe"
         }
       ]
     },
     {
-      "id": "nathan-cam-bramble-crown-olive-oil",
+      "id": "nico-jimmy-food-stale-crackers-peanut-butter",
       "kind": "single",
-      "category": "The Crown Wouldn't Come Off",
-      "title": "Anoint the King",
-      "prompt": "Nathan recalled Cam making a crown out of brambles and getting it hopelessly stuck in his hair. What finally had to be poured over his head?",
+      "category": "Yeah Bro, of Course",
+      "title": "The Catering Has Arrived",
+      "prompt": "Nico asked Jimmy whether he had food or they could go get some. What did Jimmy confidently hand him instead?",
       "options": [
-        "Dish soap, until the crown started foaming",
-        "Olive oil, to get the brambles out",
-        "A whole bottle of conditioner, then cold water"
+        "A bowl of dry cereal and a can of warm soda",
+        "Stale graham crackers and peanut butter",
+        "A frozen waffle and a packet of instant oatmeal"
       ],
       "answer": [
         1
       ],
-      "explanation": "The crown required an olive-oil removal operation. Nico remembered it as ‘so op’; Jimmy's response was ‘What😭’.",
+      "explanation": "Nico described himself as devastated. His follow-up added that there was no water in sight either.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2024-08-06",
-          "text": "pour olive oil all over his head to take it out"
+          "sender": "Nico",
+          "date": "2024-05-09",
+          "text": "I asked jimmy if he had any food or we could go get some and he said “yeah bro of course” and handed me stale graham crackers and peanut butter I was devastated 😭"
         },
         {
           "sender": "Nico",
-          "date": "2024-08-06",
-          "text": "That was so op"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-08-06",
-          "text": "What😭"
+          "date": "2024-05-09",
+          "text": "No water in sight"
         }
       ]
     },
     {
-      "id": "ronan-debate-annoying-tactics-philosophy",
+      "id": "charlie-smart-fridge-presentation-phone-research",
       "kind": "single",
-      "category": "The Debate Club Manifesto",
-      "title": "That's What Debate's All About",
-      "prompt": "During the Burrow-versus-Allen argument, Nathan complained that Ronan's approach made the conversation no fun. How did Ronan defend it?",
+      "category": "Engaged with the Subject",
+      "title": "That Was Related to Your Presentation",
+      "prompt": "Charlie recalled a presenter getting annoyed and pointing at him for being on his phone. What had Charlie actually been doing?",
       "options": [
-        "He was testing whether Nathan could stay calm under a real press conference",
-        "He was playing devil's advocate and didn't actually care which quarterback was better",
-        "He knew he was right and would use every annoying argument tactic available"
+        "Writing feedback about the presenter in the class group chat",
+        "Looking up how much longer the presentation was scheduled to last",
+        "Looking up the smart fridges the presenter was talking about"
       ],
       "answer": [
         2
       ],
-      "explanation": "Ronan didn't deny the annoying tactics. He made them the operating principle: ‘That's the idea buddy that's what debates all about’.",
+      "explanation": "Charlie had followed the topic onto his phone. Zach had a different defense for his own presentation audience: the feedback forms were on the phone.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2022-12-23",
-          "text": "It’s just not fun talking to u about this shit because of the way u approach the conversation like Jesus fuck Ben and Joey can u say more"
+          "sender": "Zach",
+          "date": "2024-11-19",
+          "text": "Capstone presentations. My group already went but now we gotta watch all the other people yap"
         },
-        {
-          "sender": "Ronan",
-          "date": "2022-12-23",
-          "text": "because i know i’m right and will do everything in my power to batter you with annoying argument tactics? That’s the idea buddy that’s what debates all about"
-        }
-      ]
-    },
-    {
-      "id": "jacky-linkedin-ronan-fourteen-years-engineering",
-      "kind": "single",
-      "category": "A Very Experienced Applicant",
-      "title": "Fourteen Years of Made-Up Experience",
-      "prompt": "After Ronan described his repetitive LinkedIn replies about US licensing and experience, what did Jacky suggest doing to him?",
-      "options": [
-        "Messaging him on LinkedIn while pretending to have fourteen years in structural engineering",
-        "Applying under Ronan's own name and asking him to verify the experience",
-        "Sending a résumé made entirely of screenshots from their chat arguments"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Ronan said he was giving the licensing-and-experience reply five hundred times a day. Jacky wanted to join the inbox with a remarkably seasoned fictional résumé.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2024-08-20",
-          "text": "Thanks for reaching out. Do you have any in-US licensing or experience?"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2024-08-20",
-          "text": "500 times a day"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2024-08-20",
-          "text": "pretend I have 14 yoe in structural engitneering"
-        }
-      ]
-    },
-    {
-      "id": "nico-bathroom-cleaning-poop-before-after",
-      "kind": "single",
-      "category": "Can't Win",
-      "title": "The Bathroom Never Got a Break",
-      "prompt": "Why was Nico's freshly cleaned bathroom an immediate losing battle?",
-      "options": [
-        "He cleaned everything before realizing the toilet wasn't flushing",
-        "He pooped before cleaning, endured the smell throughout, then needed to poop again as soon as he finished",
-        "He cleaned the wrong bathroom and only noticed when someone used the clean one"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The first round spoiled the cleaning process. The next round was ready the moment the process ended. Nico's verdict was simply ‘Can't win’.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2023-09-17",
-          "text": "I shit in my bathroom right before I cleaned it so it smelt bad the entire time. As soon as I finished cleaning it I had to shit again"
-        },
-        {
-          "sender": "Nico",
-          "date": "2023-09-17",
-          "text": "Can’t win"
-        }
-      ]
-    },
-    {
-      "id": "ben-lysol-car-full-body-sanitizer",
-      "kind": "single",
-      "category": "The Passenger Seat Was Stocked",
-      "title": "A Full Disinfectant Routine",
-      "prompt": "In Ben's account of a woman with about twenty bottles of Lysol in her passenger seat, what did she do with the spray?",
-      "options": [
-        "Sprayed every car seat and made her passenger sit on a towel",
-        "Sprayed the outside door handles and wrapped the steering wheel",
-        "Sprayed her whole body, even using it as hand sanitizer"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Ben remembered a passenger-seat supply of roughly twenty bottles and a full-body spray-down. The hand-sanitizer use was the finishing detail.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2023-09-14",
-          "text": "she opened the passenger door and there were like 20 bottles of lysol spray this bitch sprayed her entire body down in it, even used it as hand sanitizer"
-        }
-      ]
-    },
-    {
-      "id": "charlie-wired-device-bluetooth-permission",
-      "kind": "single",
-      "category": "Wireless Permission for the Wire",
-      "title": "The Cable Wasn't Enough",
-      "prompt": "What permission had Charlie denied an app, causing the absurd result that it wouldn't recognize something connected by a wire?",
-      "options": [
-        "Bluetooth access",
-        "Camera access",
-        "Permission to send notifications"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Charlie had a wired connection. According to his complaint, refusing Bluetooth permission still stopped the app from recognizing it.",
-      "receipts": [
         {
           "sender": "Charlie",
-          "date": "2024-10-30",
-          "text": "Bruh because I didn’t allow an application to use bluetooth, the app did not recognize something wired, omfg"
+          "date": "2024-11-19",
+          "text": "I was sitting in for another group’s presentation back when in my last semester of undergrad and the guy was talking about smart fridges or some shit so I looked it up on my phone and then got all pissy and pointed at me"
+        },
+        {
+          "sender": "Zach",
+          "date": "2024-11-19",
+          "text": "We have to give feedback on google forums on our phone so I’m chillin 😎"
         }
       ]
     },
     {
-      "id": "nathan-falling-stairs-dark-souls-roll",
+      "id": "ronan-jimmy-fantasy-chat-random-nonmember",
       "kind": "single",
-      "category": "The Witness Supplied the Replay",
-      "title": "Recovered Without Breaking Stride",
-      "prompt": "Someone told Nathan they'd seen him fall down a flight of stairs. What supposedly turned the fall into a smooth recovery?",
+      "category": "Expanded League Membership",
+      "title": "He Isn't Even Playing",
+      "prompt": "What group-chat recruitment mistake did Ronan recall Jimmy making with their fantasy league?",
       "options": [
-        "He grabbed the railing, swung around and landed on the next landing",
-        "He did a perfect Dark Souls roll into the next flight and came out walking normally",
-        "He slid down on his back and stood up exactly at the bottom step"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Nathan was relaying what someone told him afterward. He didn't remember the maneuver himself, but thought the reported recovery was ‘siq’.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2022-09-29",
-          "text": "on Monday someone told me they saw me fall down a flight of stairs but then do a perfect dark souls roll into the next flight of stairs so that I finished the roll walking normally down those ones"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2022-09-29",
-          "text": "Idk why I’m narrating this I just think it’s siq cuz I don’t even remember that"
-        }
-      ]
-    },
-    {
-      "id": "jacky-learn-to-fly-nuclear-penguin-lost-appeal",
-      "kind": "single",
-      "category": "Growing Out of Something Specific",
-      "title": "The Penguin Doesn't Hit Like It Used To",
-      "prompt": "Discussing Learn to Fly 3, Jacky said he wouldn't call it bad. What incredibly specific activity just didn't sound as fun to him anymore?",
-      "options": [
-        "Launching a shopping cart off a ski jump with jet engines",
-        "Teaching a polar bear to orbit Earth in a homemade satellite",
-        "Blasting a penguin to the moon with nuclear-powered rockets"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Jimmy thought the sequel had added too many things. Jacky's objection sounded more like a very particular stage of growing up.",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2023-06-10",
-          "text": "Have you played learn to fly 3 jimmy"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2023-06-10",
-          "text": "It’s been years but I remember me and James trying it and they just added too many things"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2023-06-10",
-          "text": "I wouldn’t say it’s bad but I just don’t find the idea of a penguin blasting to the moon using nuclear powered rockets as fun anymore"
-        }
-      ]
-    },
-    {
-      "id": "ronan-goon-shark-ai-donation-funding-plan",
-      "kind": "single",
-      "category": "The Infrastructure Is in Place",
-      "title": "Just Missing Fifty Thousand Dollars",
-      "prompt": "Ronan said the infrastructure for Goon Shark was ready, then said he needed at least $50,000. How did he propose funding it without spending his own money?",
-      "options": [
-        "Ask for Twitter donations while presenting it as part of an AI project",
-        "Sell memberships that would unlock one shark update per month",
-        "Pitch it to an aquarium as a new educational attraction"
+        "Adding a random person who wasn't in the league",
+        "Adding every person in a rival league to their chat",
+        "Making a chat containing every league member except himself"
       ],
       "answer": [
         0
       ],
-      "explanation": "Nathan noted that needing fifty thousand dollars might contradict the infrastructure claim. Ronan said it would lie dormant in the ocean waiting for someone with deep pockets.",
+      "explanation": "The fantasy chat had acquired someone with no team in the competition. Ronan offered the memory while everyone was looking for old screenshots.",
       "receipts": [
         {
-          "sender": "Ronan",
-          "date": "2025-04-01",
-          "text": "The infrastructure is in place for goon shark"
+          "sender": "Nico",
+          "date": "2023-11-22",
+          "text": "Does anyone still have a screenshot of that text it was so funny"
         },
         {
           "sender": "Ronan",
-          "date": "2025-04-01",
-          "text": "I need to acquire at least 50 thousand dollars"
+          "date": "2023-11-22",
+          "text": "No but i have this one"
         },
         {
           "sender": "Ronan",
-          "date": "2025-04-01",
-          "text": "But i don’t want to spend money so i will beg for donations on twitter and pretend goon shark is part of some AI project"
+          "date": "2023-11-22",
+          "text": "When jimmy added some random mf that wasn’t in the league to the fantasy group chat 😂"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-nico-jacky-dom-greeting-game",
+      "kind": "single",
+      "category": "A Very Small Victory Condition",
+      "title": "Unlock the Greeting",
+      "prompt": "Jimmy told Kenzie that Nico and Jacky had made a game out of getting Dom to do what?",
+      "options": [
+        "Remember which one of them had been in his class",
+        "Say hi to them",
+        "Add both of them to the same group chat"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The entire objective was a greeting. Jimmy said Kenzie laughed a lot when he told her about the game.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2022-04-22",
+          "text": "Nico I mentioned to Kenzie that you and Jacky make it a game to try to get dom to say hi to you and she laughed so much"
+        }
+      ]
+    },
+    {
+      "id": "nathan-cube-club-naruto-joke-phillip-missed",
+      "kind": "single",
+      "category": "The Solve Wasn't the Reference",
+      "title": "Everyone Laughed Except the Solver",
+      "prompt": "Nathan said ‘nothing rly’ after Phillip solved a cube in under twenty-four seconds. Why did the joke land with everyone except Phillip?",
+      "options": [
+        "Phillip hadn't heard the club's running joke about pretending the timer was broken",
+        "Phillip didn't know Nathan had secretly mixed up the cube beforehand",
+        "It was a Naruto-game reference that Phillip didn't recognize"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Nathan was borrowing Minato's line after Flying Raijin. The cube solver had supplied the impressive move without knowing the reference attached to it.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2024-10-08",
+          "text": "I think flying Y perm at cube club is the funniest most op joke I’ve ever said"
         },
         {
           "sender": "Nathan",
-          "date": "2025-04-01",
-          "text": "This statement may or may not contradict the last one you made about infrastructure being in place"
+          "date": "2024-10-08",
+          "text": "This dude Phillip used beginners method and solved in less than 24 second and I was like “nothing rly” because that’s what mknato said after he did flying raijin in nuns and everyone laughed besides Phillip who had no idea what it meant"
+        }
+      ]
+    },
+    {
+      "id": "nico-who-dat-google-educated-silence",
+      "kind": "single",
+      "category": "Saving Face by Explaining Everything",
+      "title": "I Wasn't Going to Ask",
+      "prompt": "Why did Nico decide against asking ‘who dat’ after looking someone up?",
+      "options": [
+        "The name looked like one he should know, and he didn't want to seem uneducated",
+        "He discovered he'd already asked the exact same question the day before",
+        "He realized the person was in the chat and could see him asking"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Nico avoided the supposedly embarrassing question by explaining to chat exactly why he'd avoided it. Jacky's response was three laughing emojis.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2025-01-06",
+          "text": "I was gonna say who dat but then I looked him up and it seems like a name I should know so I decided to not ask who dat so I don’t appear uneducated"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-01-06",
+          "text": "😂😂😂"
+        }
+      ]
+    },
+    {
+      "id": "jacky-feng-dynasty-short-son-fighter",
+      "kind": "single",
+      "category": "The Dynasty Has Multiple Departments",
+      "title": "The Short Son Has a Job Too",
+      "prompt": "Jacky's hypothetical Feng dynasty already had an NBA son planned. After Ronan suggested a different sport, what did Jacky assign the short son to do?",
+      "options": [
+        "Coach his taller brother's basketball team",
+        "Fight for glory",
+        "Become the family sports agent"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Ronan suggested making him a fighter. Jacky immediately found a place for the short son in the dynasty's expansion plans.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2025-03-07",
+          "text": "my son in the nba the feng dynasty will have cemented its hold in American history"
         },
         {
           "sender": "Ronan",
-          "date": "2025-04-01",
-          "text": "So for now it lies dormant in the depths of the ocean"
+          "date": "2025-03-07",
+          "text": "Naw make him a fighter you mad stocky wit it"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-03-07",
+          "text": "I will be sending the short son to fight for glory"
+        }
+      ]
+    },
+    {
+      "id": "zach-gym-friend-denied-entry-no-headphones",
+      "kind": "single",
+      "category": "Two Different Kinds of Company",
+      "title": "Have a Good Workout, Then",
+      "prompt": "Zach was happy working out without headphones when he had a friend with him. Why did that stop being acceptable when Sam couldn't get into the gym?",
+      "options": [
+        "Sam had the workout plan saved on his phone",
+        "Zach didn't want to ask a stranger to spot him",
+        "Zach had brought no headphones because he expected to work out with Sam"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Sam wished him a good workout. Zach's response was ‘fuck that I don't have my headphones’—the company had been the substitute for the music.",
+      "receipts": [
+        {
+          "sender": "Zach",
+          "date": "2024-10-02",
+          "text": "Working out with no headphones is torture bruh"
+        },
+        {
+          "sender": "Zach",
+          "date": "2024-10-02",
+          "text": "When I work out with sam or someone else we don’t do headphone and we j goon but the other week he couldn’t get in cuz he part time student or whatever. He was like Zach have a good workout and I was like fuck that I don’t have my headphones"
+        }
+      ]
+    },
+    {
+      "id": "ronan-no-look-falling-hammer-tom-jerry",
+      "kind": "single",
+      "category": "Almost a Cartoon Exit",
+      "title": "Not Today, Tom and Jerry",
+      "prompt": "What did Ronan say he'd caught without looking while reaching for something on the top shelf of his closet?",
+      "options": [
+        "A hammer that was about to fall on his head",
+        "A dumbbell rolling off a stack of clothes",
+        "A glass jar falling behind his shoulder"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The no-look catch saved the moment. His follow-up was ‘Almost went out like tom and jerry’.",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2024-09-26",
+          "text": "I was grabbing something from the top shelf of my closet and i just no look caught my hammer that was about to fall on my head"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2024-09-26",
+          "text": "Almost went out like tom and jerry"
         }
       ]
     }
