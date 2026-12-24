@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "edition": 48,
+  "date": "2026-12-24",
+  "edition": 49,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,287 +9,282 @@
   },
   "questions": [
     {
-      "id": "ben-party-preparation-ten-k-three-hiit-shoe",
+      "id": "jimmy-regular-show-school-clash-teacher",
       "kind": "single",
-      "category": "The Dress Code Is Sweat",
-      "title": "Arrive Properly Prepared",
-      "prompt": "What preparation did Ben prescribe before everyone came to Kenzie's party, so the place would smell like the inside of a shoe?",
+      "category": "Back to School",
+      "title": "The Teacher Is Also Grinding",
+      "prompt": "In Jimmy's dream about going back to high school with Regular Show characters, what was Mr Kelly doing with the group?",
       "options": [
-        "Run a 10K and do three HIIT workouts",
-        "Play a full basketball game in the clothes they were coming in",
-        "Wear their oldest gym shoes and skip changing socks"
+        "Playing Clash of Clans",
+        "Running a Minecraft survival server",
+        "Coaching a competitive Pokémon team"
       ],
       "answer": [
         0
       ],
-      "explanation": "Ben had a very specific atmosphere in mind. The pre-party workout was supposed to make the room smell worse.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2022-05-21",
-          "text": "Everyone run a 10k and do 3 hiit workouts bf they come to kenzie’s. I want it smelling like the inside of a shoe"
-        }
-      ]
-    },
-    {
-      "id": "nico-jimmy-food-stale-crackers-peanut-butter",
-      "kind": "single",
-      "category": "Yeah Bro, of Course",
-      "title": "The Catering Has Arrived",
-      "prompt": "Nico asked Jimmy whether he had food or they could go get some. What did Jimmy confidently hand him instead?",
-      "options": [
-        "A bowl of dry cereal and a can of warm soda",
-        "Stale graham crackers and peanut butter",
-        "A frozen waffle and a packet of instant oatmeal"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Nico described himself as devastated. His follow-up added that there was no water in sight either.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2024-05-09",
-          "text": "I asked jimmy if he had any food or we could go get some and he said “yeah bro of course” and handed me stale graham crackers and peanut butter I was devastated 😭"
-        },
-        {
-          "sender": "Nico",
-          "date": "2024-05-09",
-          "text": "No water in sight"
-        }
-      ]
-    },
-    {
-      "id": "charlie-smart-fridge-presentation-phone-research",
-      "kind": "single",
-      "category": "Engaged with the Subject",
-      "title": "That Was Related to Your Presentation",
-      "prompt": "Charlie recalled a presenter getting annoyed and pointing at him for being on his phone. What had Charlie actually been doing?",
-      "options": [
-        "Writing feedback about the presenter in the class group chat",
-        "Looking up how much longer the presentation was scheduled to last",
-        "Looking up the smart fridges the presenter was talking about"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Charlie had followed the topic onto his phone. Zach had a different defense for his own presentation audience: the feedback forms were on the phone.",
-      "receipts": [
-        {
-          "sender": "Zach",
-          "date": "2024-11-19",
-          "text": "Capstone presentations. My group already went but now we gotta watch all the other people yap"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2024-11-19",
-          "text": "I was sitting in for another group’s presentation back when in my last semester of undergrad and the guy was talking about smart fridges or some shit so I looked it up on my phone and then got all pissy and pointed at me"
-        },
-        {
-          "sender": "Zach",
-          "date": "2024-11-19",
-          "text": "We have to give feedback on google forums on our phone so I’m chillin 😎"
-        }
-      ]
-    },
-    {
-      "id": "ronan-jimmy-fantasy-chat-random-nonmember",
-      "kind": "single",
-      "category": "Expanded League Membership",
-      "title": "He Isn't Even Playing",
-      "prompt": "What group-chat recruitment mistake did Ronan recall Jimmy making with their fantasy league?",
-      "options": [
-        "Adding a random person who wasn't in the league",
-        "Adding every person in a rival league to their chat",
-        "Making a chat containing every league member except himself"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "The fantasy chat had acquired someone with no team in the competition. Ronan offered the memory while everyone was looking for old screenshots.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2023-11-22",
-          "text": "Does anyone still have a screenshot of that text it was so funny"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2023-11-22",
-          "text": "No but i have this one"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2023-11-22",
-          "text": "When jimmy added some random mf that wasn’t in the league to the fantasy group chat 😂"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-nico-jacky-dom-greeting-game",
-      "kind": "single",
-      "category": "A Very Small Victory Condition",
-      "title": "Unlock the Greeting",
-      "prompt": "Jimmy told Kenzie that Nico and Jacky had made a game out of getting Dom to do what?",
-      "options": [
-        "Remember which one of them had been in his class",
-        "Say hi to them",
-        "Add both of them to the same group chat"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The entire objective was a greeting. Jimmy said Kenzie laughed a lot when he told her about the game.",
+      "explanation": "Even the teacher had joined the Clash session. Going back to high school apparently wasn't enough of a crossover.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2022-04-22",
-          "text": "Nico I mentioned to Kenzie that you and Jacky make it a game to try to get dom to say hi to you and she laughed so much"
+          "date": "2022-06-15",
+          "text": "while Mr Kelly played clash of clans with us"
         }
       ]
     },
     {
-      "id": "nathan-cube-club-naruto-joke-phillip-missed",
+      "id": "charlie-monthly-ten-thousand-broke",
       "kind": "single",
-      "category": "The Solve Wasn't the Reference",
-      "title": "Everyone Laughed Except the Solver",
-      "prompt": "Nathan said ‘nothing rly’ after Phillip solved a cube in under twenty-four seconds. Why did the joke land with everyone except Phillip?",
+      "category": "Financial Planning",
+      "title": "A Terrible Monthly Income",
+      "prompt": "Charlie preferred taking $2 million immediately and living off interest. Why did he say $10,000 a month would leave him living the ‘broke boy’ life?",
       "options": [
-        "Phillip hadn't heard the club's running joke about pretending the timer was broken",
-        "Phillip didn't know Nathan had secretly mixed up the cube beforehand",
-        "It was a Naruto-game reference that Phillip didn't recognize"
+        "He'd put every payment into investments he couldn't touch",
+        "He'd refuse to spend any of it until it added up to $2 million",
+        "He'd spend each payment immediately and run short before the next one"
       ],
       "answer": [
         2
       ],
-      "explanation": "Nathan was borrowing Minato's line after Flying Raijin. The cube solver had supplied the impressive move without knowing the reference attached to it.",
+      "explanation": "The monthly income wasn't the problem. Charlie had already budgeted for spending all of it immediately.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2024-10-08",
-          "text": "I think flying Y perm at cube club is the funniest most op joke I’ve ever said"
+          "sender": "Charlie",
+          "date": "2022-09-28",
+          "text": "I’d take 2,000,000 now and live off 5% interest the rest of my life"
         },
         {
-          "sender": "Nathan",
-          "date": "2024-10-08",
-          "text": "This dude Phillip used beginners method and solved in less than 24 second and I was like “nothing rly” because that’s what mknato said after he did flying raijin in nuns and everyone laughed besides Phillip who had no idea what it meant"
+          "sender": "Charlie",
+          "date": "2022-09-28",
+          "text": "10k per month would be so bad, I’d spend it immediately after getting it and have very little money coming into the next month"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2022-09-28",
+          "text": "Living that broke boy p2p life"
         }
       ]
     },
     {
-      "id": "nico-who-dat-google-educated-silence",
+      "id": "jacky-gassy-dream-mcu-universe",
       "kind": "single",
-      "category": "Saving Face by Explaining Everything",
-      "title": "I Wasn't Going to Ask",
-      "prompt": "Why did Nico decide against asking ‘who dat’ after looking someone up?",
+      "category": "Multiverse Research",
+      "title": "Dream Interpretation Department",
+      "prompt": "Jacky said he'd dreamed about being gassy after a day of farting. How did Nathan explain the dream using Multiverse of Madness?",
       "options": [
-        "The name looked like one he should know, and he didn't want to seem uneducated",
-        "He discovered he'd already asked the exact same question the day before",
-        "He realized the person was in the chat and could see him asking"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nico avoided the supposedly embarrassing question by explaining to chat exactly why he'd avoided it. Jacky's response was three laughing emojis.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2025-01-06",
-          "text": "I was gonna say who dat but then I looked him up and it seems like a name I should know so I decided to not ask who dat so I don’t appear uneducated"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-01-06",
-          "text": "😂😂😂"
-        }
-      ]
-    },
-    {
-      "id": "jacky-feng-dynasty-short-son-fighter",
-      "kind": "single",
-      "category": "The Dynasty Has Multiple Departments",
-      "title": "The Short Son Has a Job Too",
-      "prompt": "Jacky's hypothetical Feng dynasty already had an NBA son planned. After Ronan suggested a different sport, what did Jacky assign the short son to do?",
-      "options": [
-        "Coach his taller brother's basketball team",
-        "Fight for glory",
-        "Become the family sports agent"
+        "Jacky had accidentally opened a portal with a fart",
+        "Jacky in MCU universe 69 must have been tooting hella",
+        "Every dream fart was being broadcast to the entire multiverse"
       ],
       "answer": [
         1
       ],
-      "explanation": "Ronan suggested making him a fighter. Jacky immediately found a place for the short son in the dynasty's expansion plans.",
+      "explanation": "Nathan identified an alternate Jacky as the source, then immediately said he wanted to visit that universe.",
       "receipts": [
         {
           "sender": "Jacky",
-          "date": "2025-03-07",
-          "text": "my son in the nba the feng dynasty will have cemented its hold in American history"
+          "date": "2024-10-30",
+          "text": "The other night I had a dream about being gassy as hell I think it was because that day I was farting like crazy"
         },
         {
-          "sender": "Ronan",
-          "date": "2025-03-07",
-          "text": "Naw make him a fighter you mad stocky wit it"
+          "sender": "Nathan",
+          "date": "2024-10-30",
+          "text": "That means jacky from MCU universe 69 was tootin hella according to multiverse of madness"
         },
         {
-          "sender": "Jacky",
-          "date": "2025-03-07",
-          "text": "I will be sending the short son to fight for glory"
+          "sender": "Nathan",
+          "date": "2024-10-30",
+          "text": "I’m tryna go there"
         }
       ]
     },
     {
-      "id": "zach-gym-friend-denied-entry-no-headphones",
+      "id": "ronan-in-person-noodle-leadership-plan",
       "kind": "single",
-      "category": "Two Different Kinds of Company",
-      "title": "Have a Good Workout, Then",
-      "prompt": "Zach was happy working out without headphones when he had a friend with him. Why did that stop being acceptable when Sam couldn't get into the gym?",
+      "category": "Succession Planning",
+      "title": "The Leadership Campaign",
+      "prompt": "Ronan announced a plan to become Noodle's unquestioned leader. What was his strategy?",
       "options": [
-        "Sam had the workout plan saved on his phone",
-        "Zach didn't want to ask a stranger to spot him",
-        "Zach had brought no headphones because he expected to work out with Sam"
+        "Win a vote while the rest of the group was asleep",
+        "Get everyone to sign a leadership contract at the first cong",
+        "Infiltrate the hierarchy through sheer in-person presence"
       ],
       "answer": [
         2
       ],
-      "explanation": "Sam wished him a good workout. Zach's response was ‘fuck that I don't have my headphones’—the company had been the substitute for the music.",
+      "explanation": "Ronan's leadership campaign was to physically be there until the hierarchy stopped being a question.",
       "receipts": [
         {
-          "sender": "Zach",
-          "date": "2024-10-02",
-          "text": "Working out with no headphones is torture bruh"
-        },
-        {
-          "sender": "Zach",
-          "date": "2024-10-02",
-          "text": "When I work out with sam or someone else we don’t do headphone and we j goon but the other week he couldn’t get in cuz he part time student or whatever. He was like Zach have a good workout and I was like fuck that I don’t have my headphones"
+          "sender": "Ronan",
+          "date": "2025-02-19",
+          "text": "Would be hax cause i can infilitrate the noodle heirarchy with in person presence and become unquestionably group leader"
         }
       ]
     },
     {
-      "id": "ronan-no-look-falling-hammer-tom-jerry",
+      "id": "nico-jacky-dream-advice-forgot-content",
       "kind": "single",
-      "category": "Almost a Cartoon Exit",
-      "title": "Not Today, Tom and Jerry",
-      "prompt": "What did Ronan say he'd caught without looking while reaching for something on the top shelf of his closet?",
+      "category": "Wisdom Lost",
+      "title": "Ask the Dream Consultant",
+      "prompt": "Nico woke up remembering that dream-Jacky had given him some of the best advice. What could he actually pass on to chat?",
       "options": [
-        "A hammer that was about to fall on his head",
-        "A dumbbell rolling off a stack of clothes",
-        "A glass jar falling behind his shoulder"
+        "That it was great advice—he couldn't remember what it was about",
+        "The advice, but only if Jacky promised not to take credit",
+        "The exact advice, although he'd forgotten who gave it"
       ],
       "answer": [
         0
       ],
-      "explanation": "The no-look catch saved the moment. His follow-up was ‘Almost went out like tom and jerry’.",
+      "explanation": "The review survived. The advice didn't. Charlie still asked what it was.",
       "receipts": [
         {
-          "sender": "Ronan",
-          "date": "2024-09-26",
-          "text": "I was grabbing something from the top shelf of my closet and i just no look caught my hammer that was about to fall on my head"
+          "sender": "Nico",
+          "date": "2022-05-13",
+          "text": "I just had a dream Jacky gave me some of the best advice about something but I can’t remember what it was I just remember it was good"
         },
         {
-          "sender": "Ronan",
-          "date": "2024-09-26",
-          "text": "Almost went out like tom and jerry"
+          "sender": "Charlie",
+          "date": "2022-05-13",
+          "text": "What was it Nico"
+        }
+      ]
+    },
+    {
+      "id": "ben-jimmy-frat-bed-rumor-plan",
+      "kind": "single",
+      "category": "Recruitment Sabotage",
+      "title": "An Unusual Reason to Rush",
+      "prompt": "Ben joked that he was going to join Jimmy's fraternity the following year. What mission did he give himself there?",
+      "options": [
+        "Convince the members Jimmy was secretly their landlord",
+        "Spread rumors that Jimmy pooped the bed",
+        "Start a rival fraternity with exactly the same name"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Jimmy followed up by asking whether Ben actually wanted to join. Ben said no, but he might show up to most of the parties.",
+      "receipts": [
+        {
+          "sender": "Ben",
+          "date": "2022-05-07",
+          "text": "Casually gonna join Jimmy’s frat next year and spread rumors he poops the bed"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-05-07",
+          "text": "Do you actually want to join"
+        },
+        {
+          "sender": "Ben",
+          "date": "2022-05-07",
+          "text": "No but i might be the one rando who shows up to most of ur parties 😂"
+        }
+      ]
+    },
+    {
+      "id": "nathan-skyrim-nine-holds-before-hrothgar",
+      "kind": "single",
+      "category": "Main Quest Later",
+      "title": "I Have a Few Errands First",
+      "prompt": "Nathan planned to keep playing Skyrim before finally going to High Hrothgar. What minor detour did he want to complete first?",
+      "options": [
+        "Become thane of all nine holds",
+        "Collect one copy of every book in the game",
+        "Get every companion to follow him up the mountain"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The main quest could wait. Nathan wanted all nine holds to recognize him first.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-07-24",
+          "text": "Now I will continue to play an unhealthy amount of Skyrim and become thane of all 9 holds before I go to high hrothgar"
+        }
+      ]
+    },
+    {
+      "id": "charlie-chatgpt-hands-nathan-right-handed",
+      "kind": "single",
+      "category": "The Roast Has a Flaw",
+      "title": "My Hands Aren't Evenly Matched",
+      "prompt": "Charlie's ornate ChatGPT-versus-itself roast compared the contest to a left hand trying to outwit a right hand. What objection did Nathan raise?",
+      "options": [
+        "A hand can't type a roast without the other one",
+        "The left hand should get a head start because it types fewer letters",
+        "His right hand outwits his left every time because he's right-handed"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Nathan didn't need to understand the whole Shakespearean roast to dispute its hand-power scaling.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2023-05-26",
+          "text": "ChatGPT against itself is like asking the left hand to outwit the right."
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-05-26",
+          "text": "Why was that so Shakespearean and zesty 😂"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-05-26",
+          "text": "My right hand outwits my left hand every time…because I am very right handed"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-05-26",
+          "text": "Idek what that meant but so op"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-dad-back-future-matterhorn-alarm",
+      "kind": "single",
+      "category": "Home Theater Sound",
+      "title": "The Alarm Was Coming From Inside",
+      "prompt": "While Jimmy and his dad watched Back to the Future 2, his dad kept falling asleep. What finally woke his dad up, according to Jimmy?",
+      "options": [
+        "Jimmy rewinding the same scene for the fourth time",
+        "His own Matterhorn fart",
+        "The movie's volume suddenly jumping during a chase"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "He'd been falling asleep roughly every two minutes for an hour, then supplied his own wake-up sound effect.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2023-11-25",
+          "text": "I’m watching back to the future 2 with my dad and he’s fallen asleep like every 2 minutes for an hour and he just woke himself up with a Matterhorn"
+        }
+      ]
+    },
+    {
+      "id": "jacky-mandatory-peepee-poopoo-mom",
+      "kind": "single",
+      "category": "Daily Obligations",
+      "title": "The Requirement Has Been Met",
+      "prompt": "Jacky reported a very unimpressed reaction from his mom. What had he just described himself as doing?",
+      "options": [
+        "Delivering his mandatory ‘peepee poopoo’ to her",
+        "Giving her a formal daily report on the poop chat",
+        "Asking her to rate his newest fart out of ten"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Jacky called it mandatory. His mom's reaction did not suggest she recognized the requirement.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2023-03-16",
+          "text": "Just said my mandatory peepee poopoo to my mom"
         }
       ]
     }
