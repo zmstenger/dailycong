@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "edition": 49,
+  "date": "2026-12-25",
+  "edition": 50,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,282 +9,287 @@
   },
   "questions": [
     {
-      "id": "jimmy-regular-show-school-clash-teacher",
+      "id": "nathan-almost-ben-name-dad-slang",
       "kind": "single",
-      "category": "Back to School",
-      "title": "The Teacher Is Also Grinding",
-      "prompt": "In Jimmy's dream about going back to high school with Regular Show characters, what was Mr Kelly doing with the group?",
+      "category": "Name Origins",
+      "title": "That Name Was Taken",
+      "prompt": "Nathan said he was almost named Ben. What objection did he say his dad had to the name at the time?",
       "options": [
-        "Playing Clash of Clans",
-        "Running a Minecraft survival server",
-        "Coaching a competitive Pokémon team"
+        "There was already a family dog named Ben",
+        "It sounded too much like the name of a rival football coach",
+        "It was slang for a giant shit"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Nathan brought up the almost-name immediately after announcing he'd just ‘taken a Ben.’",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-12-13",
+          "text": "I just took a Ben"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2022-12-13",
+          "text": "I was gonna be a Ben but apparently my dad said that was slang for a giant shit at the time"
+        }
+      ]
+    },
+    {
+      "id": "ben-zach-junior-year-rides-window-screaming",
+      "kind": "single",
+      "category": "The Ride Home",
+      "title": "Windows Down for the Performance",
+      "prompt": "Ben and Zach fondly recalled their junior-year rides home. What were they doing with the car windows rolled down?",
+      "options": [
+        "Moaning and screaming at everyone they passed",
+        "Giving pedestrians fake traffic reports",
+        "Narrating every turn like a rally race"
       ],
       "answer": [
         0
       ],
-      "explanation": "Even the teacher had joined the Clash session. Going back to high school apparently wasn't enough of a crossover.",
+      "explanation": "Zach said it would make his day every time. The people outside the car had not requested a performance.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2022-06-15",
-          "text": "while Mr Kelly played clash of clans with us"
+          "sender": "Ben",
+          "date": "2022-10-22",
+          "text": "I just got a flashback to like junior year I would give zach rides home and we’d just roll down the window and moan/scream at everyone we passed"
+        },
+        {
+          "sender": "Zach",
+          "date": "2022-10-22",
+          "text": "That was sooo op"
+        },
+        {
+          "sender": "Zach",
+          "date": "2022-10-22",
+          "text": "Would make my day every time"
         }
       ]
     },
     {
-      "id": "charlie-monthly-ten-thousand-broke",
+      "id": "jimmy-lab-help-dream-expulsion",
       "kind": "single",
-      "category": "Financial Planning",
-      "title": "A Terrible Monthly Income",
-      "prompt": "Charlie preferred taking $2 million immediately and living off interest. Why did he say $10,000 a month would leave him living the ‘broke boy’ life?",
+      "category": "Group Project Nightmare",
+      "title": "The Help Request Escalated",
+      "prompt": "In Jimmy's dream about a lab due with Jonathan and other classmates, what happened when he asked Craig for help?",
       "options": [
-        "He'd put every payment into investments he couldn't touch",
-        "He'd refuse to spend any of it until it added up to $2 million",
-        "He'd spend each payment immediately and run short before the next one"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The monthly income wasn't the problem. Charlie had already budgeted for spending all of it immediately.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2022-09-28",
-          "text": "I’d take 2,000,000 now and live off 5% interest the rest of my life"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2022-09-28",
-          "text": "10k per month would be so bad, I’d spend it immediately after getting it and have very little money coming into the next month"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2022-09-28",
-          "text": "Living that broke boy p2p life"
-        }
-      ]
-    },
-    {
-      "id": "jacky-gassy-dream-mcu-universe",
-      "kind": "single",
-      "category": "Multiverse Research",
-      "title": "Dream Interpretation Department",
-      "prompt": "Jacky said he'd dreamed about being gassy after a day of farting. How did Nathan explain the dream using Multiverse of Madness?",
-      "options": [
-        "Jacky had accidentally opened a portal with a fart",
-        "Jacky in MCU universe 69 must have been tooting hella",
-        "Every dream fart was being broadcast to the entire multiverse"
+        "Craig handed him a finished lab written entirely about Pokémon",
+        "Craig reported him to the professors and tried to get him and Jonathan expelled",
+        "Craig made him teach the whole class before agreeing to help"
       ],
       "answer": [
         1
       ],
-      "explanation": "Nathan identified an alternate Jacky as the source, then immediately said he wanted to visit that universe.",
+      "explanation": "Dream-Craig took the request straight from group work to an expulsion campaign.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2024-10-30",
-          "text": "The other night I had a dream about being gassy as hell I think it was because that day I was farting like crazy"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-10-30",
-          "text": "That means jacky from MCU universe 69 was tootin hella according to multiverse of madness"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-10-30",
-          "text": "I’m tryna go there"
+          "sender": "Jimmy",
+          "date": "2023-09-07",
+          "text": "when I asked for help Craig reported me to the professors and tried to get me and Jonathan expelled for it"
         }
       ]
     },
     {
-      "id": "ronan-in-person-noodle-leadership-plan",
+      "id": "nico-ai-customer-service-grammar-correction",
       "kind": "single",
-      "category": "Succession Planning",
-      "title": "The Leadership Campaign",
-      "prompt": "Ronan announced a plan to become Noodle's unquestioned leader. What was his strategy?",
+      "category": "Customer Support",
+      "title": "Your Feedback Has Been Received",
+      "prompt": "Ronan corrected Nico's use of ‘well praised’ as redundant. How did Nico respond?",
       "options": [
-        "Win a vote while the rest of the group was asleep",
-        "Get everyone to sign a leadership contract at the first cong",
-        "Infiltrate the hierarchy through sheer in-person presence"
+        "He asked chat to vote on whether Ronan was allowed to edit him",
+        "He reposted the explanation with ‘well praised’ in every sentence",
+        "He agreed in cheerful AI-assistant language and asked if he could help with anything else"
       ],
       "answer": [
         2
       ],
-      "explanation": "Ronan's leadership campaign was to physically be there until the hierarchy stopped being a question.",
+      "explanation": "Jacky concluded that Nico, rather than Charlie, had been turned into an AI agent.",
       "receipts": [
         {
           "sender": "Ronan",
-          "date": "2025-02-19",
-          "text": "Would be hax cause i can infilitrate the noodle heirarchy with in person presence and become unquestionably group leader"
+          "date": "2025-03-11",
+          "text": "Maybe well regarded or highly praised… you can’t really praise something poorly so the use of “well” there is a bit redundant in my opinion"
+        },
+        {
+          "sender": "Nico",
+          "date": "2025-03-11",
+          "text": "Hi ronan, you are right! Highly praised would be a more fitting description for this beverage, as it provides less redundancy. Anything else I can help you with?😊"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-03-11",
+          "text": "Out of all of us it wasn’t Charlie who got turned into an ai agent it was nico"
         }
       ]
     },
     {
-      "id": "nico-jacky-dream-advice-forgot-content",
+      "id": "dimitri-apocalypse-rodrick-rules-memorization",
       "kind": "single",
-      "category": "Wisdom Lost",
-      "title": "Ask the Dream Consultant",
-      "prompt": "Nico woke up remembering that dream-Jacky had given him some of the best advice. What could he actually pass on to chat?",
+      "category": "Preserve the Classics",
+      "title": "Future Generations Need This",
+      "prompt": "Nathan proposed memorizing famous books in case of a Fahrenheit 451-style apocalypse. Which vital text did Dimitri volunteer to preserve?",
       "options": [
-        "That it was great advice—he couldn't remember what it was about",
-        "The advice, but only if Jacky promised not to take credit",
-        "The exact advice, although he'd forgotten who gave it"
+        "Diary of a Wimpy Kid: Rodrick Rules",
+        "The Very Hungry Caterpillar",
+        "Captain Underpants and the Attack of the Talking Toilets"
       ],
       "answer": [
         0
       ],
-      "explanation": "The review survived. The advice didn't. Charlie still asked what it was.",
+      "explanation": "Dimitri said it was important that future generations knew these classic texts. Nathan eventually switched his own pick to the LEGO Star Wars visual dictionary.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2022-05-13",
-          "text": "I just had a dream Jacky gave me some of the best advice about something but I can’t remember what it was I just remember it was good"
+          "sender": "Nathan",
+          "date": "2024-07-03",
+          "text": "We all need to all start memorizing 1 famous book each for when Fahrenheit 451 apocalypse happens"
         },
         {
-          "sender": "Charlie",
-          "date": "2022-05-13",
-          "text": "What was it Nico"
+          "sender": "Dimitri",
+          "date": "2024-07-03",
+          "text": "Good idea about to start memorizing diary of a wimpy kid: Rodrick rules"
+        },
+        {
+          "sender": "Dimitri",
+          "date": "2024-07-03",
+          "text": "It’s important that future generations know these classic texts"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-07-03",
+          "text": "I’ve had a change of heart, I will be memorizing LEGO Star Wars the visual dictionary"
         }
       ]
     },
     {
-      "id": "ben-jimmy-frat-bed-rumor-plan",
+      "id": "jacky-homework-six-hour-piano-detour",
       "kind": "single",
-      "category": "Recruitment Sabotage",
-      "title": "An Unusual Reason to Rush",
-      "prompt": "Ben joked that he was going to join Jimmy's fraternity the following year. What mission did he give himself there?",
+      "category": "Productive in Another Direction",
+      "title": "Six Hours, Still Ass",
+      "prompt": "Jacky recalled trying to get homework done in high school. What did he end up doing for about six hours instead, while saying he was still bad at it?",
       "options": [
-        "Convince the members Jimmy was secretly their landlord",
-        "Spread rumors that Jimmy pooped the bed",
-        "Start a rival fraternity with exactly the same name"
+        "Practicing a Rubik's cube algorithm",
+        "Playing piano",
+        "Drawing the same Star Wars helmet"
       ],
       "answer": [
         1
       ],
-      "explanation": "Jimmy followed up by asking whether Ben actually wanted to join. Ben said no, but he might show up to most of the parties.",
+      "explanation": "The homework plan became a six-hour piano session. Jacky's own review of the performance remained ‘I'm still ass.’",
       "receipts": [
         {
-          "sender": "Ben",
-          "date": "2022-05-07",
-          "text": "Casually gonna join Jimmy’s frat next year and spread rumors he poops the bed"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2022-05-07",
-          "text": "Do you actually want to join"
-        },
-        {
-          "sender": "Ben",
-          "date": "2022-05-07",
-          "text": "No but i might be the one rando who shows up to most of ur parties 😂"
+          "sender": "Jacky",
+          "date": "2024-03-31",
+          "text": "to get hw done and ended up playing piano for like 6 hours and I’m still ass"
         }
       ]
     },
     {
-      "id": "nathan-skyrim-nine-holds-before-hrothgar",
+      "id": "charlie-kenzie-party-empty-house-prank",
       "kind": "single",
-      "category": "Main Quest Later",
-      "title": "I Have a Few Errands First",
-      "prompt": "Nathan planned to keep playing Skyrim before finally going to High Hrothgar. What minor detour did he want to complete first?",
+      "category": "Hosting Advice",
+      "title": "A Very Exclusive Gathering",
+      "prompt": "During the long discussion of Kenzie's party, what did Charlie pitch as the ‘funny prank’ for when Kenzie and her friends arrived?",
       "options": [
-        "Become thane of all nine holds",
-        "Collect one copy of every book in the game",
-        "Get every companion to follow him up the mountain"
+        "The house would be completely empty",
+        "Everyone would pretend they'd been hired as caterers",
+        "Everyone would already be asleep in party hats"
       ],
       "answer": [
         0
       ],
-      "explanation": "The main quest could wait. Nathan wanted all nine holds to recognize him first.",
+      "explanation": "Charlie followed the empty-house proposal with ‘Gotta humble them.’ His hosting plan had eliminated the hosts.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2022-07-24",
-          "text": "Now I will continue to play an unhealthy amount of Skyrim and become thane of all 9 holds before I go to high hrothgar"
+          "sender": "Charlie",
+          "date": "2022-04-22",
+          "text": "Guys funny prank, kenzie and her friends show up and then the house is empty"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2022-04-22",
+          "text": "Gotta humble them"
         }
       ]
     },
     {
-      "id": "charlie-chatgpt-hands-nathan-right-handed",
+      "id": "zach-burger-cabinet-jacky-chips-freezer",
       "kind": "single",
-      "category": "The Roast Has a Flaw",
-      "title": "My Hands Aren't Evenly Matched",
-      "prompt": "Charlie's ornate ChatGPT-versus-itself roast compared the contest to a left hand trying to outwit a right hand. What objection did Nathan raise?",
+      "category": "Storage Instructions",
+      "title": "A Joint Storage Problem",
+      "prompt": "Jacky announced he'd put his chips in the freezer. Zach followed with his own food-storage mistake: where had he put a burger he meant to save in the fridge?",
       "options": [
-        "A hand can't type a roast without the other one",
-        "The left hand should get a head start because it types fewer letters",
-        "His right hand outwits his left every time because he's right-handed"
+        "Inside the microwave with a clean plate on top",
+        "In the freezer beside an empty ice tray",
+        "In a cabinet"
       ],
       "answer": [
         2
       ],
-      "explanation": "Nathan didn't need to understand the whole Shakespearean roast to dispute its hand-power scaling.",
+      "explanation": "Jacky had frozen the chips; Zach had put the burger in a cabinet. Zach said he eventually noticed.",
       "receipts": [
         {
-          "sender": "Charlie",
-          "date": "2023-05-26",
-          "text": "ChatGPT against itself is like asking the left hand to outwit the right."
+          "sender": "Jacky",
+          "date": "2023-10-05",
+          "text": "Just realized I put my lebron James flamin hot cheddar n cream ruffles in the freezer"
         },
         {
-          "sender": "Nathan",
-          "date": "2023-05-26",
-          "text": "Why was that so Shakespearean and zesty 😂"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2023-05-26",
-          "text": "My right hand outwits my left hand every time…because I am very right handed"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2023-05-26",
-          "text": "Idek what that meant but so op"
+          "sender": "Zach",
+          "date": "2023-10-05",
+          "text": "Was baked asf making burgers the other night and I was gonna put one to save in the fridge and then I put it in the cabinet. I eventually realized but lol"
         }
       ]
     },
     {
-      "id": "jimmy-dad-back-future-matterhorn-alarm",
+      "id": "ben-dream-private-investigator-unseen-dad",
       "kind": "single",
-      "category": "Home Theater Sound",
-      "title": "The Alarm Was Coming From Inside",
-      "prompt": "While Jimmy and his dad watched Back to the Future 2, his dad kept falling asleep. What finally woke his dad up, according to Jimmy?",
+      "category": "Dream Casting",
+      "title": "An Unusual Casting Decision",
+      "prompt": "Ben dreamed that someone's dad was a private investigator following him around. What made the casting especially odd?",
       "options": [
-        "Jimmy rewinding the same scene for the fourth time",
-        "His own Matterhorn fart",
-        "The movie's volume suddenly jumping during a chase"
+        "He'd only ever seen the dad dressed as a cartoon character",
+        "He had no idea what the dad actually looked like",
+        "He knew the dad only through a video-game username"
       ],
       "answer": [
         1
       ],
-      "explanation": "He'd been falling asleep roughly every two minutes for an hour, then supplied his own wake-up sound effect.",
+      "explanation": "The dream had cast a specific person's dad without Ben knowing his face.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2023-11-25",
-          "text": "I’m watching back to the future 2 with my dad and he’s fallen asleep like every 2 minutes for an hour and he just woke himself up with a Matterhorn"
+          "sender": "Ben",
+          "date": "2023-06-05",
+          "text": "(haveno idea what he looks like) was a private investigator following me around"
         }
       ]
     },
     {
-      "id": "jacky-mandatory-peepee-poopoo-mom",
+      "id": "nathan-camp-dream-dab-pen-fugitive",
       "kind": "single",
-      "category": "Daily Obligations",
-      "title": "The Requirement Has Been Met",
-      "prompt": "Jacky reported a very unimpressed reaction from his mom. What had he just described himself as doing?",
+      "category": "Camp Escape",
+      "title": "The Lost-and-Found Escalated",
+      "prompt": "In Nathan's dream about Falcon Camp, what turned a phone handover into him fleeing the counselors and police?",
       "options": [
-        "Delivering his mandatory ‘peepee poopoo’ to her",
-        "Giving her a formal daily report on the poop chat",
-        "Asking her to rate his newest fart out of ten"
+        "He accidentally handed over his dab pen too, then snatched it back",
+        "He discovered the phone contained the camp's secret evacuation plan",
+        "He took the counselor's phone instead and refused to trade back"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jacky called it mandatory. His mom's reaction did not suggest she recognized the requirement.",
+      "explanation": "The dream went from an accidental handover to Nathan grabbing the pen back and becoming a runaway fugitive.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2023-03-16",
-          "text": "Just said my mandatory peepee poopoo to my mom"
+          "sender": "Nathan",
+          "date": "2024-07-22",
+          "text": "I had a crazy dream that I was at falcon camp and accidentally gave a counselor my dab pen when I gave them my phone"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-07-22",
+          "text": "so I snatched the pen out of other guys hand and became a runaway fugitive from counselors and the cops"
         }
       ]
     }
