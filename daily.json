@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "edition": 50,
+  "date": "2026-12-26",
+  "edition": 51,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,287 +9,327 @@
   },
   "questions": [
     {
-      "id": "nathan-almost-ben-name-dad-slang",
+      "id": "charlie-creedo-linguistic-improvisation-defense",
       "kind": "single",
-      "category": "Name Origins",
-      "title": "That Name Was Taken",
-      "prompt": "Nathan said he was almost named Ben. What objection did he say his dad had to the name at the time?",
+      "category": "Creative Spelling",
+      "title": "It Was an Artistic Choice",
+      "prompt": "After Charlie wrote ‘creedo’ and brought GPT into the explanation, how did the ornate defense he posted justify the spelling?",
       "options": [
-        "There was already a family dog named Ben",
-        "It sounded too much like the name of a rival football coach",
-        "It was slang for a giant shit"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Nathan brought up the almost-name immediately after announcing he'd just ‘taken a Ben.’",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2022-12-13",
-          "text": "I just took a Ben"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2022-12-13",
-          "text": "I was gonna be a Ben but apparently my dad said that was slang for a giant shit at the time"
-        }
-      ]
-    },
-    {
-      "id": "ben-zach-junior-year-rides-window-screaming",
-      "kind": "single",
-      "category": "The Ride Home",
-      "title": "Windows Down for the Performance",
-      "prompt": "Ben and Zach fondly recalled their junior-year rides home. What were they doing with the car windows rolled down?",
-      "options": [
-        "Moaning and screaming at everyone they passed",
-        "Giving pedestrians fake traffic reports",
-        "Narrating every turn like a rally race"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Zach said it would make his day every time. The people outside the car had not requested a performance.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2022-10-22",
-          "text": "I just got a flashback to like junior year I would give zach rides home and we’d just roll down the window and moan/scream at everyone we passed"
-        },
-        {
-          "sender": "Zach",
-          "date": "2022-10-22",
-          "text": "That was sooo op"
-        },
-        {
-          "sender": "Zach",
-          "date": "2022-10-22",
-          "text": "Would make my day every time"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-lab-help-dream-expulsion",
-      "kind": "single",
-      "category": "Group Project Nightmare",
-      "title": "The Help Request Escalated",
-      "prompt": "In Jimmy's dream about a lab due with Jonathan and other classmates, what happened when he asked Craig for help?",
-      "options": [
-        "Craig handed him a finished lab written entirely about Pokémon",
-        "Craig reported him to the professors and tried to get him and Jonathan expelled",
-        "Craig made him teach the whole class before agreeing to help"
+        "It was the original Latin spelling, preserved before modern dictionaries ruined it",
+        "It wasn't a misspelling; it was avant-garde linguistic flair and innovation",
+        "It was a secret Fortnite term that only the pioneers were allowed to spell"
       ],
       "answer": [
         1
       ],
-      "explanation": "Dream-Craig took the request straight from group work to an expulsion campaign.",
+      "explanation": "Ronan asked whether that was just misspelling it. Charlie's next verdict was ‘This isn't fun anymore, end.’",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2023-06-22",
+          "text": "Ronan how closer were to tattooing that creedo during peak fortnite era"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2023-06-22",
+          "text": "Hey gpt what is a creedo"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2023-06-22",
+          "text": "Ah, the art of linguistic improvisation! I didn't misspell it; I simply added a touch of avant-garde linguistic flair. Consider it a 'creati-DO' instead of a 'creDO.' Innovation at its finest!\" 😉"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2023-06-22",
+          "text": "Wouldn’t that just be misspelling it"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2023-06-22",
+          "text": "This isn’t fun anymore, end."
+        }
+      ]
+    },
+    {
+      "id": "jacky-evo-pekka-every-buff-building",
+      "kind": "single",
+      "category": "Balance Suggestions",
+      "title": "A Modest Rework",
+      "prompt": "Jacky proposed replacing Evo P.E.K.K.A.'s healing and protection with a different upgrade package. What was his supposedly beneficial redesign?",
+      "options": [
+        "Faster fire, ranged attacks, air targeting, area damage—and it counts as a building",
+        "Double movement, invisibility, unlimited clones—and it costs no elixir",
+        "Permanent shields, reflected spells, instant respawns—and it captures enemy towers"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Nathan responded ‘What the fuck’ while Jacky insisted the game would really benefit.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2025-03-07",
+          "text": "I wish instead of healing and gaining protection on kills evo Pekka instead has a higher rate of fire, becomes ranged, can target air, becomes aoe, and counts as a building"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-03-07",
+          "text": "What the fuck 😂"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-03-07",
+          "text": "Wouldn’t that be so cool"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-03-07",
+          "text": "I think the game would rly benefit"
+        }
+      ]
+    },
+    {
+      "id": "nico-exam-review-classroom-outfit-probability",
+      "kind": "single",
+      "category": "Unassigned Statistics",
+      "title": "Studying a Different Problem",
+      "prompt": "What probability problem had Nico thinking hard instead of paying attention to the review lecture for his exam that day?",
+      "options": [
+        "Every clock on campus showing a different time at once",
+        "Every student guessing the same wrong answer without talking",
+        "Everyone in a classroom repeating their own outfit on two different days"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The review lecture had competition from Nico's spontaneous clothing-probability investigation. Jacky replied that he was on TikTok.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2022-10-06",
+          "text": "Instead of paying attention to the review lexture for my exam today I am thinking of the probability of a everyone in a classroom wearing their same outfits for 2 different days"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2022-10-06",
+          "text": "I’m on tiktok rn"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-dan-lecture-fart-nathan-correction",
+      "kind": "single",
+      "category": "The Fact Check",
+      "title": "That Part Didn't Happen",
+      "prompt": "Jimmy retold the story of Dan farting himself awake in a college lecture. Which embellishment did Nathan immediately correct?",
+      "options": [
+        "That Dan tried to blame the person next to him",
+        "That the professor stopped the lecture and applauded",
+        "That the class had to move to a different room"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Nathan confirmed the story's general greatness, but said Dan hadn't tried to blame anybody. Jimmy said he'd thought there had been a pointing gesture.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2023-09-07",
-          "text": "when I asked for help Craig reported me to the professors and tried to get me and Jonathan expelled for it"
+          "date": "2022-04-21",
+          "text": "That story about Dan farting himself awake in a college lecture is sop"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-04-21",
+          "text": "but he tried to blame the person next to him and nobody believed him"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2022-04-21",
+          "text": "He didn’t try to blame it on anyone lol"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2022-04-21",
+          "text": "But yes op"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-04-21",
+          "text": "I thought he said he pointed to the dude next to him lol"
         }
       ]
     },
     {
-      "id": "nico-ai-customer-service-grammar-correction",
+      "id": "ronan-stephen-a-gif-search-explanation",
       "kind": "single",
-      "category": "Customer Support",
-      "title": "Your Feedback Has Been Received",
-      "prompt": "Ronan corrected Nico's use of ‘well praised’ as redundant. How did Nico respond?",
+      "category": "Send the Search Instead",
+      "title": "Please Imagine the GIF",
+      "prompt": "Ronan tried to find the ‘stay off the weed’ GIF by searching Stephen A. Smith. What did he send chat instead?",
       "options": [
-        "He asked chat to vote on whether Ronan was allowed to edit him",
-        "He reposted the explanation with ‘well praised’ in every sentence",
-        "He agreed in cheerful AI-assistant language and asked if he could help with anything else"
+        "A voice message attempting to perform the entire GIF himself",
+        "A poll asking which athlete was supposed to be in the GIF",
+        "A text explaining the search and why he was saying it instead of sending the GIF"
       ],
       "answer": [
         2
       ],
-      "explanation": "Jacky concluded that Nico, rather than Charlie, had been turned into an AI agent.",
+      "explanation": "His follow-up was that perhaps he needed to receive the GIF himself.",
       "receipts": [
         {
           "sender": "Ronan",
-          "date": "2025-03-11",
-          "text": "Maybe well regarded or highly praised… you can’t really praise something poorly so the use of “well” there is a bit redundant in my opinion"
+          "date": "2025-01-31",
+          "text": "I tried to get the stay off the weed gif and just googled “stephen a smith” but i’m saying that instead of sending the gif"
         },
         {
-          "sender": "Nico",
-          "date": "2025-03-11",
-          "text": "Hi ronan, you are right! Highly praised would be a more fitting description for this beverage, as it provides less redundancy. Anything else I can help you with?😊"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-03-11",
-          "text": "Out of all of us it wasn’t Charlie who got turned into an ai agent it was nico"
+          "sender": "Ronan",
+          "date": "2025-01-31",
+          "text": "Perhaps i myself need to receive said gif…"
         }
       ]
     },
     {
-      "id": "dimitri-apocalypse-rodrick-rules-memorization",
+      "id": "nathan-lego-celebration-message-distraction",
       "kind": "single",
-      "category": "Preserve the Classics",
-      "title": "Future Generations Need This",
-      "prompt": "Nathan proposed memorizing famous books in case of a Fahrenheit 451-style apocalypse. Which vital text did Dimitri volunteer to preserve?",
+      "category": "Before He Hit Send",
+      "title": "The Celebration Started Early",
+      "prompt": "Nathan meant to tell chat ‘this deal calls for a Lego set celebration.’ What interrupted him before he could say it?",
       "options": [
-        "Diary of a Wimpy Kid: Rodrick Rules",
-        "The Very Hungry Caterpillar",
-        "Captain Underpants and the Attack of the Talking Toilets"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Dimitri said it was important that future generations knew these classic texts. Nathan eventually switched his own pick to the LEGO Star Wars visual dictionary.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-07-03",
-          "text": "We all need to all start memorizing 1 famous book each for when Fahrenheit 451 apocalypse happens"
-        },
-        {
-          "sender": "Dimitri",
-          "date": "2024-07-03",
-          "text": "Good idea about to start memorizing diary of a wimpy kid: Rodrick rules"
-        },
-        {
-          "sender": "Dimitri",
-          "date": "2024-07-03",
-          "text": "It’s important that future generations know these classic texts"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-07-03",
-          "text": "I’ve had a change of heart, I will be memorizing LEGO Star Wars the visual dictionary"
-        }
-      ]
-    },
-    {
-      "id": "jacky-homework-six-hour-piano-detour",
-      "kind": "single",
-      "category": "Productive in Another Direction",
-      "title": "Six Hours, Still Ass",
-      "prompt": "Jacky recalled trying to get homework done in high school. What did he end up doing for about six hours instead, while saying he was still bad at it?",
-      "options": [
-        "Practicing a Rubik's cube algorithm",
-        "Playing piano",
-        "Drawing the same Star Wars helmet"
+        "He started calculating how many pieces he'd need to recreate the deal",
+        "He got distracted looking at LEGO sets",
+        "He began assembling a set he'd promised not to open yet"
       ],
       "answer": [
         1
       ],
-      "explanation": "The homework plan became a six-hour piano session. Jacky's own review of the performance remained ‘I'm still ass.’",
+      "explanation": "The LEGO shopping arrived before the announcement that called for LEGO shopping.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2024-03-31",
-          "text": "to get hw done and ended up playing piano for like 6 hours and I’m still ass"
+          "sender": "Nathan",
+          "date": "2024-07-16",
+          "text": "I was gonna say “this deal calls for a Lego set celebration” and then got distratcted looking at them"
         }
       ]
     },
     {
-      "id": "charlie-kenzie-party-empty-house-prank",
+      "id": "charlie-youtube-cheese-listening-life-skill",
       "kind": "single",
-      "category": "Hosting Advice",
-      "title": "A Very Exclusive Gathering",
-      "prompt": "During the long discussion of Kenzie's party, what did Charlie pitch as the ‘funny prank’ for when Kenzie and her friends arrived?",
+      "category": "Life Skills",
+      "title": "The Guide Has Spoken",
+      "prompt": "Nathan teased Charlie about winning games by listening to a guy on YouTube every time. How did Charlie defend that approach?",
       "options": [
-        "The house would be completely empty",
-        "Everyone would pretend they'd been hired as caterers",
-        "Everyone would already be asleep in party hats"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Charlie followed the empty-house proposal with ‘Gotta humble them.’ His hosting plan had eliminated the hosts.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2022-04-22",
-          "text": "Guys funny prank, kenzie and her friends show up and then the house is empty"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2022-04-22",
-          "text": "Gotta humble them"
-        }
-      ]
-    },
-    {
-      "id": "zach-burger-cabinet-jacky-chips-freezer",
-      "kind": "single",
-      "category": "Storage Instructions",
-      "title": "A Joint Storage Problem",
-      "prompt": "Jacky announced he'd put his chips in the freezer. Zach followed with his own food-storage mistake: where had he put a burger he meant to save in the fridge?",
-      "options": [
-        "Inside the microwave with a clean plate on top",
-        "In the freezer beside an empty ice tray",
-        "In a cabinet"
+        "He said the YouTuber should get half the credit on every trophy",
+        "He claimed walkthroughs were harder to follow than the actual boss fights",
+        "He called learning to listen in order to succeed a good life skill"
       ],
       "answer": [
         2
       ],
-      "explanation": "Jacky had frozen the chips; Zach had put the burger in a cabinet. Zach said he eventually noticed.",
+      "explanation": "Nathan countered that learning to think for yourself was also useful. Charlie had already declared that enjoyment was a derivative of performance.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2023-10-05",
-          "text": "Just realized I put my lebron James flamin hot cheddar n cream ruffles in the freezer"
+          "sender": "Charlie",
+          "date": "2024-10-03",
+          "text": "Imagine not actively cheesing everything you do in life"
         },
         {
-          "sender": "Zach",
-          "date": "2023-10-05",
-          "text": "Was baked asf making burgers the other night and I was gonna put one to save in the fridge and then I put it in the cabinet. I eventually realized but lol"
-        }
-      ]
-    },
-    {
-      "id": "ben-dream-private-investigator-unseen-dad",
-      "kind": "single",
-      "category": "Dream Casting",
-      "title": "An Unusual Casting Decision",
-      "prompt": "Ben dreamed that someone's dad was a private investigator following him around. What made the casting especially odd?",
-      "options": [
-        "He'd only ever seen the dad dressed as a cartoon character",
-        "He had no idea what the dad actually looked like",
-        "He knew the dad only through a video-game username"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The dream had cast a specific person's dad without Ben knowing his face.",
-      "receipts": [
+          "sender": "Nathan",
+          "date": "2024-10-03",
+          "text": "Imagine enjoying a gameplay experience and not just winning it by listening to a guy on YouTube every time"
+        },
         {
-          "sender": "Ben",
-          "date": "2023-06-05",
-          "text": "(haveno idea what he looks like) was a private investigator following me around"
+          "sender": "Charlie",
+          "date": "2024-10-03",
+          "text": "Yeah learning to listen to succeed is a good skill in life"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2024-10-03",
+          "text": "Enjoyment is always a derivative of performance"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-10-03",
+          "text": "So is learning to think for yourself 🤠"
         }
       ]
     },
     {
-      "id": "nathan-camp-dream-dab-pen-fugitive",
+      "id": "nico-godfrey-shade-unupgraded-weapon",
       "kind": "single",
-      "category": "Camp Escape",
-      "title": "The Lost-and-Found Escalated",
-      "prompt": "In Nathan's dream about Falcon Camp, what turned a phone handover into him fleeing the counselors and police?",
+      "category": "Accidental Challenge Run",
+      "title": "There Was an Upgrade Menu",
+      "prompt": "After beating the Godfrey shade in Elden Ring, what did Nico realize he'd neglected the whole time?",
       "options": [
-        "He accidentally handed over his dab pen too, then snatched it back",
-        "He discovered the phone contained the camp's secret evacuation plan",
-        "He took the counselor's phone instead and refused to trade back"
+        "Upgrading his weapon—he immediately took it from level 1 to 12",
+        "Equipping a talisman—he'd left every slot empty while saving them for later",
+        "Using a flask upgrade—he'd been carrying all the materials without applying them"
       ],
       "answer": [
         0
       ],
-      "explanation": "The dream went from an accidental handover to Nathan grabbing the pen back and becoming a runaway fugitive.",
+      "explanation": "Nico had beaten the shade before noticing he'd never upgraded the weapon at all. The jump from 1 to 12 felt pretty good.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2024-07-12",
+          "text": "I beat the Godfrey shade and came to the realization that I have never upgraded my weapon so I just went from level 1 to 12 it was so op"
+        }
+      ]
+    },
+    {
+      "id": "jacky-president-four-careers-at-once",
+      "kind": "single",
+      "category": "Presidential Qualifications",
+      "title": "The Job Description Keeps Growing",
+      "prompt": "During the debate about whether presidents should have military backgrounds, what did Jacky sarcastically say a president should be?",
+      "options": [
+        "A CEO, an accountant, a lawyer and a professional athlete simultaneously",
+        "A general, a doctor, an astronaut and a politician simultaneously",
+        "A historian, a pilot, an engineer and a Supreme Court justice simultaneously"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Jacky's résumé requirement covered all the sectors at once. His next unrelated demand was the ability to revoke free speech.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2025-02-01",
+          "text": "A president should be a general a doctor an astronaut a politician all at the same time in case they need to deal with all of these sectors!"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2025-02-01",
+          "text": "On an unrelated note I should be able to revoke free speech"
+        }
+      ]
+    },
+    {
+      "id": "nathan-brain-cheezits-ronan-simulation",
+      "kind": "single",
+      "category": "Human Intelligence Test",
+      "title": "Simulate This, Then",
+      "prompt": "In the argument about simulating a human brain, Nathan said his brain was thinking about Cheez-Its and asked whether that could be simulated. How did Ronan answer?",
+      "options": [
+        "With an assistant-style ‘Here's your picture of Cheez-It crackers! Let me know if you need anything else’",
+        "By insisting a snack craving required a separate supercomputer for every cracker",
+        "By announcing he'd trained a whole model exclusively on cheese-flavored snacks"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The human-brain debate had reached Nathan's snack thoughts. Ronan answered in the voice of an image-generating assistant.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2024-07-22",
-          "text": "I had a crazy dream that I was at falcon camp and accidentally gave a counselor my dab pen when I gave them my phone"
+          "date": "2025-02-03",
+          "text": "My brain is thinking about cheezits can you simulate that"
         },
         {
-          "sender": "Nathan",
-          "date": "2024-07-22",
-          "text": "so I snatched the pen out of other guys hand and became a runaway fugitive from counselors and the cops"
+          "sender": "Ronan",
+          "date": "2025-02-03",
+          "text": "Here’s your picture of Cheez-It crackers! Let me know if you need anything else 😀"
         }
       ]
     }
