@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "edition": 51,
+  "date": "2026-12-27",
+  "edition": 52,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,327 +9,292 @@
   },
   "questions": [
     {
-      "id": "charlie-creedo-linguistic-improvisation-defense",
+      "id": "nathan-sue-nico-no-reason-money",
       "kind": "single",
-      "category": "Creative Spelling",
-      "title": "It Was an Artistic Choice",
-      "prompt": "After Charlie wrote ‘creedo’ and brought GPT into the explanation, how did the ornate defense he posted justify the spelling?",
+      "category": "Legal Strategy",
+      "title": "A Developing Case",
+      "prompt": "Nathan asked for help suing Nico. What had he already worked out about the case?",
       "options": [
-        "It was the original Latin spelling, preserved before modern dictionaries ruined it",
-        "It wasn't a misspelling; it was avant-garde linguistic flair and innovation",
-        "It was a secret Fortnite term that only the pioneers were allowed to spell"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Ronan asked whether that was just misspelling it. Charlie's next verdict was ‘This isn't fun anymore, end.’",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2023-06-22",
-          "text": "Ronan how closer were to tattooing that creedo during peak fortnite era"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2023-06-22",
-          "text": "Hey gpt what is a creedo"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2023-06-22",
-          "text": "Ah, the art of linguistic improvisation! I didn't misspell it; I simply added a touch of avant-garde linguistic flair. Consider it a 'creati-DO' instead of a 'creDO.' Innovation at its finest!\" 😉"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2023-06-22",
-          "text": "Wouldn’t that just be misspelling it"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2023-06-22",
-          "text": "This isn’t fun anymore, end."
-        }
-      ]
-    },
-    {
-      "id": "jacky-evo-pekka-every-buff-building",
-      "kind": "single",
-      "category": "Balance Suggestions",
-      "title": "A Modest Rework",
-      "prompt": "Jacky proposed replacing Evo P.E.K.K.A.'s healing and protection with a different upgrade package. What was his supposedly beneficial redesign?",
-      "options": [
-        "Faster fire, ranged attacks, air targeting, area damage—and it counts as a building",
-        "Double movement, invisibility, unlimited clones—and it costs no elixir",
-        "Permanent shields, reflected spells, instant respawns—and it captures enemy towers"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nathan responded ‘What the fuck’ while Jacky insisted the game would really benefit.",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2025-03-07",
-          "text": "I wish instead of healing and gaining protection on kills evo Pekka instead has a higher rate of fire, becomes ranged, can target air, becomes aoe, and counts as a building"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2025-03-07",
-          "text": "What the fuck 😂"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-03-07",
-          "text": "Wouldn’t that be so cool"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-03-07",
-          "text": "I think the game would rly benefit"
-        }
-      ]
-    },
-    {
-      "id": "nico-exam-review-classroom-outfit-probability",
-      "kind": "single",
-      "category": "Unassigned Statistics",
-      "title": "Studying a Different Problem",
-      "prompt": "What probability problem had Nico thinking hard instead of paying attention to the review lecture for his exam that day?",
-      "options": [
-        "Every clock on campus showing a different time at once",
-        "Every student guessing the same wrong answer without talking",
-        "Everyone in a classroom repeating their own outfit on two different days"
+        "The damages were exactly the price of every LEGO set he'd ever bought",
+        "He wanted the court to award him leadership of the group chat",
+        "He wanted Nico's money, but hadn't thought of a good reason to sue yet"
       ],
       "answer": [
         2
       ],
-      "explanation": "The review lecture had competition from Nico's spontaneous clothing-probability investigation. Jacky replied that he was on TikTok.",
+      "explanation": "The desired payout was clear. The reason for the lawsuit was still an open question.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2024-12-13",
+          "text": "Can u help me sue nico I haven’t thought of a good reason yet but I just wanna take his money"
+        }
+      ]
+    },
+    {
+      "id": "nico-noodle-inc-fallout-production-line",
+      "kind": "single",
+      "category": "Noodle Incorporated",
+      "title": "The Factory Needs You",
+      "prompt": "While Noodle Inc was being imagined as a manufacturing/distribution business, what did Nico picture having to yell at Nathan?",
+      "options": [
+        "Stop building LEGO forklifts and unload the actual truck",
+        "Get off Fallout and fix the production line",
+        "Stop ranking the employees by DragonVale progress"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Jimmy had already predicted three people doing the work while the other seven flamed them for working. Nico supplied the production-floor dialogue.",
       "receipts": [
         {
           "sender": "Nico",
-          "date": "2022-10-06",
-          "text": "Instead of paying attention to the review lexture for my exam today I am thinking of the probability of a everyone in a classroom wearing their same outfits for 2 different days"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2022-10-06",
-          "text": "I’m on tiktok rn"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-dan-lecture-fart-nathan-correction",
-      "kind": "single",
-      "category": "The Fact Check",
-      "title": "That Part Didn't Happen",
-      "prompt": "Jimmy retold the story of Dan farting himself awake in a college lecture. Which embellishment did Nathan immediately correct?",
-      "options": [
-        "That Dan tried to blame the person next to him",
-        "That the professor stopped the lecture and applauded",
-        "That the class had to move to a different room"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nathan confirmed the story's general greatness, but said Dan hadn't tried to blame anybody. Jimmy said he'd thought there had been a pointing gesture.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2022-04-21",
-          "text": "That story about Dan farting himself awake in a college lecture is sop"
+          "date": "2024-10-21",
+          "text": "We were discussing it before, I think 3rd party distribution/manufacturing is our ticket to success"
         },
         {
           "sender": "Jimmy",
-          "date": "2022-04-21",
-          "text": "but he tried to blame the person next to him and nobody believed him"
+          "date": "2024-10-21",
+          "text": "Would be so op when 3/10 people are doing their work and the other 7 start flaming them for working"
         },
-        {
-          "sender": "Nathan",
-          "date": "2022-04-21",
-          "text": "He didn’t try to blame it on anyone lol"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2022-04-21",
-          "text": "But yes op"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2022-04-21",
-          "text": "I thought he said he pointed to the dude next to him lol"
-        }
-      ]
-    },
-    {
-      "id": "ronan-stephen-a-gif-search-explanation",
-      "kind": "single",
-      "category": "Send the Search Instead",
-      "title": "Please Imagine the GIF",
-      "prompt": "Ronan tried to find the ‘stay off the weed’ GIF by searching Stephen A. Smith. What did he send chat instead?",
-      "options": [
-        "A voice message attempting to perform the entire GIF himself",
-        "A poll asking which athlete was supposed to be in the GIF",
-        "A text explaining the search and why he was saying it instead of sending the GIF"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "His follow-up was that perhaps he needed to receive the GIF himself.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2025-01-31",
-          "text": "I tried to get the stay off the weed gif and just googled “stephen a smith” but i’m saying that instead of sending the gif"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-01-31",
-          "text": "Perhaps i myself need to receive said gif…"
-        }
-      ]
-    },
-    {
-      "id": "nathan-lego-celebration-message-distraction",
-      "kind": "single",
-      "category": "Before He Hit Send",
-      "title": "The Celebration Started Early",
-      "prompt": "Nathan meant to tell chat ‘this deal calls for a Lego set celebration.’ What interrupted him before he could say it?",
-      "options": [
-        "He started calculating how many pieces he'd need to recreate the deal",
-        "He got distracted looking at LEGO sets",
-        "He began assembling a set he'd promised not to open yet"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The LEGO shopping arrived before the announcement that called for LEGO shopping.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-07-16",
-          "text": "I was gonna say “this deal calls for a Lego set celebration” and then got distratcted looking at them"
-        }
-      ]
-    },
-    {
-      "id": "charlie-youtube-cheese-listening-life-skill",
-      "kind": "single",
-      "category": "Life Skills",
-      "title": "The Guide Has Spoken",
-      "prompt": "Nathan teased Charlie about winning games by listening to a guy on YouTube every time. How did Charlie defend that approach?",
-      "options": [
-        "He said the YouTuber should get half the credit on every trophy",
-        "He claimed walkthroughs were harder to follow than the actual boss fights",
-        "He called learning to listen in order to succeed a good life skill"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Nathan countered that learning to think for yourself was also useful. Charlie had already declared that enjoyment was a derivative of performance.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2024-10-03",
-          "text": "Imagine not actively cheesing everything you do in life"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-10-03",
-          "text": "Imagine enjoying a gameplay experience and not just winning it by listening to a guy on YouTube every time"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2024-10-03",
-          "text": "Yeah learning to listen to succeed is a good skill in life"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2024-10-03",
-          "text": "Enjoyment is always a derivative of performance"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-10-03",
-          "text": "So is learning to think for yourself 🤠"
-        }
-      ]
-    },
-    {
-      "id": "nico-godfrey-shade-unupgraded-weapon",
-      "kind": "single",
-      "category": "Accidental Challenge Run",
-      "title": "There Was an Upgrade Menu",
-      "prompt": "After beating the Godfrey shade in Elden Ring, what did Nico realize he'd neglected the whole time?",
-      "options": [
-        "Upgrading his weapon—he immediately took it from level 1 to 12",
-        "Equipping a talisman—he'd left every slot empty while saving them for later",
-        "Using a flask upgrade—he'd been carrying all the materials without applying them"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Nico had beaten the shade before noticing he'd never upgraded the weapon at all. The jump from 1 to 12 felt pretty good.",
-      "receipts": [
         {
           "sender": "Nico",
-          "date": "2024-07-12",
-          "text": "I beat the Godfrey shade and came to the realization that I have never upgraded my weapon so I just went from level 1 to 12 it was so op"
+          "date": "2024-10-21",
+          "text": "NATHAN GET OFF FALLOUT AND FUCKING FIX THE PRODUCTION LINE"
         }
       ]
     },
     {
-      "id": "jacky-president-four-careers-at-once",
+      "id": "charlie-jay-z-lunch-studio-quick-song",
       "kind": "single",
-      "category": "Presidential Qualifications",
-      "title": "The Job Description Keeps Growing",
-      "prompt": "During the debate about whether presidents should have military backgrounds, what did Jacky sarcastically say a president should be?",
+      "category": "Lunch Economics",
+      "title": "The Meeting Has Potential",
+      "prompt": "Charlie claimed he could make more than $50,000 from lunch with Jay-Z. What was his plan for the meeting?",
       "options": [
-        "A CEO, an accountant, a lawyer and a professional athlete simultaneously",
-        "A general, a doctor, an astronaut and a politician simultaneously",
-        "A historian, a pilot, an engineer and a Supreme Court justice simultaneously"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Jacky's résumé requirement covered all the sectors at once. His next unrelated demand was the ability to revoke free speech.",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2025-02-01",
-          "text": "A president should be a general a doctor an astronaut a politician all at the same time in case they need to deal with all of these sectors!"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2025-02-01",
-          "text": "On an unrelated note I should be able to revoke free speech"
-        }
-      ]
-    },
-    {
-      "id": "nathan-brain-cheezits-ronan-simulation",
-      "kind": "single",
-      "category": "Human Intelligence Test",
-      "title": "Simulate This, Then",
-      "prompt": "In the argument about simulating a human brain, Nathan said his brain was thinking about Cheez-Its and asked whether that could be simulated. How did Ronan answer?",
-      "options": [
-        "With an assistant-style ‘Here's your picture of Cheez-It crackers! Let me know if you need anything else’",
-        "By insisting a snack craving required a separate supercomputer for every cracker",
-        "By announcing he'd trained a whole model exclusively on cheese-flavored snacks"
+        "Eat at a studio, have Jay-Z try some beats, make a quick song and release it",
+        "Sell tickets to a livestream of Jay-Z reviewing the lunch menu",
+        "Get Jay-Z to sign the restaurant's furniture and auction it off"
       ],
       "answer": [
         0
       ],
-      "explanation": "The human-brain debate had reached Nathan's snack thoughts. Ronan answered in the voice of an image-generating assistant.",
+      "explanation": "Charlie had turned the lunch into a recording session, followed by riding the clout for a couple of years.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2025-02-03",
-          "text": "My brain is thinking about cheezits can you simulate that"
+          "sender": "Charlie",
+          "date": "2022-04-05",
+          "text": "I could make more than 50k off a lunch with Jay z"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2022-04-05",
+          "text": "Wanna hear how I can make more than 50k off a lunch with Jay z? We have lunch at a studio and have him sample some beats and make a quick song and drop it"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2022-04-05",
+          "text": "Ride the clout for a couple years"
+        }
+      ]
+    },
+    {
+      "id": "jacky-scout-ronan-zero-rep-gym-visitor",
+      "kind": "single",
+      "category": "Field Intelligence",
+      "title": "A Different Explanation",
+      "prompt": "Ronan described someone working in on his calf-raise machine, struggling with the adjustment and leaving without doing a rep. How did Jacky reframe the encounter?",
+      "options": [
+        "The visitor was conducting a secret inspection of the gym equipment",
+        "It was a rival gym trying to recruit Ronan as a trainer",
+        "One of Jacky's scouts had run into Ronan, and Ronan hadn't noticed"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Ronan had reported a weird gym interaction. Jacky announced that one of his scouts had already reported back.",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2023-06-06",
+          "text": "i asked him how much he wants on there and he said he wanted to do the same weight (2 plates each side), struggled with the adjustable bar for 5 minutes, wiped the machine down in between our sets, left without saying anything"
         },
         {
           "sender": "Ronan",
-          "date": "2025-02-03",
-          "text": "Here’s your picture of Cheez-It crackers! Let me know if you need anything else 😀"
+          "date": "2023-06-06",
+          "text": "Didn’t do a single rep. Weirdest gym interaction ever"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2023-06-06",
+          "text": "Guys one of my scouts has reported back to me he ran into ronan but I don’t think he noticed"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-newton-apple-leaves-dropped-things",
+      "kind": "single",
+      "category": "Peer Review",
+      "title": "Things Were Falling Before That",
+      "prompt": "What bothered Jimmy about the familiar story that Newton discovered gravity when an apple hit his head?",
+      "options": [
+        "Leaves had already been falling, and people had dropped things before",
+        "Nobody had checked whether the apple was actually ripe",
+        "The tree should have received equal credit for the discovery"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Dimitri was wondering why they'd been taught the equation without an explanation of gravity. Jimmy was questioning why the apple was apparently the first falling object anybody noticed.",
+      "receipts": [
+        {
+          "sender": "Dimitri",
+          "date": "2024-10-24",
+          "text": "Y’all ever think about how they never really explained how gravity worked they just gave us the equation of how to measure it"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2024-10-24",
+          "text": "I think about how people are like “he discovered gravity when an apple hit his head” as if leaves weren’t falling down or nobody dropped something before that"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-gym-big-moves-motivational-joke",
+      "kind": "single",
+      "category": "Inspirational Posting",
+      "title": "Make Big Moves",
+      "prompt": "In Jimmy's deliberately awful motivational gym joke, farting fifty times went unnoticed. What ‘big move’ supposedly got him beaten up and banned instead?",
+      "options": [
+        "Using every machine as a coat rack",
+        "Shitting in the gym",
+        "Bringing his own bench and refusing to share"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The closing life lesson was that nobody cares unless you make big moves. Jimmy had found an unusually bad example to motivate people with.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2023-10-04",
+          "text": "If I fart 50 times in the gym nobody notices, but when I shit in the gym I get beat up and banned, nobody cares in life unless you make big moves💯"
+        }
+      ]
+    },
+    {
+      "id": "zach-shrooms-brain-video-kicked-in",
+      "kind": "single",
+      "category": "The Demonstration Has Begun",
+      "title": "The Video Became Relevant",
+      "prompt": "Zach recalled the effects kicking in for everyone while they watched a video together. What had they chosen to watch?",
+      "options": [
+        "A video explaining how shrooms affect the brain",
+        "A time-lapse of mushrooms growing out of a carpet",
+        "A cooking tutorial that kept forgetting to add the mushrooms"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "They were watching the explanation as the effects started. Zach described the timing as freaky.",
+      "receipts": [
+        {
+          "sender": "Zach",
+          "date": "2022-05-11",
+          "text": "That’s hax. Remember we watched the video about how shrooms affects ur brain and like as we were watching the video it started to kick in for all of us"
+        },
+        {
+          "sender": "Zach",
+          "date": "2022-05-11",
+          "text": "That was freaky 😂😂😂"
+        }
+      ]
+    },
+    {
+      "id": "jacky-calling-confiscated-phone-loses-own",
+      "kind": "single",
+      "category": "Classroom Tactics",
+      "title": "The Call Came From Jacky",
+      "prompt": "After a teacher took Tyler's phone, Tyler asked Jacky to call it. What happened when the teacher felt it ring and saw who was calling?",
+      "options": [
+        "She answered and made Jacky explain the homework to Tyler",
+        "She handed it back because Tyler had proved it was his",
+        "She took Jacky's phone too"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Calling the first confiscated phone cost Jacky his own phone as well.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2024-09-06",
+          "text": "One time she took Tyler’s phone"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2024-09-06",
+          "text": "Tyler was like yo call my phone and she felt it and saw it was me and took my phone too"
+        }
+      ]
+    },
+    {
+      "id": "ronan-gorilla-feed-already-researched-bulk",
+      "kind": "single",
+      "category": "Meal Prep Research",
+      "title": "This Has Already Been Investigated",
+      "prompt": "Nathan suggested Ronan buy gorilla feed, ‘like for the zoo but for you.’ Why was Ronan ready with a quick objection?",
+      "options": [
+        "He'd already bought a bag and discovered the serving size was an entire bucket",
+        "He'd already looked into it while bulking in 2023",
+        "He'd asked a zookeeper and been told he needed a gorilla license"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Ronan said the macros weren't good. This was a proposal he had already investigated during a previous bulk.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2025-02-21",
+          "text": "Bro hear me out just buy gorilla feed"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-02-21",
+          "text": "Like for the zoo but for you"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-02-21",
+          "text": "Gorilla feed is not good macros"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-02-21",
+          "text": "Already looked into that when i was on the bulk in 2023"
+        }
+      ]
+    },
+    {
+      "id": "nathan-fantasy-wnba-phone-facetime-attention",
+      "kind": "single",
+      "category": "Supervised Spectating",
+      "title": "You Have to Actually Watch",
+      "prompt": "Nathan described a fantasy-bracket punishment that required attending a WNBA game. What was the phone rule?",
+      "options": [
+        "No phone use except FaceTiming to prove he was paying attention",
+        "He had to livestream his reactions for the entire game",
+        "Every phone unlock added another game to the punishment"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Showing up wasn't enough. The exception to the phone ban existed specifically to demonstrate that he was watching.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2022-12-19",
+          "text": "The 14th place of our fantasy brackets punishment is to go to a WNBA game and he can’t go on his phone except to FaceTime and show he’s paying attention"
         }
       ]
     }
