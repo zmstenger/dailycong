@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "edition": 52,
+  "date": "2026-12-28",
+  "edition": 53,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,292 +9,277 @@
   },
   "questions": [
     {
-      "id": "nathan-sue-nico-no-reason-money",
+      "id": "jimmy-dominos-pizza-disappears-walk-home",
       "kind": "single",
-      "category": "Legal Strategy",
-      "title": "A Developing Case",
-      "prompt": "Nathan asked for help suing Nico. What had he already worked out about the case?",
+      "category": "Takeout",
+      "title": "Delivery Confirmed",
+      "prompt": "Jimmy walked half a mile to collect a free Domino’s pizza. His roommate saw him return and asked where the pizza was. What happened?",
       "options": [
-        "The damages were exactly the price of every LEGO set he'd ever bought",
-        "He wanted the court to award him leadership of the group chat",
-        "He wanted Nico's money, but hadn't thought of a good reason to sue yet"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The desired payout was clear. The reason for the lawsuit was still an open question.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-12-13",
-          "text": "Can u help me sue nico I haven’t thought of a good reason yet but I just wanna take his money"
-        }
-      ]
-    },
-    {
-      "id": "nico-noodle-inc-fallout-production-line",
-      "kind": "single",
-      "category": "Noodle Incorporated",
-      "title": "The Factory Needs You",
-      "prompt": "While Noodle Inc was being imagined as a manufacturing/distribution business, what did Nico picture having to yell at Nathan?",
-      "options": [
-        "Stop building LEGO forklifts and unload the actual truck",
-        "Get off Fallout and fix the production line",
-        "Stop ranking the employees by DragonVale progress"
+        "He redeemed the points at the wrong Domino’s",
+        "He ate the entire pizza on the walk home",
+        "He left it at the counter while getting napkins"
       ],
       "answer": [
         1
       ],
-      "explanation": "Jimmy had already predicted three people doing the work while the other seven flamed them for working. Nico supplied the production-floor dialogue.",
+      "explanation": "The pizza made the trip. It just arrived inside Jimmy.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2024-07-24",
+          "text": "when I got back he was like “didn’t you just get pizza?” And I said yeah and he’s like ok so where is it and I had eaten the whole thing while walking home😭"
+        }
+      ]
+    },
+    {
+      "id": "jacky-game-making-dad-ceo-moving-goalposts",
+      "kind": "single",
+      "category": "Career progression",
+      "title": "New Objective Unlocked",
+      "prompt": "Jacky’s dad had spent years telling him to stop playing video games and make them instead. Once Jacky actually started making them, what became the new expectation?",
+      "options": [
+        "Make games that his dad could beat",
+        "Teach his dad to make them too",
+        "Become a CEO with a company on the stock market"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Making games cleared the tutorial. Now apparently it was time to run a publicly traded company.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2023-03-15",
+          "text": "My dad really telling me to make commercially successful software and start my own company to be on the stock market rn"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2023-03-15",
+          "text": "It’s not a super serious thing but he’s been telling me to instead of play video games to make them for years and now I’m actually doing that he says I should be ceo 😭"
+        }
+      ]
+    },
+    {
+      "id": "nico-custom-didnt-ask-paragraph-reaction",
+      "kind": "single",
+      "category": "Chat features",
+      "title": "The Update He Wanted",
+      "prompt": "Nico wanted Apple to add Discord-style custom image reactions. What use case made the feature sound ‘so broken’ to him?",
+      "options": [
+        "Slapping a ‘didn’t ask’ sticker onto someone’s paragraph",
+        "Putting a tiny version of the same paragraph underneath it",
+        "Reacting to every message with the sender’s own face"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "A whole paragraph could be met with one sticker. Maximum dismissal, minimum typing.",
       "receipts": [
         {
           "sender": "Nico",
-          "date": "2024-10-21",
-          "text": "We were discussing it before, I think 3rd party distribution/manufacturing is our ticket to success"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-10-21",
-          "text": "Would be so op when 3/10 people are doing their work and the other 7 start flaming them for working"
+          "date": "2025-01-09",
+          "text": "Apple needs to drop the Discord update when you react to messages with custom images"
         },
         {
           "sender": "Nico",
-          "date": "2024-10-21",
-          "text": "NATHAN GET OFF FALLOUT AND FUCKING FIX THE PRODUCTION LINE"
+          "date": "2025-01-09",
+          "text": "Need a didn’t ask sticker"
+        },
+        {
+          "sender": "Nico",
+          "date": "2025-01-09",
+          "text": "It would be so broken"
+        },
+        {
+          "sender": "Nico",
+          "date": "2025-01-09",
+          "text": "Someone sends a paragraph and you just slap a didn’t ask reaction on it"
         }
       ]
     },
     {
-      "id": "charlie-jay-z-lunch-studio-quick-song",
+      "id": "ronan-work-bathroom-walking-rebuttal",
       "kind": "single",
-      "category": "Lunch Economics",
-      "title": "The Meeting Has Potential",
-      "prompt": "Charlie claimed he could make more than $50,000 from lunch with Jay-Z. What was his plan for the meeting?",
+      "category": "Workplace dialogue",
+      "title": "Already in Motion",
+      "prompt": "Ronan posted that he’d been written up at work, then shared a bathroom exchange. When ‘I’m running to the bathroom rq’ was met with ‘No ur not,’ what was his comeback?",
       "options": [
-        "Eat at a studio, have Jay-Z try some beats, make a quick song and release it",
-        "Sell tickets to a livestream of Jay-Z reviewing the lunch menu",
-        "Get Jay-Z to sign the restaurant's furniture and auction it off"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Charlie had turned the lunch into a recording session, followed by riding the clout for a couple of years.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2022-04-05",
-          "text": "I could make more than 50k off a lunch with Jay z"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2022-04-05",
-          "text": "Wanna hear how I can make more than 50k off a lunch with Jay z? We have lunch at a studio and have him sample some beats and make a quick song and drop it"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2022-04-05",
-          "text": "Ride the clout for a couple years"
-        }
-      ]
-    },
-    {
-      "id": "jacky-scout-ronan-zero-rep-gym-visitor",
-      "kind": "single",
-      "category": "Field Intelligence",
-      "title": "A Different Explanation",
-      "prompt": "Ronan described someone working in on his calf-raise machine, struggling with the adjustment and leaving without doing a rep. How did Jacky reframe the encounter?",
-      "options": [
-        "The visitor was conducting a secret inspection of the gym equipment",
-        "It was a rival gym trying to recruit Ronan as a trainer",
-        "One of Jacky's scouts had run into Ronan, and Ronan hadn't noticed"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Ronan had reported a weird gym interaction. Jacky announced that one of his scouts had already reported back.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2023-06-06",
-          "text": "i asked him how much he wants on there and he said he wanted to do the same weight (2 plates each side), struggled with the adjustable bar for 5 minutes, wiped the machine down in between our sets, left without saying anything"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2023-06-06",
-          "text": "Didn’t do a single rep. Weirdest gym interaction ever"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2023-06-06",
-          "text": "Guys one of my scouts has reported back to me he ran into ronan but I don’t think he noticed"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-newton-apple-leaves-dropped-things",
-      "kind": "single",
-      "category": "Peer Review",
-      "title": "Things Were Falling Before That",
-      "prompt": "What bothered Jimmy about the familiar story that Newton discovered gravity when an apple hit his head?",
-      "options": [
-        "Leaves had already been falling, and people had dropped things before",
-        "Nobody had checked whether the apple was actually ripe",
-        "The tree should have received equal credit for the discovery"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Dimitri was wondering why they'd been taught the equation without an explanation of gravity. Jimmy was questioning why the apple was apparently the first falling object anybody noticed.",
-      "receipts": [
-        {
-          "sender": "Dimitri",
-          "date": "2024-10-24",
-          "text": "Y’all ever think about how they never really explained how gravity worked they just gave us the equation of how to measure it"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2024-10-24",
-          "text": "I think about how people are like “he discovered gravity when an apple hit his head” as if leaves weren’t falling down or nobody dropped something before that"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-gym-big-moves-motivational-joke",
-      "kind": "single",
-      "category": "Inspirational Posting",
-      "title": "Make Big Moves",
-      "prompt": "In Jimmy's deliberately awful motivational gym joke, farting fifty times went unnoticed. What ‘big move’ supposedly got him beaten up and banned instead?",
-      "options": [
-        "Using every machine as a coat rack",
-        "Shitting in the gym",
-        "Bringing his own bench and refusing to share"
+        "Ask why he’d been given the bathroom key, then",
+        "Point out that they could already see him walking there",
+        "Explain that he was narrating rather than asking"
       ],
       "answer": [
         1
       ],
-      "explanation": "The closing life lesson was that nobody cares unless you make big moves. Jimmy had found an unusually bad example to motivate people with.",
+      "explanation": "The rebuttal came with a live demonstration: he was already walking there.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2023-10-04",
-          "text": "If I fart 50 times in the gym nobody notices, but when I shit in the gym I get beat up and banned, nobody cares in life unless you make big moves💯"
+          "sender": "Ronan",
+          "date": "2022-06-04",
+          "text": "Just got written up at work"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2022-06-04",
+          "text": "“I’m running to the bathroom rq”\n“No ur not”\n“Thats crazy cuz u see me walking there rn”"
         }
       ]
     },
     {
-      "id": "zach-shrooms-brain-video-kicked-in",
+      "id": "charlie-twin-triplet-ronan-quadruplet-count",
       "kind": "single",
-      "category": "The Demonstration Has Begun",
-      "title": "The Video Became Relevant",
-      "prompt": "Zach recalled the effects kicking in for everyone while they watched a video together. What had they chosen to watch?",
+      "category": "Group administration",
+      "title": "The Count Was Restarted",
+      "prompt": "After Charlie said ‘Twin’ and Aidan said ‘Triplet,’ Charlie noticed Ronan had already been ‘first second.’ How did he resolve the family-tree bookkeeping?",
       "options": [
-        "A video explaining how shrooms affect the brain",
-        "A time-lapse of mushrooms growing out of a carpet",
-        "A cooking tutorial that kept forgetting to add the mushrooms"
+        "Ronan could be a quadruplet because the count had restarted",
+        "Ronan had to be an only child until the next count",
+        "Everyone would stay twins and Aidan would lose his place"
       ],
       "answer": [
         0
       ],
-      "explanation": "They were watching the explanation as the effects started. Zach described the timing as freaky.",
+      "explanation": "Charlie acknowledged Ronan’s earlier placement, then assigned him quadruplet anyway. The restarted count apparently had authority.",
       "receipts": [
         {
-          "sender": "Zach",
-          "date": "2022-05-11",
-          "text": "That’s hax. Remember we watched the video about how shrooms affects ur brain and like as we were watching the video it started to kick in for all of us"
+          "sender": "Charlie",
+          "date": "2025-03-25",
+          "text": "Twin"
         },
         {
-          "sender": "Zach",
-          "date": "2022-05-11",
-          "text": "That was freaky 😂😂😂"
+          "sender": "Aidan",
+          "date": "2025-03-25",
+          "text": "Triplet"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2025-03-25",
+          "text": "Technically ronan was first second, but we can assign him quadruplet since we restarted count"
         }
       ]
     },
     {
-      "id": "jacky-calling-confiscated-phone-loses-own",
+      "id": "nathan-childhood-dream-roof-floating-wakeup",
       "kind": "single",
-      "category": "Classroom Tactics",
-      "title": "The Call Came From Jacky",
-      "prompt": "After a teacher took Tyler's phone, Tyler asked Jacky to call it. What happened when the teacher felt it ring and saw who was calling?",
+      "category": "Dream endings",
+      "title": "An Unusual Landing",
+      "prompt": "Nathan remembered a childhood dream in which he floated back toward his house. What finally woke him up?",
       "options": [
-        "She answered and made Jacky explain the homework to Tyler",
-        "She handed it back because Tyler had proved it was his",
-        "She took Jacky's phone too"
+        "Getting caught in the chimney on the way down",
+        "The roof bouncing him back into the sky",
+        "Passing through the roof and landing in his bed"
       ],
       "answer": [
         2
       ],
-      "explanation": "Calling the first confiscated phone cost Jacky his own phone as well.",
+      "explanation": "He remembered feeling the descent, then waking when he reached the bed. Even the dream’s exit had a travel animation.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2024-09-06",
-          "text": "One time she took Tyler’s phone"
+          "sender": "Nathan",
+          "date": "2024-07-30",
+          "text": "One time I remember gently floating back from wherever the fuck I was dreaming at down into my house, I passed through the roof and floated down into bed where my body was and I could feel the floating, then when I hit the bed I woke up"
         },
         {
-          "sender": "Jacky",
-          "date": "2024-09-06",
-          "text": "Tyler was like yo call my phone and she felt it and saw it was me and took my phone too"
+          "sender": "Nathan",
+          "date": "2024-07-30",
+          "text": "I was 5"
         }
       ]
     },
     {
-      "id": "ronan-gorilla-feed-already-researched-bulk",
+      "id": "ben-fast-furious-undercover-cop-realization",
       "kind": "single",
-      "category": "Meal Prep Research",
-      "title": "This Has Already Been Investigated",
-      "prompt": "Nathan suggested Ronan buy gorilla feed, ‘like for the zoo but for you.’ Why was Ronan ready with a quick objection?",
+      "category": "Movie revelations",
+      "title": "The Case Has Been Cracked",
+      "prompt": "Ben announced he was ‘last night years old’ when a key detail of Fast & Furious finally clicked. What had he just figured out?",
       "options": [
-        "He'd already bought a bag and discovered the serving size was an entire bucket",
-        "He'd already looked into it while bulking in 2023",
-        "He'd asked a zookeeper and been told he needed a gorilla license"
+        "The races weren’t taking place in chronological order",
+        "Paul Walker’s character was an undercover cop",
+        "Vin Diesel’s character wasn’t actually named Diesel"
       ],
       "answer": [
         1
       ],
-      "explanation": "Ronan said the macros weren't good. This was a proposal he had already investigated during a previous bulk.",
+      "explanation": "The undercover operation had apparently worked on Ben too.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2025-02-21",
-          "text": "Bro hear me out just buy gorilla feed"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2025-02-21",
-          "text": "Like for the zoo but for you"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-02-21",
-          "text": "Gorilla feed is not good macros"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-02-21",
-          "text": "Already looked into that when i was on the bulk in 2023"
+          "sender": "Ben",
+          "date": "2023-08-11",
+          "text": "I was last night years old when i found out paul walker’s character was an undercover cop in fast and furious"
         }
       ]
     },
     {
-      "id": "nathan-fantasy-wnba-phone-facetime-attention",
+      "id": "jacky-squat-445-instagram-reel-anticlimax",
       "kind": "single",
-      "category": "Supervised Spectating",
-      "title": "You Have to Actually Watch",
-      "prompt": "Nathan described a fantasy-bracket punishment that required attending a WNBA game. What was the phone rule?",
+      "category": "Gym spectators",
+      "title": "The Reel Didn’t Happen",
+      "prompt": "Jacky watched someone mentally prepare for a 445 squat for about twenty minutes and thought he was about to witness an Instagram reel. What follow-up did he post?",
       "options": [
-        "No phone use except FaceTiming to prove he was paying attention",
-        "He had to livestream his reactions for the entire game",
-        "Every phone unlock added another game to the punishment"
+        "The lifter asked him to film the warmup instead",
+        "The lifter put the weights back and left",
+        "The lifter did not break in half"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Jacky’s dramatic buildup ended with the reassuringly uneventful report that the guy remained in one piece.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2024-02-21",
+          "text": "Today dude at the squat rack in front of me was tryna squat 445 and he was mentally preparing for like 20 minutes I thought i was gonna witness an Instagram reel"
+        },
+        {
+          "sender": "Jacky",
+          "date": "2024-02-21",
+          "text": "He did not break in half"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-late-eight-am-never-class-again",
+      "kind": "single",
+      "category": "Morning confusion",
+      "title": "Attendance No Longer Required",
+      "prompt": "Jimmy woke up on a couch thinking he was late to an 8 a.m. class. What realization ended the emergency?",
+      "options": [
+        "He never had class again",
+        "The 8 a.m. class was actually at 8 p.m.",
+        "He was already in the classroom"
       ],
       "answer": [
         0
       ],
-      "explanation": "Showing up wasn't enough. The exception to the phone ban existed specifically to demonstrate that he was watching.",
+      "explanation": "The class panic survived longer than the classes did.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2022-12-19",
-          "text": "The 14th place of our fantasy brackets punishment is to go to a WNBA game and he can’t go on his phone except to FaceTime and show he’s paying attention"
+          "sender": "Jimmy",
+          "date": "2024-07-30",
+          "text": "thinking I was late to an 8am class then realized I never have class again"
+        }
+      ]
+    },
+    {
+      "id": "charlie-dream-mandarin-how-created-language",
+      "kind": "single",
+      "category": "Dream logic",
+      "title": "Who Wrote the Dialogue?",
+      "prompt": "Someone spoke Mandarin in Charlie’s dream. What part of his own dream did he immediately question?",
+      "options": [
+        "Why the conversation didn’t come with subtitles",
+        "Why everyone else understood him perfectly",
+        "How he created the dialogue without knowing Mandarin"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Charlie woke up wondering how his brain had supplied a language he didn’t know.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2024-02-03",
+          "text": "I had a dream were someone was talking in mandarin but how I create that ion even know it"
         }
       ]
     }
