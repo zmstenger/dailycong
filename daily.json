@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "edition": 53,
+  "date": "2026-12-29",
+  "edition": 54,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,277 +9,262 @@
   },
   "questions": [
     {
-      "id": "jimmy-dominos-pizza-disappears-walk-home",
+      "id": "nathan-digital-touch-preemptive-chat-return",
       "kind": "single",
-      "category": "Takeout",
-      "title": "Delivery Confirmed",
-      "prompt": "Jimmy walked half a mile to collect a free Domino’s pizza. His roommate saw him return and asked where the pizza was. What happened?",
+      "category": "Chat survival",
+      "title": "Have an Exit Strategy",
+      "prompt": "Nathan remembered people preparing to say something that might get them kicked from chat. What did they send preemptively so they could ‘cheese themselves back in’?",
       "options": [
-        "He redeemed the points at the wrong Domino’s",
-        "He ate the entire pizza on the walk home",
-        "He left it at the counter while getting napkins"
+        "A calendar invitation that added everyone back automatically",
+        "A Digital Touch message",
+        "Their own contact card with an Add to Chat button"
       ],
       "answer": [
         1
       ],
-      "explanation": "The pizza made the trip. It just arrived inside Jimmy.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2024-07-24",
-          "text": "when I got back he was like “didn’t you just get pizza?” And I said yeah and he’s like ok so where is it and I had eaten the whole thing while walking home😭"
-        }
-      ]
-    },
-    {
-      "id": "jacky-game-making-dad-ceo-moving-goalposts",
-      "kind": "single",
-      "category": "Career progression",
-      "title": "New Objective Unlocked",
-      "prompt": "Jacky’s dad had spent years telling him to stop playing video games and make them instead. Once Jacky actually started making them, what became the new expectation?",
-      "options": [
-        "Make games that his dad could beat",
-        "Teach his dad to make them too",
-        "Become a CEO with a company on the stock market"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Making games cleared the tutorial. Now apparently it was time to run a publicly traded company.",
-      "receipts": [
-        {
-          "sender": "Jacky",
-          "date": "2023-03-15",
-          "text": "My dad really telling me to make commercially successful software and start my own company to be on the stock market rn"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2023-03-15",
-          "text": "It’s not a super serious thing but he’s been telling me to instead of play video games to make them for years and now I’m actually doing that he says I should be ceo 😭"
-        }
-      ]
-    },
-    {
-      "id": "nico-custom-didnt-ask-paragraph-reaction",
-      "kind": "single",
-      "category": "Chat features",
-      "title": "The Update He Wanted",
-      "prompt": "Nico wanted Apple to add Discord-style custom image reactions. What use case made the feature sound ‘so broken’ to him?",
-      "options": [
-        "Slapping a ‘didn’t ask’ sticker onto someone’s paragraph",
-        "Putting a tiny version of the same paragraph underneath it",
-        "Reacting to every message with the sender’s own face"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "A whole paragraph could be met with one sticker. Maximum dismissal, minimum typing.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2025-01-09",
-          "text": "Apple needs to drop the Discord update when you react to messages with custom images"
-        },
-        {
-          "sender": "Nico",
-          "date": "2025-01-09",
-          "text": "Need a didn’t ask sticker"
-        },
-        {
-          "sender": "Nico",
-          "date": "2025-01-09",
-          "text": "It would be so broken"
-        },
-        {
-          "sender": "Nico",
-          "date": "2025-01-09",
-          "text": "Someone sends a paragraph and you just slap a didn’t ask reaction on it"
-        }
-      ]
-    },
-    {
-      "id": "ronan-work-bathroom-walking-rebuttal",
-      "kind": "single",
-      "category": "Workplace dialogue",
-      "title": "Already in Motion",
-      "prompt": "Ronan posted that he’d been written up at work, then shared a bathroom exchange. When ‘I’m running to the bathroom rq’ was met with ‘No ur not,’ what was his comeback?",
-      "options": [
-        "Ask why he’d been given the bathroom key, then",
-        "Point out that they could already see him walking there",
-        "Explain that he was narrating rather than asking"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The rebuttal came with a live demonstration: he was already walking there.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2022-06-04",
-          "text": "Just got written up at work"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2022-06-04",
-          "text": "“I’m running to the bathroom rq”\n“No ur not”\n“Thats crazy cuz u see me walking there rn”"
-        }
-      ]
-    },
-    {
-      "id": "charlie-twin-triplet-ronan-quadruplet-count",
-      "kind": "single",
-      "category": "Group administration",
-      "title": "The Count Was Restarted",
-      "prompt": "After Charlie said ‘Twin’ and Aidan said ‘Triplet,’ Charlie noticed Ronan had already been ‘first second.’ How did he resolve the family-tree bookkeeping?",
-      "options": [
-        "Ronan could be a quadruplet because the count had restarted",
-        "Ronan had to be an only child until the next count",
-        "Everyone would stay twins and Aidan would lose his place"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Charlie acknowledged Ronan’s earlier placement, then assigned him quadruplet anyway. The restarted count apparently had authority.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2025-03-25",
-          "text": "Twin"
-        },
-        {
-          "sender": "Aidan",
-          "date": "2025-03-25",
-          "text": "Triplet"
-        },
-        {
-          "sender": "Charlie",
-          "date": "2025-03-25",
-          "text": "Technically ronan was first second, but we can assign him quadruplet since we restarted count"
-        }
-      ]
-    },
-    {
-      "id": "nathan-childhood-dream-roof-floating-wakeup",
-      "kind": "single",
-      "category": "Dream endings",
-      "title": "An Unusual Landing",
-      "prompt": "Nathan remembered a childhood dream in which he floated back toward his house. What finally woke him up?",
-      "options": [
-        "Getting caught in the chimney on the way down",
-        "The roof bouncing him back into the sky",
-        "Passing through the roof and landing in his bed"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "He remembered feeling the descent, then waking when he reached the bed. Even the dream’s exit had a travel animation.",
+      "explanation": "The escape plan was being sent before the offense. Nathan remembered Digital Touch as the way to get back in.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2024-07-30",
-          "text": "One time I remember gently floating back from wherever the fuck I was dreaming at down into my house, I passed through the roof and floated down into bed where my body was and I could feel the floating, then when I hit the bed I woke up"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-07-30",
-          "text": "I was 5"
+          "date": "2023-06-17",
+          "text": "I just remember that when ppl started saying some dumb shit they’d preemptively send the Digital Touch thing to cheese themselves back in 😂"
         }
       ]
     },
     {
-      "id": "ben-fast-furious-undercover-cop-realization",
+      "id": "nico-engineering-ethics-paper-arguing-piracy",
       "kind": "single",
-      "category": "Movie revelations",
-      "title": "The Case Has Been Cracked",
-      "prompt": "Ben announced he was ‘last night years old’ when a key detail of Fast & Furious finally clicked. What had he just figured out?",
+      "category": "Essay planning",
+      "title": "The Thesis Was the Problem",
+      "prompt": "Nico considered writing his engineering ethics paper about pirating. Why did he abandon the topic?",
       "options": [
-        "The races weren’t taking place in chronological order",
-        "Paul Walker’s character was an undercover cop",
-        "Vin Diesel’s character wasn’t actually named Diesel"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The undercover operation had apparently worked on Ben too.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2023-08-11",
-          "text": "I was last night years old when i found out paul walker’s character was an undercover cop in fast and furious"
-        }
-      ]
-    },
-    {
-      "id": "jacky-squat-445-instagram-reel-anticlimax",
-      "kind": "single",
-      "category": "Gym spectators",
-      "title": "The Reel Didn’t Happen",
-      "prompt": "Jacky watched someone mentally prepare for a 445 squat for about twenty minutes and thought he was about to witness an Instagram reel. What follow-up did he post?",
-      "options": [
-        "The lifter asked him to film the warmup instead",
-        "The lifter put the weights back and left",
-        "The lifter did not break in half"
+        "He couldn’t find any examples that weren’t video games",
+        "He found out Jimmy had already used the topic",
+        "He realized he would end up arguing in favor of piracy"
       ],
       "answer": [
         2
       ],
-      "explanation": "Jacky’s dramatic buildup ended with the reassuringly uneventful report that the guy remained in one piece.",
+      "explanation": "The topic was ethical analysis. Nico could already see which side his paper would take.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2024-02-21",
-          "text": "Today dude at the squat rack in front of me was tryna squat 445 and he was mentally preparing for like 20 minutes I thought i was gonna witness an Instagram reel"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2024-02-21",
-          "text": "He did not break in half"
+          "sender": "Nico",
+          "date": "2025-02-20",
+          "text": "I was gonna write my engineering ethics paper on pirating but I realized I would be arguing for piracy so I decided not to do it"
         }
       ]
     },
     {
-      "id": "jimmy-late-eight-am-never-class-again",
+      "id": "zach-peanut-genius-tactical-fighter-roll-over",
       "kind": "single",
-      "category": "Morning confusion",
-      "title": "Attendance No Longer Required",
-      "prompt": "Jimmy woke up on a couch thinking he was late to an 8 a.m. class. What realization ended the emergency?",
+      "category": "Dog rankings",
+      "title": "A Master Tactician",
+      "prompt": "During a discussion of the group’s dogs, Zach called Peanut ‘a genius tactical fighter.’ What did the parenthetical immediately reveal about Peanut’s actual strategy?",
       "options": [
-        "He never had class again",
-        "The 8 a.m. class was actually at 8 p.m.",
-        "He was already in the classroom"
+        "Get scared and roll over",
+        "Hide behind a bigger dog until the fight was over",
+        "Distract the opponent by bringing it a toy"
       ],
       "answer": [
         0
       ],
-      "explanation": "The class panic survived longer than the classes did.",
+      "explanation": "The tactical briefing lasted exactly as long as it took to reach the parentheses.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2024-07-30",
-          "text": "thinking I was late to an 8am class then realized I never have class again"
+          "sender": "Zach",
+          "date": "2024-06-09",
+          "text": "Peanut a genius tactical fighter 💯 (he would get scared and roll over)"
         }
       ]
     },
     {
-      "id": "charlie-dream-mandarin-how-created-language",
+      "id": "jacky-project-zip-instructions-instead-submission",
       "kind": "single",
-      "category": "Dream logic",
-      "title": "Who Wrote the Dialogue?",
-      "prompt": "Someone spoke Mandarin in Charlie’s dream. What part of his own dream did he immediately question?",
+      "category": "School submissions",
+      "title": "Some Assembly Required",
+      "prompt": "Jacky discovered he’d submitted the wrong ZIP file for a project. What had he handed in?",
       "options": [
-        "Why the conversation didn’t come with subtitles",
-        "Why everyone else understood him perfectly",
-        "How he created the dialogue without knowing Mandarin"
+        "An older project from a completely different class",
+        "The instructions for making the project, instead of the project",
+        "A shortcut pointing to the project on his own computer"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The recipient had everything needed to know what Jacky was supposed to have made.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2023-11-21",
+          "text": "Henlo jits just found out I submitted a zip file containing the instructions I had for a project by accident instead of the zip file of the project itself oopsie poopsie"
+        }
+      ]
+    },
+    {
+      "id": "charlie-linkedin-disruptive-ai-genius-proposal",
+      "kind": "single",
+      "category": "Professional branding",
+      "title": "Bringing a New Perspective",
+      "prompt": "As the chat riffed on being ‘disruptive,’ what LinkedIn persona did Charlie propose trying out?",
+      "options": [
+        "An AI genius, despite saying he didn’t follow AI or know how to code a program",
+        "A retired CEO returning to mentor the entire group",
+        "A recruiter who only accepted applications through voice messages"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Charlie proposed the AI-genius branding, then supplied a fairly comprehensive list of reasons it would be a performance.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2025-02-19",
+          "text": "I should be disruptive and pretend to be an ai genius on my LinkedIn page"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2025-02-19",
+          "text": "I dont touch LinkedIn or follow ai, or know how to code a program, but I can get what I need very fast"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-capra-demon-switch-mystery",
+      "kind": "single",
+      "category": "Dark Souls mysteries",
+      "title": "Who Was Playing My Save?",
+      "prompt": "Jimmy had reached the Depths but said he’d never even seen the Capra Demon until just then. Besides there being another route, what explanation did he float?",
+      "options": [
+        "The game must have mistaken him for a different character",
+        "He had beaten it while thinking it was a regular enemy",
+        "Someone in the group took his Switch and beat the boss for him"
       ],
       "answer": [
         2
       ],
-      "explanation": "Charlie woke up wondering how his brain had supplied a language he didn’t know.",
+      "explanation": "Jimmy’s investigation began with two possibilities: a route he didn’t know about, or someone quietly doing his boss fight.",
       "receipts": [
         {
-          "sender": "Charlie",
-          "date": "2024-02-03",
-          "text": "I had a dream were someone was talking in mandarin but how I create that ion even know it"
+          "sender": "Jimmy",
+          "date": "2022-05-30",
+          "text": "Either one of you guys took my switch and beat Capra demon or there’s another way to get to the depths cuz I had never even seen that fucker until just now"
+        }
+      ]
+    },
+    {
+      "id": "nico-skateboard-in-hand-bench-prank",
+      "kind": "single",
+      "category": "Campus encounters",
+      "title": "Got Him, Apparently",
+      "prompt": "A man on a bench told Nico he’d left his skateboard over there, then celebrated with ‘HA! GOTEEM.’ Why was the prank particularly confusing?",
+      "options": [
+        "Nico was already holding the skateboard",
+        "The man was the one riding Nico’s skateboard",
+        "Nico had never owned a skateboard"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The supposedly forgotten skateboard was in Nico’s hand. Ronan classified the incident as an NPC encounter.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2022-04-17",
+          "text": "said “you left your skateboard over  there” when I had it in my hand then said “HA! GOTEEM”"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2022-04-17",
+          "text": "Npc encounter"
+        }
+      ]
+    },
+    {
+      "id": "nathan-argument-wall-breaker-town-hall-metaphor",
+      "kind": "single",
+      "category": "Debate tactics",
+      "title": "Your Defenses Are Falling",
+      "prompt": "While arguing with Ronan, Nathan suddenly narrated the exchange like a Clash attack. What did he claim was happening?",
+      "options": [
+        "He was farming Ronan for enough gold to upgrade his arguments",
+        "His wall breakers were crumbling Ronan’s walls and he was almost at the town hall",
+        "He was surrendering early to protect his undefeated debate record"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Nathan announced wall-breaker tactics, crumbling walls and an approaching town hall. The conversation had acquired a base layout.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2025-01-05",
+          "text": "I’m using like level 3 wall breaker tactics rn and yur walls are crumbling!"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-01-05",
+          "text": "Dude u better watch out I’m almost at yur town hall"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-cars-normal-speed-two-minute-movie",
+      "kind": "single",
+      "category": "Film fixes",
+      "title": "A Much Shorter Movie",
+      "prompt": "While watching Cars, Jimmy and the others decided McQueen could have won and ended the movie in two minutes by doing what?",
+      "options": [
+        "Driving backward so he could see every other racer",
+        "Letting the pit crew race while he took a break",
+        "Going at a normal speed instead of throwing away his lead"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Jimmy’s supporting evidence was simple: McQueen was already lapping people. The proposed rewrite involved less effort.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2022-04-10",
+          "text": "just went a normal speed he would’ve won and the movie would be 2 minutes long"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-04-10",
+          "text": "He was lapping people"
+        }
+      ]
+    },
+    {
+      "id": "ronan-didnt-read-audible-pink-panther-blues-clues",
+      "kind": "single",
+      "category": "Reading the chat",
+      "title": "He Had Another Priority",
+      "prompt": "Nathan said he’d already figured out Ronan’s cryptic explanation. Ronan kept going anyway. What did Ronan admit when Nathan pointed out he’d said “I got it now”?",
+      "options": [
+        "He was answering a different chat and hadn’t noticed",
+        "He hadn’t read it and just wanted to say Pink Panther and Blue’s Clues",
+        "He’d deliberately hidden the answer inside an earlier message"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The mystery was solved. Ronan was still enjoying the part where he got to announce cartoon names.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2025-01-05",
+          "text": "I got it now but a straightforward answer instead of…that, could’ve gone hard 💯💯💯"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2025-01-05",
+          "text": "And I said “I got it now”"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-01-05",
+          "text": "Ok i didn’t read it i just wanted to audible pink panther and blues clues"
         }
       ]
     }
