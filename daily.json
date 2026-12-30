@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "edition": 54,
+  "date": "2026-12-30",
+  "edition": 55,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,262 +9,282 @@
   },
   "questions": [
     {
-      "id": "nathan-digital-touch-preemptive-chat-return",
+      "id": "jacky-astromech-head-no-r2d2-red",
       "kind": "single",
-      "category": "Chat survival",
-      "title": "Have an Exit Strategy",
-      "prompt": "Nathan remembered people preparing to say something that might get them kicked from chat. What did they send preemptively so they could ‘cheese themselves back in’?",
+      "category": "Showcase encounters",
+      "title": "Thanks for the Clarification",
+      "prompt": "Jacky asked a capstone group about the astromech head on their table. What correction did someone give the Star Wars guy?",
       "options": [
-        "A calendar invitation that added everyone back automatically",
-        "A Digital Touch message",
-        "Their own contact card with an Add to Chat button"
+        "It wasn’t a robot; it was a remote-control helmet",
+        "It wasn’t an astromech head; it was an R2-D2 head",
+        "It wasn’t finished because they hadn’t installed the Force"
       ],
       "answer": [
         1
       ],
-      "explanation": "The escape plan was being sent before the offense. Nathan remembered Digital Touch as the way to get back in.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2023-06-17",
-          "text": "I just remember that when ppl started saying some dumb shit they’d preemptively send the Digital Touch thing to cheese themselves back in 😂"
-        }
-      ]
-    },
-    {
-      "id": "nico-engineering-ethics-paper-arguing-piracy",
-      "kind": "single",
-      "category": "Essay planning",
-      "title": "The Thesis Was the Problem",
-      "prompt": "Nico considered writing his engineering ethics paper about pirating. Why did he abandon the topic?",
-      "options": [
-        "He couldn’t find any examples that weren’t video games",
-        "He found out Jimmy had already used the topic",
-        "He realized he would end up arguing in favor of piracy"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The topic was ethical analysis. Nico could already see which side his paper would take.",
-      "receipts": [
-        {
-          "sender": "Nico",
-          "date": "2025-02-20",
-          "text": "I was gonna write my engineering ethics paper on pirating but I realized I would be arguing for piracy so I decided not to do it"
-        }
-      ]
-    },
-    {
-      "id": "zach-peanut-genius-tactical-fighter-roll-over",
-      "kind": "single",
-      "category": "Dog rankings",
-      "title": "A Master Tactician",
-      "prompt": "During a discussion of the group’s dogs, Zach called Peanut ‘a genius tactical fighter.’ What did the parenthetical immediately reveal about Peanut’s actual strategy?",
-      "options": [
-        "Get scared and roll over",
-        "Hide behind a bigger dog until the fight was over",
-        "Distract the opponent by bringing it a toy"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "The tactical briefing lasted exactly as long as it took to reach the parentheses.",
-      "receipts": [
-        {
-          "sender": "Zach",
-          "date": "2024-06-09",
-          "text": "Peanut a genius tactical fighter 💯 (he would get scared and roll over)"
-        }
-      ]
-    },
-    {
-      "id": "jacky-project-zip-instructions-instead-submission",
-      "kind": "single",
-      "category": "School submissions",
-      "title": "Some Assembly Required",
-      "prompt": "Jacky discovered he’d submitted the wrong ZIP file for a project. What had he handed in?",
-      "options": [
-        "An older project from a completely different class",
-        "The instructions for making the project, instead of the project",
-        "A shortcut pointing to the project on his own computer"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The recipient had everything needed to know what Jacky was supposed to have made.",
+      "explanation": "Jacky followed up with one more detail: the head was red, not blue.",
       "receipts": [
         {
           "sender": "Jacky",
-          "date": "2023-11-21",
-          "text": "Henlo jits just found out I submitted a zip file containing the instructions I had for a project by accident instead of the zip file of the project itself oopsie poopsie"
-        }
-      ]
-    },
-    {
-      "id": "charlie-linkedin-disruptive-ai-genius-proposal",
-      "kind": "single",
-      "category": "Professional branding",
-      "title": "Bringing a New Perspective",
-      "prompt": "As the chat riffed on being ‘disruptive,’ what LinkedIn persona did Charlie propose trying out?",
-      "options": [
-        "An AI genius, despite saying he didn’t follow AI or know how to code a program",
-        "A retired CEO returning to mentor the entire group",
-        "A recruiter who only accepted applications through voice messages"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Charlie proposed the AI-genius branding, then supplied a fairly comprehensive list of reasons it would be a performance.",
-      "receipts": [
-        {
-          "sender": "Charlie",
-          "date": "2025-02-19",
-          "text": "I should be disruptive and pretend to be an ai genius on my LinkedIn page"
+          "date": "2024-04-23",
+          "text": "At the capstone showcase today there was this group that made a mostly working remote astromech droid and I walked over to them cuz the body was gone and just the head was on their table cuz they were packing up and asked what’s up with the astromech head and dude said no its an R2-D2 head 😐"
         },
         {
-          "sender": "Charlie",
-          "date": "2025-02-19",
-          "text": "I dont touch LinkedIn or follow ai, or know how to code a program, but I can get what I need very fast"
+          "sender": "Jacky",
+          "date": "2024-04-23",
+          "text": "Shit was red btw not blue"
         }
       ]
     },
     {
-      "id": "jimmy-capra-demon-switch-mystery",
+      "id": "nico-ivy-search-silent-locked-bathroom",
       "kind": "single",
-      "category": "Dark Souls mysteries",
-      "title": "Who Was Playing My Save?",
-      "prompt": "Jimmy had reached the Depths but said he’d never even seen the Capra Demon until just then. Besides there being another route, what explanation did he float?",
+      "category": "Search party",
+      "title": "She Wasn’t Answering",
+      "prompt": "Nico had everyone searching for Ivy after he couldn’t find her for an hour. Where was the dog while the search was going on?",
       "options": [
-        "The game must have mistaken him for a different character",
-        "He had beaten it while thinking it was a regular enemy",
-        "Someone in the group took his Switch and beat the boss for him"
+        "Asleep under the car everyone kept walking past",
+        "Following the search party from a safe distance",
+        "Locked in an overlooked bathroom, making no noise"
       ],
       "answer": [
         2
       ],
-      "explanation": "Jimmy’s investigation began with two possibilities: a route he didn’t know about, or someone quietly doing his boss fight.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2022-05-30",
-          "text": "Either one of you guys took my switch and beat Capra demon or there’s another way to get to the depths cuz I had never even seen that fucker until just now"
-        }
-      ]
-    },
-    {
-      "id": "nico-skateboard-in-hand-bench-prank",
-      "kind": "single",
-      "category": "Campus encounters",
-      "title": "Got Him, Apparently",
-      "prompt": "A man on a bench told Nico he’d left his skateboard over there, then celebrated with ‘HA! GOTEEM.’ Why was the prank particularly confusing?",
-      "options": [
-        "Nico was already holding the skateboard",
-        "The man was the one riding Nico’s skateboard",
-        "Nico had never owned a skateboard"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "The supposedly forgotten skateboard was in Nico’s hand. Ronan classified the incident as an NPC encounter.",
+      "explanation": "Nico had checked every room repeatedly, but missed a bathroom. Ivy wasn’t barking, whining or answering their calls.",
       "receipts": [
         {
           "sender": "Nico",
-          "date": "2022-04-17",
-          "text": "said “you left your skateboard over  there” when I had it in my hand then said “HA! GOTEEM”"
+          "date": "2024-08-11",
+          "text": "I checked EVERY room 3x but there was this one bathroom"
         },
         {
-          "sender": "Ronan",
-          "date": "2022-04-17",
-          "text": "Npc encounter"
+          "sender": "Nico",
+          "date": "2024-08-11",
+          "text": "She fucking locked herself in there and wasn’t even whining or barking or responding to our calls"
+        },
+        {
+          "sender": "Nico",
+          "date": "2024-08-11",
+          "text": "Thank god we found her bruh I was so nervous"
         }
       ]
     },
     {
-      "id": "nathan-argument-wall-breaker-town-hall-metaphor",
+      "id": "ben-no-time-history-research-bet-you-wrong",
       "kind": "single",
-      "category": "Debate tactics",
-      "title": "Your Defenses Are Falling",
-      "prompt": "While arguing with Ronan, Nathan suddenly narrated the exchange like a Clash attack. What did he claim was happening?",
+      "category": "Debate preparation",
+      "title": "Evidence to Follow",
+      "prompt": "During a history argument, Ben said he didn’t have time to research it on Google. What verdict did he deliver anyway?",
       "options": [
-        "He was farming Ronan for enough gold to upgrade his arguments",
-        "His wall breakers were crumbling Ronan’s walls and he was almost at the town hall",
-        "He was surrendering early to protect his undefeated debate record"
+        "They were wrong, because he bet they were",
+        "He’d accept whichever answer got the most reactions",
+        "He’d settle it after asking his accounting professor"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The research had a scheduling conflict. The conclusion was already available.",
+      "receipts": [
+        {
+          "sender": "Ben",
+          "date": "2022-09-14",
+          "text": "I don’t have time in my schedule today to research history on google to disprove you guys but just know ur wrong cuz I bet you are"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-jon-gym-photo-hair-grew-back",
+      "kind": "single",
+      "category": "Photo identification",
+      "title": "An Updated Appearance",
+      "prompt": "Jimmy recounted trying to work out using Jon’s gym membership. When he was asked whether the person in the photo was him, what explanation did he give?",
+      "options": [
+        "The camera had stretched his face sideways",
+        "His hair had grown back",
+        "The photo was taken before he started lifting"
       ],
       "answer": [
         1
       ],
-      "explanation": "Nathan announced wall-breaker tactics, crumbling walls and an approaching town hall. The conversation had acquired a base layout.",
+      "explanation": "‘Yeah my hair grew back’ was the entire explanation. Jimmy said he was allowed to work out.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2025-01-05",
-          "text": "I’m using like level 3 wall breaker tactics rn and yur walls are crumbling!"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2025-01-05",
-          "text": "Dude u better watch out I’m almost at yur town hall"
+          "sender": "Jimmy",
+          "date": "2024-07-17",
+          "text": "she said “is this you” and I said “yeah my hair grew back” and she let me workout😭"
         }
       ]
     },
     {
-      "id": "jimmy-cars-normal-speed-two-minute-movie",
+      "id": "nathan-lucas-nico-johannes-fusion-is-johannes",
       "kind": "single",
-      "category": "Film fixes",
-      "title": "A Much Shorter Movie",
-      "prompt": "While watching Cars, Jimmy and the others decided McQueen could have won and ended the movie in two minutes by doing what?",
+      "category": "Resemblance reports",
+      "title": "Half the Comparison Was Right",
+      "prompt": "Lucas replied to Nathan’s story that a guy looked like a ‘Nico Johannes Fusion.’ Who did Nathan say the guy actually was?",
       "options": [
-        "Driving backward so he could see every other racer",
-        "Letting the pit crew race while he took a break",
-        "Going at a normal speed instead of throwing away his lead"
+        "Johannes",
+        "Nico wearing Johannes’s glasses",
+        "Nathan using a face filter"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Lucas had spotted a resemblance to Johannes in a picture of Johannes.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2023-07-14",
+          "text": "Lucas just said to my story “dude look like a nico johannes Fusion” when the guy on my story is in fact johannes lol"
+        }
+      ]
+    },
+    {
+      "id": "ronan-goonshark-gives-up-singing-bear",
+      "kind": "single",
+      "category": "Creative competition",
+      "title": "The Competition Was Everywhere",
+      "prompt": "Ronan announced he was giving up on Goonshark. What competitor did he say he genuinely couldn’t compete with?",
+      "options": [
+        "A raccoon doing album reviews from a trash can",
+        "A motivational shark with its own podcast",
+        "A singing bear that seemed to be everywhere"
       ],
       "answer": [
         2
       ],
-      "explanation": "Jimmy’s supporting evidence was simple: McQueen was already lapping people. The proposed rewrite involved less effort.",
+      "explanation": "Ronan had identified a rival, and the rival was a bear.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2022-04-10",
-          "text": "just went a normal speed he would’ve won and the movie would be 2 minutes long"
+          "sender": "Ronan",
+          "date": "2025-02-23",
+          "text": "Btw guys i’m giving up on goonshark"
         },
         {
-          "sender": "Jimmy",
-          "date": "2022-04-10",
-          "text": "He was lapping people"
+          "sender": "Ronan",
+          "date": "2025-02-23",
+          "text": "Like fully unironically i could not compete with that singing bear"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-02-23",
+          "text": "He is everywhere"
         }
       ]
     },
     {
-      "id": "ronan-didnt-read-audible-pink-panther-blues-clues",
+      "id": "jimmy-jay-eazy-instagram-close-friends-surprise",
       "kind": "single",
-      "category": "Reading the chat",
-      "title": "He Had Another Priority",
-      "prompt": "Nathan said he’d already figured out Ronan’s cryptic explanation. Ronan kept going anyway. What did Ronan admit when Nathan pointed out he’d said “I got it now”?",
+      "category": "Social circles",
+      "title": "Closer Than He Remembered",
+      "prompt": "Jimmy said he liked Jay Eazy as a meme rapper. What discovery made him suspect he’d made a strange decision on an earlier night?",
       "options": [
-        "He was answering a different chat and hadn’t noticed",
-        "He hadn’t read it and just wanted to say Pink Panther and Blue’s Clues",
-        "He’d deliberately hidden the answer inside an earlier message"
+        "Jay Eazy had somehow ended up on his Instagram Close Friends list",
+        "He had made Jay Eazy the administrator of a group chat",
+        "His phone had been sending Jay Eazy his daily screen-time reports"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Jimmy had apparently promoted the meme rapper to Close Friends without remembering the promotion.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2022-11-25",
+          "text": "I like him as a meme rapper but I must’ve been drunk one night cuz I just realized Jay Eazy is on my Instagram close friends list"
+        }
+      ]
+    },
+    {
+      "id": "nico-toilet-unnecessary-hold-it-challenge",
+      "kind": "single",
+      "category": "Self-imposed difficulty",
+      "title": "You’d Already Made It",
+      "prompt": "Nico really needed to poop and had finally sat on the toilet. What unnecessary extra challenge did he immediately set himself?",
+      "options": [
+        "Try to complete the trip without looking at his phone",
+        "Keep holding it in after sitting down",
+        "Stand up every time someone sent a message"
       ],
       "answer": [
         1
       ],
-      "explanation": "The mystery was solved. Ronan was still enjoying the part where he got to announce cartoon names.",
+      "explanation": "He chose a ten-second challenge and reported that it felt impossible. Reaching the toilet had somehow unlocked another test.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2022-04-06",
+          "text": "I really had to go poop but when I got on the toilet I wanted to challenge myself to hold it for 10 seconds and it felt impossible"
+        }
+      ]
+    },
+    {
+      "id": "nathan-grandpa-tissue-paper-football-defense",
+      "kind": "single",
+      "category": "Early football lessons",
+      "title": "The Defense Wasn’t Ready",
+      "prompt": "Nathan remembered Grandpa teaching him football when he was five. What part of the lesson ended up making him cry?",
+      "options": [
+        "Grandpa kept changing which team Nathan was allowed to support",
+        "He found out the real field was much bigger than the television made it look",
+        "Grandpa kept reading the defenses Nathan arranged with tissue paper"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "They built formations from tissue paper, and Grandpa kept reading Nathan’s defense like a book.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2025-01-05",
-          "text": "I got it now but a straightforward answer instead of…that, could’ve gone hard 💯💯💯"
+          "date": "2022-10-15",
+          "text": "Gramps taught me when I was 5, we made formations with tissue paper and he kept reading the defense I made like a book"
         },
         {
           "sender": "Nathan",
-          "date": "2025-01-05",
-          "text": "And I said “I got it now”"
+          "date": "2022-10-15",
+          "text": "it made me cry lol"
+        }
+      ]
+    },
+    {
+      "id": "ronan-cash-fade-bron-translator-victory-speech",
+      "kind": "single",
+      "category": "Translation services",
+      "title": "A More Formal Announcement",
+      "prompt": "Ronan announced ‘Let me get my tranlator’ and produced a grand victory speech about swelling coffers, weeping doubters and LeBron being dispatched. What simple update was he translating?",
+      "options": [
+        "He’d won a basketball game against Nathan",
+        "He’d finally convinced chat to support the Lakers",
+        "His bet had cashed as the Lakers lost"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "His original was ‘Cash fade bron seeya.’ The expanded version gave the same update a victory address.",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2025-02-20",
+          "text": "Cash fade bron seeya"
         },
         {
           "sender": "Ronan",
-          "date": "2025-01-05",
-          "text": "Ok i didn’t read it i just wanted to audible pink panther and blues clues"
+          "date": "2025-02-20",
+          "text": "Let me get my tranlator"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-02-20",
+          "text": "My coffers swell, my doubters weep, and LeBron James—valiant though he may be—has been sent packing, his efforts in vain against the inevitable."
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-02-20",
+          "text": "Cash secured. Bron dispatched. See ya."
+        },
+        {
+          "sender": "Ronan",
+          "date": "2025-02-20",
+          "text": "my parlay, crafted with the precision of a master artisan, has cashed in spectacular fashion."
         }
       ]
     }
