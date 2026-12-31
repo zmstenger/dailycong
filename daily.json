@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "edition": 55,
+  "date": "2026-12-31",
+  "edition": 56,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,282 +9,262 @@
   },
   "questions": [
     {
-      "id": "jacky-astromech-head-no-r2d2-red",
+      "id": "zach-nye-hosting-sink-condition",
       "kind": "single",
-      "category": "Showcase encounters",
-      "title": "Thanks for the Clarification",
-      "prompt": "Jacky asked a capstone group about the astromech head on their table. What correction did someone give the Star Wars guy?",
+      "category": "Holiday hospitality",
+      "title": "Terms of Admission",
+      "prompt": "Zach offered to host another Noodle New Year's cong, with one very specific condition. What did the guests need to avoid?",
       "options": [
-        "It wasn’t a robot; it was a remote-control helmet",
-        "It wasn’t an astromech head; it was an R2-D2 head",
-        "It wasn’t finished because they hadn’t installed the Force"
+        "Starting a countdown before midnight",
+        "Breaking any sinks",
+        "Bringing a second Monopoly board"
       ],
       "answer": [
         1
       ],
-      "explanation": "Jacky followed up with one more detail: the head was red, not blue.",
+      "explanation": "The invitation came with a plumbing clause: ‘J no breaking of sinks 😂’. A very specific thing to have to put in the invitation.",
       "receipts": [
         {
-          "sender": "Jacky",
-          "date": "2024-04-23",
-          "text": "At the capstone showcase today there was this group that made a mostly working remote astromech droid and I walked over to them cuz the body was gone and just the head was on their table cuz they were packing up and asked what’s up with the astromech head and dude said no its an R2-D2 head 😐"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2024-04-23",
-          "text": "Shit was red btw not blue"
+          "sender": "Zach",
+          "date": "2023-11-28",
+          "text": "J no breaking of sinks 😂"
         }
       ]
     },
     {
-      "id": "nico-ivy-search-silent-locked-bathroom",
+      "id": "nathan-museum-sword-request-reaction",
       "kind": "single",
-      "category": "Search party",
-      "title": "She Wasn’t Answering",
-      "prompt": "Nico had everyone searching for Ivy after he couldn’t find her for an hour. Where was the dog while the search was going on?",
+      "category": "Family outings",
+      "title": "The Gift-Shop Routine",
+      "prompt": "Nathan said his favorite museum activity was asking Dan to buy him the gift-shop swords. Why keep asking when he already knew the answer?",
       "options": [
-        "Asleep under the car everyone kept walking past",
-        "Following the search party from a safe distance",
-        "Locked in an overlooked bathroom, making no noise"
+        "He was checking whether the price had changed",
+        "He wanted the staff to overhear his collection plans",
+        "He just wanted to see Dan's reaction to saying no"
       ],
       "answer": [
         2
       ],
-      "explanation": "Nico had checked every room repeatedly, but missed a bathroom. Ivy wasn’t barking, whining or answering their calls.",
+      "explanation": "The sword purchase was never the point. Getting the guaranteed refusal was the attraction.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2024-08-11",
-          "text": "I checked EVERY room 3x but there was this one bathroom"
-        },
-        {
-          "sender": "Nico",
-          "date": "2024-08-11",
-          "text": "She fucking locked herself in there and wasn’t even whining or barking or responding to our calls"
-        },
-        {
-          "sender": "Nico",
-          "date": "2024-08-11",
-          "text": "Thank god we found her bruh I was so nervous"
+          "sender": "Nathan",
+          "date": "2022-06-15",
+          "text": "My favorite thing to do at museums is go to the gift shop and ask Dan if I can get the swords there knowing he will always say know just so I can see his reaction"
         }
       ]
     },
     {
-      "id": "ben-no-time-history-research-bet-you-wrong",
+      "id": "nico-exec-meeting-bug-fix-credit",
       "kind": "single",
-      "category": "Debate preparation",
-      "title": "Evidence to Follow",
-      "prompt": "During a history argument, Ben said he didn’t have time to research it on Google. What verdict did he deliver anyway?",
+      "category": "Victory speeches",
+      "title": "I Clutched Up",
+      "prompt": "Nico announced he'd fixed a command-center screen bug before a big meeting with the CEO. What did his very next message add to that heroic account?",
       "options": [
-        "They were wrong, because he bet they were",
-        "He’d accept whichever answer got the most reactions",
-        "He’d settle it after asking his accounting professor"
+        "A programmer on PTO had logged on to help him",
+        "The meeting had been canceled before he finished",
+        "He'd solved it by unplugging the entire screen"
       ],
       "answer": [
         0
       ],
-      "explanation": "The research had a scheduling conflict. The conclusion was already available.",
+      "explanation": "‘I clutched up and fixed it’ immediately acquired a supporting cast: ‘this one god programmer’ helping while on PTO.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2024-09-12",
+          "text": "I clutched up and fixed it🙏💯"
+        },
+        {
+          "sender": "Nico",
+          "date": "2024-09-12",
+          "text": "In reality this one god programmer had to hop online while on pto and help me out but it was pretty op"
+        }
+      ]
+    },
+    {
+      "id": "ben-dream-nathan-blame-awake",
+      "kind": "single",
+      "category": "Dream consequences",
+      "title": "Accountability Carries Over",
+      "prompt": "Ben woke from a dream where Nathan had been bullying a classmate. What did Ben ask the chat to do about Dream Nathan?",
+      "options": [
+        "Vote on whether the dream counted as canon",
+        "Give Nathan hate even though it was a dream",
+        "Help him go back to sleep and settle it"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Ben explicitly included ‘even though this was a dream’ in his call for consequences. Being fictional was no defense.",
       "receipts": [
         {
           "sender": "Ben",
-          "date": "2022-09-14",
-          "text": "I don’t have time in my schedule today to research history on google to disprove you guys but just know ur wrong cuz I bet you are"
+          "date": "2022-11-15",
+          "text": "I was in a class with Quinn and some kid was bullying him"
+        },
+        {
+          "sender": "Ben",
+          "date": "2022-11-15",
+          "text": "It was nathan btw everyone should give him hate even though this was a dream"
         }
       ]
     },
     {
-      "id": "jimmy-jon-gym-photo-hair-grew-back",
+      "id": "ronan-hamiltonian-cycle-musical-obsession",
       "kind": "single",
-      "category": "Photo identification",
-      "title": "An Updated Appearance",
-      "prompt": "Jimmy recounted trying to work out using Jon’s gym membership. When he was asked whether the person in the photo was him, what explanation did he give?",
+      "category": "Academic associations",
+      "title": "The Other Cycle",
+      "prompt": "A conversation about the Hamiltonian Cycle sent Ronan toward a very different interpretation. What recurring phenomenon did the name make him think of?",
       "options": [
-        "The camera had stretched his face sideways",
-        "His hair had grown back",
-        "The photo was taken before he started lifting"
+        "Politicians rediscovering the same economic argument",
+        "History teachers showing the same documentary",
+        "People becoming obsessed with Hamilton again"
       ],
       "answer": [
-        1
+        2
       ],
-      "explanation": "‘Yeah my hair grew back’ was the entire explanation. Jimmy said he was allowed to work out.",
+      "explanation": "Ronan heard the name and pictured the musical fandom coming back around every few years.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2024-07-17",
-          "text": "she said “is this you” and I said “yeah my hair grew back” and she let me workout😭"
+          "sender": "Ronan",
+          "date": "2025-02-21",
+          "text": "become obsessed with Hamilton every 3 years"
         }
       ]
     },
     {
-      "id": "nathan-lucas-nico-johannes-fusion-is-johannes",
+      "id": "jimmy-castle-crashers-review-homework-exemption",
       "kind": "single",
-      "category": "Resemblance reports",
-      "title": "Half the Comparison Was Right",
-      "prompt": "Lucas replied to Nathan’s story that a guy looked like a ‘Nico Johannes Fusion.’ Who did Nathan say the guy actually was?",
+      "category": "Academic returns",
+      "title": "The Review Paid Off",
+      "prompt": "Jimmy recalled turning a review assignment into five pages about Castle Crashers. What reward did he say the impressed teacher gave him?",
       "options": [
-        "Johannes",
-        "Nico wearing Johannes’s glasses",
-        "Nathan using a face filter"
+        "A week without homework",
+        "A permanent seat at the teacher's desk",
+        "Permission to grade everyone else's reviews"
       ],
       "answer": [
         0
       ],
-      "explanation": "Lucas had spotted a resemblance to Johannes in a picture of Johannes.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2023-07-14",
-          "text": "Lucas just said to my story “dude look like a nico johannes Fusion” when the guy on my story is in fact johannes lol"
-        }
-      ]
-    },
-    {
-      "id": "ronan-goonshark-gives-up-singing-bear",
-      "kind": "single",
-      "category": "Creative competition",
-      "title": "The Competition Was Everywhere",
-      "prompt": "Ronan announced he was giving up on Goonshark. What competitor did he say he genuinely couldn’t compete with?",
-      "options": [
-        "A raccoon doing album reviews from a trash can",
-        "A motivational shark with its own podcast",
-        "A singing bear that seemed to be everywhere"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Ronan had identified a rival, and the rival was a bear.",
-      "receipts": [
-        {
-          "sender": "Ronan",
-          "date": "2025-02-23",
-          "text": "Btw guys i’m giving up on goonshark"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-02-23",
-          "text": "Like fully unironically i could not compete with that singing bear"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-02-23",
-          "text": "He is everywhere"
-        }
-      ]
-    },
-    {
-      "id": "jimmy-jay-eazy-instagram-close-friends-surprise",
-      "kind": "single",
-      "category": "Social circles",
-      "title": "Closer Than He Remembered",
-      "prompt": "Jimmy said he liked Jay Eazy as a meme rapper. What discovery made him suspect he’d made a strange decision on an earlier night?",
-      "options": [
-        "Jay Eazy had somehow ended up on his Instagram Close Friends list",
-        "He had made Jay Eazy the administrator of a group chat",
-        "His phone had been sending Jay Eazy his daily screen-time reports"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "Jimmy had apparently promoted the meme rapper to Close Friends without remembering the promotion.",
+      "explanation": "The Castle Crashers essay apparently earned more than a good mark: Jimmy said he didn't have to do the next week's homework.",
       "receipts": [
         {
           "sender": "Jimmy",
-          "date": "2022-11-25",
-          "text": "I like him as a meme rapper but I must’ve been drunk one night cuz I just realized Jay Eazy is on my Instagram close friends list"
+          "date": "2022-04-13",
+          "text": "I did Castle Crashers and it ended up being 5 pages and he was so impressed by it that I didn’t have to do the next week of homework"
         }
       ]
     },
     {
-      "id": "nico-toilet-unnecessary-hold-it-challenge",
+      "id": "nathan-weekly-birthday-age-system",
       "kind": "single",
-      "category": "Self-imposed difficulty",
-      "title": "You’d Already Made It",
-      "prompt": "Nico really needed to poop and had finally sat on the toilet. What unnecessary extra challenge did he immediately set himself?",
+      "category": "Calendar reform",
+      "title": "Many Happy Returns",
+      "prompt": "Nathan announced he was ‘1144 going on 1145.’ What change to birthdays produced this extremely senior version of Nathan?",
       "options": [
-        "Try to complete the trip without looking at his phone",
-        "Keep holding it in after sitting down",
-        "Stand up every time someone sent a message"
+        "Counting every hour as another year",
+        "Celebrating a birthday every week",
+        "Adding together the ages of everyone in chat"
       ],
       "answer": [
         1
       ],
-      "explanation": "He chose a ten-second challenge and reported that it felt impossible. Reaching the toilet had somehow unlocked another test.",
+      "explanation": "Annual birthdays were apparently too infrequent. Nathan was advocating weekly ones.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2022-04-06",
-          "text": "I really had to go poop but when I got on the toilet I wanted to challenge myself to hold it for 10 seconds and it felt impossible"
+          "sender": "Nathan",
+          "date": "2024-08-01",
+          "text": "weekly birthday best I’m 1144 going on 1145"
         }
       ]
     },
     {
-      "id": "nathan-grandpa-tissue-paper-football-defense",
+      "id": "charlie-poop-break-productivity-defense",
       "kind": "single",
-      "category": "Early football lessons",
-      "title": "The Defense Wasn’t Ready",
-      "prompt": "Nathan remembered Grandpa teaching him football when he was five. What part of the lesson ended up making him cry?",
+      "category": "Workplace economics",
+      "title": "A Different Cost Analysis",
+      "prompt": "Nathan was counting employee bathroom time as hours of free pay. How did Charlie flip that argument?",
       "options": [
-        "Grandpa kept changing which team Nathan was allowed to support",
-        "He found out the real field was much bigger than the television made it look",
-        "Grandpa kept reading the defenses Nathan arranged with tissue paper"
+        "Suggested deducting the bathroom's rent from wages",
+        "Proposed giving the fastest pooper a bonus",
+        "Said letting people poop made them more productive"
       ],
       "answer": [
         2
       ],
-      "explanation": "They built formations from tissue paper, and Grandpa kept reading Nathan’s defense like a book.",
+      "explanation": "Nathan was adding up lost hours. Charlie was defending the productivity benefits of letting employees shit.",
       "receipts": [
         {
           "sender": "Nathan",
-          "date": "2022-10-15",
-          "text": "Gramps taught me when I was 5, we made formations with tissue paper and he kept reading the defense I made like a book"
+          "date": "2023-06-30",
+          "text": "U have to factor in pooping time and if u don’t do lunch breaks that too"
         },
         {
           "sender": "Nathan",
-          "date": "2022-10-15",
-          "text": "it made me cry lol"
+          "date": "2023-06-30",
+          "text": "Basically u throw a free 3-4 hours of work in a week per employee"
+        },
+        {
+          "sender": "Charlie",
+          "date": "2023-06-30",
+          "text": "on the flip side they are more productive because you let them have free time to poop"
         }
       ]
     },
     {
-      "id": "ronan-cash-fade-bron-translator-victory-speech",
+      "id": "ben-albino-tiger-dream-cat-theory",
       "kind": "single",
-      "category": "Translation services",
-      "title": "A More Formal Announcement",
-      "prompt": "Ronan announced ‘Let me get my tranlator’ and produced a grand victory speech about swelling coffers, weeping doubters and LeBron being dispatched. What simple update was he translating?",
+      "category": "Dream wildlife",
+      "title": "Unexpected Walking Companion",
+      "prompt": "An albino tiger appeared beside Ben in a vivid dream and started head-butting him. What was Ben's own theory about this imposing creature?",
       "options": [
-        "He’d won a basketball game against Nathan",
-        "He’d finally convinced chat to support the Lakers",
-        "His bet had cashed as the Lakers lost"
+        "It was just a cat appearing in his dream",
+        "It was a mascot he'd seen at a football game",
+        "It was Nathan wearing a very convincing costume"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The surprise tiger may have been a familiar animal with a much bigger dream budget. Ben's theory was simply a cat.",
+      "receipts": [
+        {
+          "sender": "Ben",
+          "date": "2022-10-22",
+          "text": "out of nowhere this albino tiger was walking with me"
+        },
+        {
+          "sender": "Ben",
+          "date": "2022-10-22",
+          "text": "I was freaking tf out it started head butting me"
+        },
+        {
+          "sender": "Ben",
+          "date": "2022-10-22",
+          "text": "cat in my dream"
+        }
+      ]
+    },
+    {
+      "id": "ronan-purple-day-snack-theme",
+      "kind": "single",
+      "category": "Color theory",
+      "title": "A Purple Day",
+      "prompt": "Ronan described someone declaring ‘its a purple day.’ Which menu went with that announcement?",
+      "options": [
+        "Grape jelly, grape juice and grape Popsicles",
+        "Eggplant, red cabbage and purple potatoes",
+        "Purple Trollis, purple Doritos and purple Mountain Dew"
       ],
       "answer": [
         2
       ],
-      "explanation": "His original was ‘Cash fade bron seeya.’ The expanded version gave the same update a victory address.",
+      "explanation": "Three products, one color palette. Ronan's review ended with ‘bruh 😭’.",
       "receipts": [
         {
           "sender": "Ronan",
-          "date": "2025-02-20",
-          "text": "Cash fade bron seeya"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-02-20",
-          "text": "Let me get my tranlator"
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-02-20",
-          "text": "My coffers swell, my doubters weep, and LeBron James—valiant though he may be—has been sent packing, his efforts in vain against the inevitable."
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-02-20",
-          "text": "Cash secured. Bron dispatched. See ya."
-        },
-        {
-          "sender": "Ronan",
-          "date": "2025-02-20",
-          "text": "my parlay, crafted with the precision of a master artisan, has cashed in spectacular fashion."
+          "date": "2022-12-13",
+          "text": "its a purple day and it was like purple trollis purple doritos and purple mountain dew i was like bruh 😭"
         }
       ]
     }
