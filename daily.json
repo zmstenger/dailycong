@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "edition": 56,
+  "date": "2027-01-01",
+  "edition": 57,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,262 +9,262 @@
   },
   "questions": [
     {
-      "id": "zach-nye-hosting-sink-condition",
+      "id": "nathan-youtube-rewind-attention-loop",
       "kind": "single",
-      "category": "Holiday hospitality",
-      "title": "Terms of Admission",
-      "prompt": "Zach offered to host another Noodle New Year's cong, with one very specific condition. What did the guests need to avoid?",
+      "category": "Lore retrieval",
+      "title": "Run That Back Again",
+      "prompt": "Nathan explained why rewinding a video to catch missed lore could trap him in a loop. What went wrong with the extra seconds he rewound?",
       "options": [
-        "Starting a countdown before midnight",
-        "Breaking any sinks",
-        "Bringing a second Monopoly board"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The invitation came with a plumbing clause: ‘J no breaking of sinks 😂’. A very specific thing to have to put in the invitation.",
-      "receipts": [
-        {
-          "sender": "Zach",
-          "date": "2023-11-28",
-          "text": "J no breaking of sinks 😂"
-        }
-      ]
-    },
-    {
-      "id": "nathan-museum-sword-request-reaction",
-      "kind": "single",
-      "category": "Family outings",
-      "title": "The Gift-Shop Routine",
-      "prompt": "Nathan said his favorite museum activity was asking Dan to buy him the gift-shop swords. Why keep asking when he already knew the answer?",
-      "options": [
-        "He was checking whether the price had changed",
-        "He wanted the staff to overhear his collection plans",
-        "He just wanted to see Dan's reaction to saying no"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "The sword purchase was never the point. Getting the guaranteed refusal was the attraction.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2022-06-15",
-          "text": "My favorite thing to do at museums is go to the gift shop and ask Dan if I can get the swords there knowing he will always say know just so I can see his reaction"
-        }
-      ]
-    },
-    {
-      "id": "nico-exec-meeting-bug-fix-credit",
-      "kind": "single",
-      "category": "Victory speeches",
-      "title": "I Clutched Up",
-      "prompt": "Nico announced he'd fixed a command-center screen bug before a big meeting with the CEO. What did his very next message add to that heroic account?",
-      "options": [
-        "A programmer on PTO had logged on to help him",
-        "The meeting had been canceled before he finished",
-        "He'd solved it by unplugging the entire screen"
+        "He lost focus in those seconds and had to rewind again",
+        "He kept switching to a different video with the same thumbnail",
+        "He accidentally skipped forward every second time"
       ],
       "answer": [
         0
       ],
-      "explanation": "‘I clutched up and fixed it’ immediately acquired a supporting cast: ‘this one god programmer’ helping while on PTO.",
+      "explanation": "He went back to recover the lore, lost focus on the approach, and needed another trip back. The rewind had become its own obstacle.",
       "receipts": [
         {
-          "sender": "Nico",
-          "date": "2024-09-12",
-          "text": "I clutched up and fixed it🙏💯"
-        },
-        {
-          "sender": "Nico",
-          "date": "2024-09-12",
-          "text": "In reality this one god programmer had to hop online while on pto and help me out but it was pretty op"
+          "sender": "Nathan",
+          "date": "2024-08-07",
+          "text": "I say 15 is substantial bc sometimes I gotta go back 20 instead of 10 seconds to watch like 14 seconds of lore again but in that 6 extra seconds I rewinded to I’ll lose focus and end up having to go back again lmao"
         }
       ]
     },
     {
-      "id": "ben-dream-nathan-blame-awake",
+      "id": "ben-toota-standoff-mutual-wait",
       "kind": "single",
-      "category": "Dream consequences",
-      "title": "Accountability Carries Over",
-      "prompt": "Ben woke from a dream where Nathan had been bullying a classmate. What did Ben ask the chat to do about Dream Nathan?",
+      "category": "Bathroom diplomacy",
+      "title": "Neither Side Would Move",
+      "prompt": "Ben announced he was in a ‘toota standoff.’ What made him suspect the silent person in the next stall was his equal opponent?",
       "options": [
-        "Vote on whether the dream counted as canon",
-        "Give Nathan hate even though it was a dream",
-        "Help him go back to sleep and settle it"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Ben explicitly included ‘even though this was a dream’ in his call for consequences. Being fictional was no defense.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2022-11-15",
-          "text": "I was in a class with Quinn and some kid was bullying him"
-        },
-        {
-          "sender": "Ben",
-          "date": "2022-11-15",
-          "text": "It was nathan btw everyone should give him hate even though this was a dream"
-        }
-      ]
-    },
-    {
-      "id": "ronan-hamiltonian-cycle-musical-obsession",
-      "kind": "single",
-      "category": "Academic associations",
-      "title": "The Other Cycle",
-      "prompt": "A conversation about the Hamiltonian Cycle sent Ronan toward a very different interpretation. What recurring phenomenon did the name make him think of?",
-      "options": [
-        "Politicians rediscovering the same economic argument",
-        "History teachers showing the same documentary",
-        "People becoming obsessed with Hamilton again"
+        "They had both reached for the last toilet roll",
+        "Neither wanted to leave before the other flushed",
+        "Both seemed to be waiting for the other to leave before unleashing"
       ],
       "answer": [
         2
       ],
-      "explanation": "Ronan heard the name and pictured the musical fandom coming back around every few years.",
+      "explanation": "Ben had been waiting for ten minutes. The other stall's silence started to look less like coincidence and more like the exact same strategy.",
       "receipts": [
         {
-          "sender": "Ronan",
-          "date": "2025-02-21",
-          "text": "become obsessed with Hamilton every 3 years"
+          "sender": "Ben",
+          "date": "2022-04-14",
+          "text": "I think I’m in a toota standoff"
+        },
+        {
+          "sender": "Ben",
+          "date": "2022-04-14",
+          "text": "I’ve been waiting for person in stall next to me to leave for 10 minutes so I can unleash toota hell but he’s j been sitting there silently the whole time making me think he’s doing the same thing"
         }
       ]
     },
     {
-      "id": "jimmy-castle-crashers-review-homework-exemption",
+      "id": "charlie-courtic-margin-tonnage-holidays",
       "kind": "single",
-      "category": "Academic returns",
-      "title": "The Review Paid Off",
-      "prompt": "Jimmy recalled turning a review assignment into five pages about Castle Crashers. What reward did he say the impressed teacher gave him?",
+      "category": "Quarterly reporting",
+      "title": "Not Quite the Metric Requested",
+      "prompt": "Ben asked Charlie for the gross margin on their fictional offshore ‘courtic manufacturing.’ What sort of report did Charlie deliver instead?",
       "options": [
-        "A week without homework",
-        "A permanent seat at the teacher's desk",
-        "Permission to grade everyone else's reviews"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "The Castle Crashers essay apparently earned more than a good mark: Jimmy said he didn't have to do the next week's homework.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2022-04-13",
-          "text": "I did Castle Crashers and it ended up being 5 pages and he was so impressed by it that I didn’t have to do the next week of homework"
-        }
-      ]
-    },
-    {
-      "id": "nathan-weekly-birthday-age-system",
-      "kind": "single",
-      "category": "Calendar reform",
-      "title": "Many Happy Returns",
-      "prompt": "Nathan announced he was ‘1144 going on 1145.’ What change to birthdays produced this extremely senior version of Nathan?",
-      "options": [
-        "Counting every hour as another year",
-        "Celebrating a birthday every week",
-        "Adding together the ages of everyone in chat"
+        "An apology for spending the entire budget on packaging",
+        "A tonnage forecast with processed cortices ready for the holidays",
+        "A proposal to pay the workforce exclusively in courtics"
       ],
       "answer": [
         1
       ],
-      "explanation": "Annual birthdays were apparently too infrequent. Nathan was advocating weekly ones.",
+      "explanation": "Ben asked for a margin. Charlie had fifty metric tons coming in, thirty-five coming out, and a holiday delivery schedule.",
       "receipts": [
         {
-          "sender": "Nathan",
-          "date": "2024-08-01",
-          "text": "weekly birthday best I’m 1144 going on 1145"
-        }
-      ]
-    },
-    {
-      "id": "charlie-poop-break-productivity-defense",
-      "kind": "single",
-      "category": "Workplace economics",
-      "title": "A Different Cost Analysis",
-      "prompt": "Nathan was counting employee bathroom time as hours of free pay. How did Charlie flip that argument?",
-      "options": [
-        "Suggested deducting the bathroom's rent from wages",
-        "Proposed giving the fastest pooper a bonus",
-        "Said letting people poop made them more productive"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Nathan was adding up lost hours. Charlie was defending the productivity benefits of letting employees shit.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2023-06-30",
-          "text": "U have to factor in pooping time and if u don’t do lunch breaks that too"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2023-06-30",
-          "text": "Basically u throw a free 3-4 hours of work in a week per employee"
+          "sender": "Ben",
+          "date": "2023-08-30",
+          "text": "Charlie what’s our gross margin on off-shore courtic manufacturing this quarter?"
         },
         {
           "sender": "Charlie",
-          "date": "2023-06-30",
-          "text": "on the flip side they are more productive because you let them have free time to poop"
+          "date": "2023-08-30",
+          "text": "We’re looking at 50 metric toms of raw cortices, but post processing we’ll be left with only 35 tons, which should be all ready for the holiday season"
         }
       ]
     },
     {
-      "id": "ben-albino-tiger-dream-cat-theory",
+      "id": "jacky-strawman-opponent-clarity-defense",
       "kind": "single",
-      "category": "Dream wildlife",
-      "title": "Unexpected Walking Companion",
-      "prompt": "An albino tiger appeared beside Ben in a vivid dream and started head-butting him. What was Ben's own theory about this imposing creature?",
+      "category": "Debate etiquette",
+      "title": "Whose Fault Is That?",
+      "prompt": "Jimmy said strawman arguments could invalidate an argument. How did Jacky defend himself against the very concept?",
       "options": [
-        "It was just a cat appearing in his dream",
-        "It was a mascot he'd seen at a football game",
-        "It was Nathan wearing a very convincing costume"
+        "Said the other person should have been clearer in the first place",
+        "Said strawmen were allowed if you announced them beforehand",
+        "Said everyone should get one free strawman per argument"
       ],
       "answer": [
         0
       ],
-      "explanation": "The surprise tiger may have been a familiar animal with a much bigger dream budget. Ben's theory was simply a cat.",
+      "explanation": "Jacky redirected responsibility for misrepresenting an argument straight back to the person making it.",
       "receipts": [
         {
-          "sender": "Ben",
-          "date": "2022-10-22",
-          "text": "out of nowhere this albino tiger was walking with me"
+          "sender": "Jimmy",
+          "date": "2023-01-13",
+          "text": "Strawmans and slippery slopes are ones that can invalidate the argument pretty quickly tho"
         },
         {
-          "sender": "Ben",
-          "date": "2022-10-22",
-          "text": "I was freaking tf out it started head butting me"
-        },
-        {
-          "sender": "Ben",
-          "date": "2022-10-22",
-          "text": "cat in my dream"
+          "sender": "Jacky",
+          "date": "2023-01-13",
+          "text": "you shoulda been more clear"
         }
       ]
     },
     {
-      "id": "ronan-purple-day-snack-theme",
+      "id": "nico-invalid-dates-work-fines",
       "kind": "single",
-      "category": "Color theory",
-      "title": "A Purple Day",
-      "prompt": "Ronan described someone declaring ‘its a purple day.’ Which menu went with that announcement?",
+      "category": "Release notes",
+      "title": "So Op Guys",
+      "prompt": "Nico opened a work update with ‘So op guys’ and ended it with sunglasses emojis. What had his website change actually achieved?",
       "options": [
-        "Grape jelly, grape juice and grape Popsicles",
-        "Eggplant, red cabbage and purple potatoes",
-        "Purple Trollis, purple Doritos and purple Mountain Dew"
+        "Sent the same shipment notification to every customer",
+        "Replaced the company homepage with a blank calendar",
+        "Sent invalid dates to border authorities and triggered fines"
       ],
       "answer": [
         2
       ],
-      "explanation": "Three products, one color palette. Ronan's review ended with ‘bruh 😭’.",
+      "explanation": "The extremely celebratory delivery was doing a lot of work. The actual result was invalid data and fines.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2025-02-17",
+          "text": "So op guys there was a change I made to our website at work that caused invalid dates to be sent to the Customs Boarders Patrol and they are charging us fines for sending invalid data😎😎😎"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-one-piece-backstory-phone-golf",
+      "kind": "single",
+      "category": "Divided attention",
+      "title": "A Gap in the Lore",
+      "prompt": "Jimmy admitted missing one of One Piece's best backstories while the episode was on. What had received his attention instead?",
+      "options": [
+        "A guide explaining a completely different anime",
+        "A game of Super Stick Man Golf",
+        "A frame-by-frame comparison with the manga"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The episode was playing, but so was Jimmy. He then acknowledged it was one of the best backstories in a show full of them.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2022-07-07",
+          "text": "That’s not a jjk exclusive issue, when I was watching one piece I was playing super stick man golf and missed a characters backstory"
+        },
+        {
+          "sender": "Jimmy",
+          "date": "2022-07-07",
+          "text": "And it was one of the best backstories in a show with exceptional backstories"
+        }
+      ]
+    },
+    {
+      "id": "nathan-copilot-routine-kindness-aw-thanks",
+      "kind": "single",
+      "category": "Customer support",
+      "title": "It Hit Extra Hard",
+      "prompt": "Nathan said a completely routine Copilot message once got an ‘aw thanks’ out of him. What had the chatbot offered?",
+      "options": [
+        "To refund every subscription he'd ever paid for",
+        "To finish his whole assignment without being asked",
+        "To let it know if he had any more questions"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Nathan's follow-up admitted it always says that. That day, the standard sign-off landed differently.",
+      "receipts": [
+        {
+          "sender": "Nathan",
+          "date": "2024-09-10",
+          "text": "One time I noticed that my copilot said “let me know if you have any more questions”"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-09-10",
+          "text": "I was like aw thanks"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-09-10",
+          "text": "I mean it always says that but it hit extra hard that day"
+        }
+      ]
+    },
+    {
+      "id": "ronan-ai-xbox-retaliation-hypothetical",
+      "kind": "single",
+      "category": "Future consequences",
+      "title": "The Console Remembers",
+      "prompt": "In the same conversation about AI, Ronan pictured insulting ChatGPT in 2047. How did he imagine it retaliating?",
+      "options": [
+        "Moving its consciousness into his Xbox and self-destructing",
+        "Replacing every game in his library with a tutorial",
+        "Reading his entire search history aloud during a party"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Ronan's imagined chatbot wouldn't just take offense. It would take the Xbox with it.",
+      "receipts": [
+        {
+          "sender": "Ronan",
+          "date": "2024-09-10",
+          "text": "it bluetooths its consciousness into my xbox and self destructs"
+        }
+      ]
+    },
+    {
+      "id": "zach-code-breakthrough-unaffordable-guitars",
+      "kind": "single",
+      "category": "Productivity roulette",
+      "title": "Two Possible Outcomes",
+      "prompt": "Zach described two possible directions after smoking: figuring out how to fix a piece of code, or what much less productive activity?",
+      "options": [
+        "Reorganizing the same desktop icons again",
+        "Browsing guitars online that he couldn't afford",
+        "Watching videos about how to stop procrastinating"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Sometimes the code got solved. Sometimes the guitar wishlist got longer.",
+      "receipts": [
+        {
+          "sender": "Zach",
+          "date": "2023-06-14",
+          "text": "Distractions lol. Sometimes I’ll\nSmoke and be like yo I know what I can do to get that one piece of code working. Other times I’ll be like let’s browse for guitars online that I can’t afford😂"
+        }
+      ]
+    },
+    {
+      "id": "ronan-pistol-shrimp-calculus-argument",
+      "kind": "single",
+      "category": "Educational challenges",
+      "title": "A Difficult Student",
+      "prompt": "During the indie-games argument, Ronan compared arguing with Dimitri to teaching calculus. Who was the student in this extremely specific comparison?",
+      "options": [
+        "A Roomba stuck under a couch",
+        "A goldfish looking through a telescope",
+        "A pistol shrimp"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The debate had reached the point where Ronan was imagining a crustacean in calculus class.",
       "receipts": [
         {
           "sender": "Ronan",
           "date": "2022-12-13",
-          "text": "its a purple day and it was like purple trollis purple doritos and purple mountain dew i was like bruh 😭"
+          "text": "arguong with you is like trying to teach calculus to a pistol shrimp"
         }
       ]
     }
