@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "edition": 57,
+  "date": "2027-01-02",
+  "edition": 58,
   "timezone": "America/New_York",
   "archive": {
     "messages": 258338,
@@ -9,262 +9,287 @@
   },
   "questions": [
     {
-      "id": "nathan-youtube-rewind-attention-loop",
+      "id": "nathan-christmas-switch-box-undoes-itself",
       "kind": "single",
-      "category": "Lore retrieval",
-      "title": "Run That Back Again",
-      "prompt": "Nathan explained why rewinding a video to catch missed lore could trap him in a loop. What went wrong with the extra seconds he rewound?",
+      "category": "Christmas engineering",
+      "title": "Christmas Morning",
+      "prompt": "Dan gave Nathan a box with a switch for Christmas. What happened when Nathan flicked it?",
       "options": [
-        "He lost focus in those seconds and had to rewind again",
-        "He kept switching to a different video with the same thumbnail",
-        "He accidentally skipped forward every second time"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation": "He went back to recover the lore, lost focus on the approach, and needed another trip back. The rewind had become its own obstacle.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-08-07",
-          "text": "I say 15 is substantial bc sometimes I gotta go back 20 instead of 10 seconds to watch like 14 seconds of lore again but in that 6 extra seconds I rewinded to I’ll lose focus and end up having to go back again lmao"
-        }
-      ]
-    },
-    {
-      "id": "ben-toota-standoff-mutual-wait",
-      "kind": "single",
-      "category": "Bathroom diplomacy",
-      "title": "Neither Side Would Move",
-      "prompt": "Ben announced he was in a ‘toota standoff.’ What made him suspect the silent person in the next stall was his equal opponent?",
-      "options": [
-        "They had both reached for the last toilet roll",
-        "Neither wanted to leave before the other flushed",
-        "Both seemed to be waiting for the other to leave before unleashing"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Ben had been waiting for ten minutes. The other stall's silence started to look less like coincidence and more like the exact same strategy.",
-      "receipts": [
-        {
-          "sender": "Ben",
-          "date": "2022-04-14",
-          "text": "I think I’m in a toota standoff"
-        },
-        {
-          "sender": "Ben",
-          "date": "2022-04-14",
-          "text": "I’ve been waiting for person in stall next to me to leave for 10 minutes so I can unleash toota hell but he’s j been sitting there silently the whole time making me think he’s doing the same thing"
-        }
-      ]
-    },
-    {
-      "id": "charlie-courtic-margin-tonnage-holidays",
-      "kind": "single",
-      "category": "Quarterly reporting",
-      "title": "Not Quite the Metric Requested",
-      "prompt": "Ben asked Charlie for the gross margin on their fictional offshore ‘courtic manufacturing.’ What sort of report did Charlie deliver instead?",
-      "options": [
-        "An apology for spending the entire budget on packaging",
-        "A tonnage forecast with processed cortices ready for the holidays",
-        "A proposal to pay the workforce exclusively in courtics"
+        "The box announced that its batteries were low",
+        "A hand came out and flicked the switch back",
+        "A second switch popped up on the opposite side"
       ],
       "answer": [
         1
       ],
-      "explanation": "Ben asked for a margin. Charlie had fifty metric tons coming in, thirty-five coming out, and a holiday delivery schedule.",
+      "explanation": "Nathan described a box whose entire purpose was to undo the thing you'd just done to it. His preceding Christmas update: no LEGOs, tantrum confirmed.",
       "receipts": [
         {
-          "sender": "Ben",
-          "date": "2023-08-30",
-          "text": "Charlie what’s our gross margin on off-shore courtic manufacturing this quarter?"
+          "sender": "Nathan",
+          "date": "2022-12-25",
+          "text": "No legos, throwing tantrum confirmed"
         },
         {
-          "sender": "Charlie",
-          "date": "2023-08-30",
-          "text": "We’re looking at 50 metric toms of raw cortices, but post processing we’ll be left with only 35 tons, which should be all ready for the holiday season"
+          "sender": "Nathan",
+          "date": "2022-12-25",
+          "text": "Dan gave me this box where all it does is u flick a switch and a hand comes out of the box to flick it back to normal lol"
         }
       ]
     },
     {
-      "id": "jacky-strawman-opponent-clarity-defense",
+      "id": "charlie-message-economy-rewards-more-messages",
       "kind": "single",
-      "category": "Debate etiquette",
-      "title": "Whose Fault Is That?",
-      "prompt": "Jimmy said strawman arguments could invalidate an argument. How did Jacky defend himself against the very concept?",
+      "category": "Noodle economics",
+      "title": "The Weekly Rankings",
+      "prompt": "Charlie's proposed message economy included weekly rankings for whoever sent the most messages. What would the top three win?",
       "options": [
-        "Said the other person should have been clearer in the first place",
-        "Said strawmen were allowed if you announced them beforehand",
-        "Said everyone should get one free strawman per argument"
+        "Permission to send still more messages and reactions",
+        "A week where everyone had to answer their questions",
+        "The right to delete messages from lower-ranked members"
       ],
       "answer": [
         0
       ],
-      "explanation": "Jacky redirected responsibility for misrepresenting an argument straight back to the person making it.",
+      "explanation": "Sending the most messages would earn you additional messages. A system designed to make the leading chatter even harder to catch.",
       "receipts": [
         {
-          "sender": "Jimmy",
-          "date": "2023-01-13",
-          "text": "Strawmans and slippery slopes are ones that can invalidate the argument pretty quickly tho"
-        },
-        {
-          "sender": "Jacky",
-          "date": "2023-01-13",
-          "text": "you shoulda been more clear"
+          "sender": "Charlie",
+          "date": "2023-12-08",
+          "text": "Rank is determined by number of total messages sent. Top three will gets rewards; third place 5 messages and reactions, second 7, first 10."
         }
       ]
     },
     {
-      "id": "nico-invalid-dates-work-fines",
+      "id": "jacky-debate-too-reasonable-disappointment",
       "kind": "single",
-      "category": "Release notes",
-      "title": "So Op Guys",
-      "prompt": "Nico opened a work update with ‘So op guys’ and ended it with sunglasses emojis. What had his website change actually achieved?",
+      "category": "Political entertainment",
+      "title": "Tuning In",
+      "prompt": "Jacky tuned into the vice-presidential debate and immediately complained. What was wrong with the performance?",
       "options": [
-        "Sent the same shipment notification to every customer",
-        "Replaced the company homepage with a blank calendar",
-        "Sent invalid dates to border authorities and triggered fines"
+        "The moderators were asking too many questions about Ohio",
+        "The candidates kept agreeing to shorten their answers",
+        "They were being reasonable instead of lying and slandering"
       ],
       "answer": [
         2
       ],
-      "explanation": "The extremely celebratory delivery was doing a lot of work. The actual result was invalid data and fines.",
+      "explanation": "Jacky had not tuned in for two people bringing good points to the table. He wanted a much worse conversation.",
+      "receipts": [
+        {
+          "sender": "Jacky",
+          "date": "2024-10-02",
+          "text": "Just tuned into the debate wtf why are they being reasonable they should be lying and slandering each other and shit not bringing up their good points to the table"
+        }
+      ]
+    },
+    {
+      "id": "nico-core-congas-church-state-separation",
+      "kind": "single",
+      "category": "Constitutional design",
+      "title": "A Beautiful System",
+      "prompt": "Nico said he'd come to appreciate Core Congas and called it Noodle government's separation of church and state. What separation was he praising?",
+      "options": [
+        "Keeping football arguments away from basketball arguments",
+        "Keeping cong planning separate from normal discussion",
+        "Keeping people who react separate from people who text"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "His constitutional principle was ‘organized and structured exclusion based on complete fairness.’ Quite a way to describe a planning chat.",
       "receipts": [
         {
           "sender": "Nico",
-          "date": "2025-02-17",
-          "text": "So op guys there was a change I made to our website at work that caused invalid dates to be sent to the Customs Boarders Patrol and they are charging us fines for sending invalid data😎😎😎"
+          "date": "2025-01-05",
+          "text": "I used to think core congas was stupid but I’ve come to realize the beauty of its creation"
+        },
+        {
+          "sender": "Nico",
+          "date": "2025-01-05",
+          "text": "Organized and structured exclusion based on complete fairness in order to maintain separation of cong planning and normal discussion"
+        },
+        {
+          "sender": "Nico",
+          "date": "2025-01-05",
+          "text": "Noodle govs version of separation of church and state if you will"
         }
       ]
     },
     {
-      "id": "jimmy-one-piece-backstory-phone-golf",
+      "id": "ronan-jimmy-physique-catapult-compliment",
       "kind": "single",
-      "category": "Divided attention",
-      "title": "A Gap in the Lore",
-      "prompt": "Jimmy admitted missing one of One Piece's best backstories while the episode was on. What had received his attention instead?",
+      "category": "Fitness applications",
+      "title": "A Useful Build",
+      "prompt": "Ronan told Jimmy he looked strong, then found a very particular military use for him. What was it?",
       "options": [
-        "A guide explaining a completely different anime",
-        "A game of Super Stick Man Golf",
-        "A frame-by-frame comparison with the manga"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "The episode was playing, but so was Jimmy. He then acknowledged it was one of the best backstories in a show full of them.",
-      "receipts": [
-        {
-          "sender": "Jimmy",
-          "date": "2022-07-07",
-          "text": "That’s not a jjk exclusive issue, when I was watching one piece I was playing super stick man golf and missed a characters backstory"
-        },
-        {
-          "sender": "Jimmy",
-          "date": "2022-07-07",
-          "text": "And it was one of the best backstories in a show with exceptional backstories"
-        }
-      ]
-    },
-    {
-      "id": "nathan-copilot-routine-kindness-aw-thanks",
-      "kind": "single",
-      "category": "Customer support",
-      "title": "It Hit Extra Hard",
-      "prompt": "Nathan said a completely routine Copilot message once got an ‘aw thanks’ out of him. What had the chatbot offered?",
-      "options": [
-        "To refund every subscription he'd ever paid for",
-        "To finish his whole assignment without being asked",
-        "To let it know if he had any more questions"
-      ],
-      "answer": [
-        2
-      ],
-      "explanation": "Nathan's follow-up admitted it always says that. That day, the standard sign-off landed differently.",
-      "receipts": [
-        {
-          "sender": "Nathan",
-          "date": "2024-09-10",
-          "text": "One time I noticed that my copilot said “let me know if you have any more questions”"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-09-10",
-          "text": "I was like aw thanks"
-        },
-        {
-          "sender": "Nathan",
-          "date": "2024-09-10",
-          "text": "I mean it always says that but it hit extra hard that day"
-        }
-      ]
-    },
-    {
-      "id": "ronan-ai-xbox-retaliation-hypothetical",
-      "kind": "single",
-      "category": "Future consequences",
-      "title": "The Console Remembers",
-      "prompt": "In the same conversation about AI, Ronan pictured insulting ChatGPT in 2047. How did he imagine it retaliating?",
-      "options": [
-        "Moving its consciousness into his Xbox and self-destructing",
-        "Replacing every game in his library with a tutorial",
-        "Reading his entire search history aloud during a party"
+        "Launching him from a catapult at enemies",
+        "Having him carry the entire army's equipment",
+        "Putting him in armor as a decoy castle guard"
       ],
       "answer": [
         0
       ],
-      "explanation": "Ronan's imagined chatbot wouldn't just take offense. It would take the Xbox with it.",
+      "explanation": "The compliment went from ‘U look mad strong’ to evaluating Jimmy as siege ammunition.",
       "receipts": [
         {
           "sender": "Ronan",
-          "date": "2024-09-10",
-          "text": "it bluetooths its consciousness into my xbox and self destructs"
-        }
-      ]
-    },
-    {
-      "id": "zach-code-breakthrough-unaffordable-guitars",
-      "kind": "single",
-      "category": "Productivity roulette",
-      "title": "Two Possible Outcomes",
-      "prompt": "Zach described two possible directions after smoking: figuring out how to fix a piece of code, or what much less productive activity?",
-      "options": [
-        "Reorganizing the same desktop icons again",
-        "Browsing guitars online that he couldn't afford",
-        "Watching videos about how to stop procrastinating"
-      ],
-      "answer": [
-        1
-      ],
-      "explanation": "Sometimes the code got solved. Sometimes the guitar wishlist got longer.",
-      "receipts": [
+          "date": "2025-03-21",
+          "text": "U look mad strong"
+        },
         {
-          "sender": "Zach",
-          "date": "2023-06-14",
-          "text": "Distractions lol. Sometimes I’ll\nSmoke and be like yo I know what I can do to get that one piece of code working. Other times I’ll be like let’s browse for guitars online that I can’t afford😂"
+          "sender": "Ronan",
+          "date": "2025-03-21",
+          "text": "U look like it would be effective to launch you from a catapult at my enemies"
         }
       ]
     },
     {
-      "id": "ronan-pistol-shrimp-calculus-argument",
+      "id": "jimmy-toilet-rock-slide-pokemon-battle",
       "kind": "single",
-      "category": "Educational challenges",
-      "title": "A Difficult Student",
-      "prompt": "During the indie-games argument, Ronan compared arguing with Dimitri to teaching calculus. Who was the student in this extremely specific comparison?",
+      "category": "Battle reports",
+      "title": "A Super-Effective Visit",
+      "prompt": "Jimmy narrated a bathroom trip as ‘rock slide’ against an enemy toilet bowl. What did Nathan conclude about the toilet?",
       "options": [
-        "A Roomba stuck under a couch",
-        "A goldfish looking through a telescope",
-        "A pistol shrimp"
+        "It had forgotten to equip a held item",
+        "It was about to evolve after the battle",
+        "It must be a Flying type"
       ],
       "answer": [
         2
       ],
-      "explanation": "The debate had reached the point where Ronan was imagining a crustacean in calculus class.",
+      "explanation": "Jimmy supplied the attack and the ‘super effective’ verdict. Nathan supplied the toilet's Pokémon typing.",
+      "receipts": [
+        {
+          "sender": "Jimmy",
+          "date": "2023-06-17",
+          "text": "Jimmys butthole used rock slide on enemy toilet bowl:\nIt’s super effective!"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2023-06-17",
+          "text": "Toilet is a mf flying type"
+        }
+      ]
+    },
+    {
+      "id": "charlie-game-pigeon-motion-justice-objection",
+      "kind": "single",
+      "category": "Separation of powers",
+      "title": "Objection to the Motion",
+      "prompt": "Charlie moved to put GamePigeon in a separate chat. Why did Dimitri say Charlie couldn't even introduce that motion?",
+      "options": [
+        "He was a Supreme Court justice",
+        "He had already used that month's only motion",
+        "He wasn't registered in the GamePigeon constituency"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Nathan then sided with Charlie and announced a two-thirds majority for letting Charlie do whatever he wanted. The separation of powers had a short afternoon.",
+      "receipts": [
+        {
+          "sender": "Charlie",
+          "date": "2024-08-12",
+          "text": "Motion to enact legislation that places game pidgeon in a separate chat"
+        },
+        {
+          "sender": "Dimitri",
+          "date": "2024-08-12",
+          "text": "You can’t create motions Charlie you’re a Supreme Court justice"
+        },
+        {
+          "sender": "Nathan",
+          "date": "2024-08-12",
+          "text": "Well I agree with charlie which gives us a two third majority over you on letting charlie do what he wants"
+        }
+      ]
+    },
+    {
+      "id": "zach-shark-phase-living-megalodon-hope",
+      "kind": "single",
+      "category": "Deep-sea expectations",
+      "title": "Still Holding Out Hope",
+      "prompt": "During the ocean-monster conversation, Zach looked back on his childhood ‘shark phase.’ What had young Zach insisted must still be out there?",
+      "options": [
+        "A surviving population of mosasaurs",
+        "Living megalodons somewhere in the ocean",
+        "Whale-sized hammerhead sharks"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Zach's position was essentially: there had better be some left. Childhood shark enthusiasm had not accepted the extinction verdict.",
+      "receipts": [
+        {
+          "sender": "Zach",
+          "date": "2024-10-24",
+          "text": "Better be some megaladons still around. During my shark phase I was obsessed with that shit I was like nah there still gotta be some out there lol"
+        },
+        {
+          "sender": "Zach",
+          "date": "2024-10-24",
+          "text": "When I was like 10"
+        }
+      ]
+    },
+    {
+      "id": "ronan-justin-jefferson-rapid-reassessment",
+      "kind": "single",
+      "category": "Live sports analysis",
+      "title": "A Swift Reassessment",
+      "prompt": "Ronan said he'd find a way to beat Justin Jefferson if locked in a room with him, then announced he'd traded him away. What assessment appeared later in that same exchange?",
+      "options": [
+        "He was done with fantasy football for good",
+        "He only planned to watch baseball from now on",
+        "He thought Jefferson might actually be that good"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Jefferson went from a locked-room adversary to ‘might be him’ within the same conversation. Ronan's evaluation was updating live.",
       "receipts": [
         {
           "sender": "Ronan",
-          "date": "2022-12-13",
-          "text": "arguong with you is like trying to teach calculus to a pistol shrimp"
+          "date": "2022-11-25",
+          "text": "If you locked me in a room with justin jefferson right now i would find a way to win i swear on everything i love"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2022-11-25",
+          "text": "Just traded him for tyler boyd idgaf"
+        },
+        {
+          "sender": "Ronan",
+          "date": "2022-11-25",
+          "text": "Nah j jeff might be him"
+        }
+      ]
+    },
+    {
+      "id": "nico-public-toilet-seat-special-connection",
+      "kind": "single",
+      "category": "Unexpected fellowship",
+      "title": "It’s Beautiful",
+      "prompt": "Nico forgot to check a public toilet seat for pee before sitting down. What surprisingly positive interpretation did he give that experience?",
+      "options": [
+        "A special connection with whoever had peed there",
+        "A reminder that public bathrooms build character",
+        "Proof that he'd finally stopped overthinking things"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "He followed the thought with ‘It’s beautiful.’ Nico had found fellowship in a very unfortunate place.",
+      "receipts": [
+        {
+          "sender": "Nico",
+          "date": "2022-09-12",
+          "text": "Everytime I sit on a public toilet seat and I forget to check for pee I always feel a special connection with that person who peed there"
+        },
+        {
+          "sender": "Nico",
+          "date": "2022-09-12",
+          "text": "It’s beautiful"
         }
       ]
     }
